@@ -3,7 +3,9 @@
 Content type `story_wall_video` (Garreth, 2026-11-25): an 8 second loop of one of her kitchen
 clips with one whole story from `story_bank` on screen as a single paragraph. The text is on for
 7 seconds and gone for the last second, so the video ends on just her and people watch it again
-to finish reading. Silent file; the song name in `story_wall_posts.music` is added at posting.
+to finish reading. The render keeps the source clip's own sound (the cleaned kitchen ASMR, set
+per clip in `quote_video_clips`); a clip with no audio renders silent. The song name in
+`story_wall_posts.music` is added at posting.
 
 ```bash
 pip install -r requirements.txt
