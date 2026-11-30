@@ -164,7 +164,9 @@ def render(clip_file, text, dst, key):
     vf = (f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},"
           f"setsar=1,fps={FPS}[b];[b][1:v]overlay=0:0:enable='lt(t,{TEXT_OFF})',format=yuv420p[v]")
     cmd = [ff, "-v", "error", "-y", "-i", clip_file, "-loop", "1", "-t", str(LENGTH), "-i", ovp,
-           "-filter_complex", vf, "-map", "[v]", "-an", "-t", str(LENGTH),
+           # keep the source clip's own sound (the cleaned kitchen ASMR); a clip with no audio still renders silent
+           "-filter_complex", vf, "-map", "[v]", "-map", "0:a?", "-c:a", "aac", "-b:a", "192k", "-ac", "2",
+           "-t", str(LENGTH),
            "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-profile:v", "high",
            "-pix_fmt", "yuv420p", "-r", str(FPS), "-movflags", "+faststart", dst]
     try:
