@@ -1,0 +1,332 @@
+{
+ "_about": "East River boardwalk (Domino Park / Williamsburg waterfront, Williamsburg Bridge behind) for the Character 6 outdoor running clip (2026-12-01). Same camera trick as the gym: her phone fell on the boards in front of her, pointed up, only her top half in frame. Blockout only.",
+ "room": {
+  "x": [
+   -6,
+   14
+  ],
+  "z": [
+   -40,
+   4
+  ],
+  "height": 30
+ },
+ "light": {
+  "from": [
+   -6.0,
+   9.0,
+   3.0
+  ]
+ },
+ "boxes": [
+  {
+   "name": "boardwalk",
+   "size": [
+    6.0,
+    0.05,
+    44
+   ],
+   "pos": [
+    0,
+    -0.025,
+    -18
+   ],
+   "color": "#8c7b63"
+  },
+  {
+   "name": "river",
+   "size": [
+    40,
+    0.02,
+    44
+   ],
+   "pos": [
+    23,
+    -0.3,
+    -18
+   ],
+   "color": "#2f5f8a"
+  },
+  {
+   "name": "far_shore",
+   "size": [
+    40,
+    0.6,
+    2
+   ],
+   "pos": [
+    23,
+    0.0,
+    -40
+   ],
+   "color": "#5a6a5a"
+  },
+  {
+   "name": "bridge_deck",
+   "size": [
+    34,
+    0.6,
+    1.2
+   ],
+   "pos": [
+    14,
+    9.0,
+    -36
+   ],
+   "color": "#6a7480"
+  },
+  {
+   "name": "tower_left",
+   "size": [
+    1.2,
+    16,
+    1.2
+   ],
+   "pos": [
+    2.5,
+    8.0,
+    -36
+   ],
+   "color": "#58606a"
+  },
+  {
+   "name": "tower_right",
+   "size": [
+    1.2,
+    16,
+    1.2
+   ],
+   "pos": [
+    22,
+    8.0,
+    -36
+   ],
+   "color": "#58606a"
+  },
+  {
+   "name": "skyline_a",
+   "size": [
+    3,
+    10,
+    2
+   ],
+   "pos": [
+    30,
+    5,
+    -39
+   ],
+   "color": "#8a9099"
+  },
+  {
+   "name": "skyline_b",
+   "size": [
+    2,
+    14,
+    2
+   ],
+   "pos": [
+    34,
+    7,
+    -39
+   ],
+   "color": "#9aa0a8"
+  },
+  {
+   "name": "rail_top",
+   "size": [
+    0.06,
+    0.06,
+    44
+   ],
+   "pos": [
+    2.95,
+    1.05,
+    -18
+   ],
+   "color": "#b8bcc0"
+  },
+  {
+   "name": "rail_mesh",
+   "size": [
+    0.02,
+    0.95,
+    44
+   ],
+   "pos": [
+    2.95,
+    0.5,
+    -18
+   ],
+   "color": "#9aa0a4"
+  },
+  {
+   "name": "lamp_post",
+   "size": [
+    0.12,
+    4.5,
+    0.12
+   ],
+   "pos": [
+    -2.6,
+    2.25,
+    -6
+   ],
+   "color": "#444"
+  },
+  {
+   "name": "bench",
+   "size": [
+    0.5,
+    0.45,
+    1.6
+   ],
+   "pos": [
+    -2.4,
+    0.3,
+    -10
+   ],
+   "color": "#6b6b6b"
+  }
+ ],
+ "cylinders": [
+  {
+   "name": "post_a",
+   "r": 0.03,
+   "h": 1.05,
+   "pos": [
+    2.95,
+    0.52,
+    -1.5
+   ],
+   "color": "#b0b4b8"
+  },
+  {
+   "name": "post_b",
+   "r": 0.03,
+   "h": 1.05,
+   "pos": [
+    2.95,
+    0.52,
+    -4.0
+   ],
+   "color": "#b0b4b8"
+  },
+  {
+   "name": "post_c",
+   "r": 0.03,
+   "h": 1.05,
+   "pos": [
+    2.95,
+    0.52,
+    -6.5
+   ],
+   "color": "#b0b4b8"
+  }
+ ],
+ "views": {
+  "plan": {
+   "fov": 45,
+   "from": [
+    2,
+    30,
+    -12
+   ],
+   "look": [
+    2,
+    0,
+    -12
+   ],
+   "up": [
+    0,
+    0,
+    -1
+   ]
+  },
+  "wide": {
+   "fov": 60,
+   "from": [
+    -3.5,
+    1.7,
+    3.5
+   ],
+   "look": [
+    3,
+    2,
+    -20
+   ]
+  }
+ },
+ "handheld": false,
+ "shots": {
+  "boardwalk_run": {
+   "figure": {
+    "pos": [
+     0.9,
+     0,
+     -2.2
+    ],
+    "rotY": 0.0
+   },
+   "motion": "run",
+   "props": [],
+   "camera": {
+    "fov": 62,
+    "from": [
+     1.15,
+     0.25,
+     -0.45
+    ],
+    "to": [
+     1.15,
+     0.25,
+     -0.45
+    ],
+    "look_from": [
+     0.85,
+     1.25,
+     -2.2
+    ],
+    "look_to": [
+     0.85,
+     1.25,
+     -2.2
+    ]
+   }
+  },
+  "selfie_run": {
+   "figure": {
+    "pos": [
+     0.9,
+     0,
+     -2.2
+    ],
+    "rotY": 0.0
+   },
+   "motion": "run",
+   "props": [],
+   "camera": {
+    "fov": 100,
+    "from": [
+     0.5,
+     1.2,
+     -1.5
+    ],
+    "to": [
+     0.5,
+     1.2,
+     -1.5
+    ],
+    "look_from": [
+     0.95,
+     1.35,
+     -2.2
+    ],
+    "look_to": [
+     0.95,
+     1.35,
+     -2.2
+    ]
+   }
+  }
+ }
+}

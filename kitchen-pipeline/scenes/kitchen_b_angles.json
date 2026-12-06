@@ -1,0 +1,1221 @@
+{
+ "_about": "Room kitchen_b (2026-11-21), the opened-up version of kitchen_a after Garreth said the room felt cloistered, the lamps felt fake and the backgrounds were too complex. Changes from kitchen_a: no pendant lamps, no upper cabinets left of the hood (plain painted wall above the tile), a much wider and taller window on the left wall, and fewer things on the counters (no coffee maker, toaster, dish rack or paper towel). Same floor plan, same fixtures, same cameras. Units are metres. Shapes only; the look comes from the plates, never from this file. | kitchen_b_angles (2026-11-28): the same room with three more cameras for base images, asked for by Garreth ('slightly different angles', 'create the scenery in 3js as well', three wanted). They come from the main setup of the reference videos he sent (@victoriatschoppp: fixed phone across the island, waist up, chest to eye height, slight tilt down, window to one side): island_left (three-quarter from the window side), island_right (three-quarter from the fridge side, window in the background) and island_close (centred, lower and closer, the board large in the foreground). | 2026-11-28 later: Garreth said to focus on recreating the three videos he sent. Their shots come from three setups (Gemini studies in research/recreate/): across the counter waist up (island_left, island_right, island_close), a steep close-up down onto the board or bowl (board_down), and a side view at the stove (stove_side).",
+ "light": {
+  "from": [
+   -3.0,
+   2.6,
+   1.2
+  ]
+ },
+ "room": {
+  "x": [
+   -2.1,
+   2.1
+  ],
+  "z": [
+   -2.05,
+   2.6
+  ],
+  "height": 2.7
+ },
+ "boxes": [
+  {
+   "name": "floor",
+   "size": [
+    4.4,
+    0.05,
+    4.9
+   ],
+   "pos": [
+    0,
+    -0.025,
+    0.25
+   ],
+   "color": "#b9a58c"
+  },
+  {
+   "name": "back_wall",
+   "size": [
+    4.4,
+    2.7,
+    0.1
+   ],
+   "pos": [
+    0,
+    1.35,
+    -2.1
+   ],
+   "color": "#e9e4da"
+  },
+  {
+   "name": "left_wall",
+   "size": [
+    0.1,
+    2.7,
+    4.9
+   ],
+   "pos": [
+    -2.15,
+    1.35,
+    0.25
+   ],
+   "color": "#e9e4da"
+  },
+  {
+   "name": "right_wall",
+   "size": [
+    0.1,
+    2.7,
+    4.9
+   ],
+   "pos": [
+    2.15,
+    1.35,
+    0.25
+   ],
+   "color": "#e9e4da"
+  },
+  {
+   "name": "window",
+   "size": [
+    0.04,
+    1.45,
+    2.3
+   ],
+   "pos": [
+    -2.09,
+    1.72,
+    -0.75
+   ],
+   "color": "#ffffff",
+   "emissive": true
+  },
+  {
+   "name": "back_lower_cabinets",
+   "size": [
+    4.2,
+    0.9,
+    0.6
+   ],
+   "pos": [
+    0,
+    0.45,
+    -1.75
+   ],
+   "color": "#d9bf96"
+  },
+  {
+   "name": "back_counter",
+   "size": [
+    4.2,
+    0.04,
+    0.64
+   ],
+   "pos": [
+    0,
+    0.92,
+    -1.75
+   ],
+   "color": "#f2f0ec"
+  },
+  {
+   "name": "backsplash",
+   "size": [
+    4.2,
+    0.6,
+    0.02
+   ],
+   "pos": [
+    0,
+    1.24,
+    -2.04
+   ],
+   "color": "#d98a2b"
+  },
+  {
+   "name": "range",
+   "size": [
+    0.76,
+    0.93,
+    0.62
+   ],
+   "pos": [
+    0.35,
+    0.465,
+    -1.74
+   ],
+   "color": "#8f9499"
+  },
+  {
+   "name": "range_top",
+   "size": [
+    0.76,
+    0.03,
+    0.62
+   ],
+   "pos": [
+    0.35,
+    0.945,
+    -1.74
+   ],
+   "color": "#3a3d40"
+  },
+  {
+   "name": "hood",
+   "size": [
+    0.8,
+    0.35,
+    0.5
+   ],
+   "pos": [
+    0.35,
+    1.85,
+    -1.8
+   ],
+   "color": "#8f9499"
+  },
+  {
+   "name": "upper_cabinets_right",
+   "size": [
+    0.55,
+    0.75,
+    0.35
+   ],
+   "pos": [
+    1.05,
+    1.95,
+    -1.88
+   ],
+   "color": "#d9bf96"
+  },
+  {
+   "name": "left_lower_cabinets",
+   "size": [
+    0.6,
+    0.9,
+    1.9
+   ],
+   "pos": [
+    -1.8,
+    0.45,
+    -0.5
+   ],
+   "color": "#d9bf96"
+  },
+  {
+   "name": "left_counter",
+   "size": [
+    0.64,
+    0.04,
+    1.9
+   ],
+   "pos": [
+    -1.8,
+    0.92,
+    -0.5
+   ],
+   "color": "#f2f0ec"
+  },
+  {
+   "name": "sink_basin",
+   "size": [
+    0.4,
+    0.02,
+    0.55
+   ],
+   "pos": [
+    -1.8,
+    0.945,
+    -0.95
+   ],
+   "color": "#8f9499"
+  },
+  {
+   "name": "tap_post",
+   "size": [
+    0.03,
+    0.3,
+    0.03
+   ],
+   "pos": [
+    -2.0,
+    1.09,
+    -0.95
+   ],
+   "color": "#8f9499"
+  },
+  {
+   "name": "tap_spout",
+   "size": [
+    0.18,
+    0.03,
+    0.03
+   ],
+   "pos": [
+    -1.92,
+    1.24,
+    -0.95
+   ],
+   "color": "#8f9499"
+  },
+  {
+   "name": "island_base",
+   "size": [
+    2.0,
+    0.88,
+    0.9
+   ],
+   "pos": [
+    0,
+    0.44,
+    0
+   ],
+   "color": "#d9bf96"
+  },
+  {
+   "name": "island_top",
+   "size": [
+    2.1,
+    0.05,
+    1.0
+   ],
+   "pos": [
+    0,
+    0.905,
+    0
+   ],
+   "color": "#f4f2ee"
+  },
+  {
+   "name": "fridge",
+   "size": [
+    0.78,
+    1.8,
+    0.72
+   ],
+   "pos": [
+    1.72,
+    0.9,
+    -1.7
+   ],
+   "color": "#9aa0a6"
+  },
+  {
+   "name": "cabinet_over_fridge",
+   "size": [
+    0.78,
+    0.4,
+    0.4
+   ],
+   "pos": [
+    1.72,
+    2.12,
+    -1.86
+   ],
+   "color": "#d9bf96"
+  },
+  {
+   "name": "kettle",
+   "size": [
+    0.14,
+    0.2,
+    0.14
+   ],
+   "pos": [
+    -0.4,
+    1.04,
+    -1.8
+   ],
+   "color": "#c9ccd1"
+  },
+  {
+   "name": "fruit_bowl",
+   "size": [
+    0.24,
+    0.08,
+    0.24
+   ],
+   "pos": [
+    0.8,
+    0.97,
+    0.15
+   ],
+   "color": "#e6dfd2"
+  }
+ ],
+ "cylinders": [
+  {
+   "name": "utensil_crock",
+   "r": 0.07,
+   "h": 0.18,
+   "pos": [
+    0.85,
+    1.03,
+    -1.82
+   ],
+   "color": "#e6dfd2"
+  }
+ ],
+ "views": {
+  "plan": {
+   "fov": 40,
+   "from": [
+    0,
+    8.2,
+    0.26
+   ],
+   "look": [
+    0,
+    0,
+    0.25
+   ],
+   "up": [
+    0,
+    0,
+    -1
+   ]
+  },
+  "wide": {
+   "fov": 55,
+   "from": [
+    1.7,
+    2.2,
+    2.4
+   ],
+   "look": [
+    -0.2,
+    1.0,
+    -0.9
+   ]
+  },
+  "main": {
+   "fov": 62,
+   "from": [
+    0.25,
+    1.5,
+    2.55
+   ],
+   "look": [
+    -0.25,
+    1.1,
+    -1.0
+   ]
+  },
+  "sink_side": {
+   "fov": 60,
+   "from": [
+    0.9,
+    1.5,
+    0.9
+   ],
+   "look": [
+    -1.9,
+    1.1,
+    -0.9
+   ]
+  },
+  "range_side": {
+   "fov": 60,
+   "from": [
+    -1.4,
+    1.5,
+    0.6
+   ],
+   "look": [
+    0.6,
+    1.1,
+    -1.7
+   ]
+  },
+  "island_left": {
+   "fov": 64,
+   "from": [
+    -0.85,
+    1.38,
+    0.78
+   ],
+   "look": [
+    -0.05,
+    1.2,
+    -0.8
+   ]
+  },
+  "island_right": {
+   "fov": 64,
+   "from": [
+    0.9,
+    1.33,
+    0.78
+   ],
+   "look": [
+    -0.35,
+    1.2,
+    -0.8
+   ]
+  },
+  "island_close": {
+   "fov": 70,
+   "from": [
+    0.03,
+    1.25,
+    0.52
+   ],
+   "look": [
+    -0.2,
+    1.17,
+    -0.72
+   ]
+  },
+  "board_down": {
+   "fov": 64,
+   "from": [
+    -0.1,
+    1.7,
+    0.6
+   ],
+   "look": [
+    -0.12,
+    0.93,
+    -0.15
+   ]
+  },
+  "stove_side": {
+   "fov": 56,
+   "from": [
+    -0.55,
+    1.42,
+    0.3
+   ],
+   "look": [
+    0.5,
+    1.2,
+    -1.74
+   ]
+  }
+ },
+ "shots": {
+  "pot_overhead": {
+   "figure": null,
+   "props": [
+    {
+     "kind": "cyl",
+     "name": "cast_iron_pot",
+     "r": 0.15,
+     "h": 0.14,
+     "pos": [
+      0.35,
+      1.03,
+      -1.72
+     ],
+     "color": "#1c1c1c"
+    },
+    {
+     "kind": "cyl",
+     "name": "tomatoes",
+     "r": 0.135,
+     "h": 0.01,
+     "pos": [
+      0.35,
+      1.108,
+      -1.72
+     ],
+     "color": "#b5301f"
+    },
+    {
+     "kind": "box",
+     "name": "wooden_spoon",
+     "size": [
+      0.03,
+      0.02,
+      0.3
+     ],
+     "pos": [
+      0.47,
+      1.12,
+      -1.6
+     ],
+     "color": "#b07b45"
+    }
+   ],
+   "camera": {
+    "fov": 70,
+    "from": [
+     0.37,
+     1.63,
+     -1.66
+    ],
+    "to": [
+     0.37,
+     1.63,
+     -1.66
+    ],
+    "look_from": [
+     0.39,
+     1.0,
+     -1.67
+    ],
+    "look_to": [
+     0.39,
+     1.0,
+     -1.67
+    ],
+    "up": [
+     0,
+     0,
+     -1
+    ]
+   }
+  },
+  "knead_dough": {
+   "figure": {
+    "pos": [
+     -0.25,
+     0,
+     -0.72
+    ],
+    "rotY": 0.12
+   },
+   "motion": "knead",
+   "props": [
+    {
+     "kind": "cyl",
+     "name": "dough",
+     "r": 0.12,
+     "h": 0.07,
+     "pos": [
+      -0.2,
+      0.965,
+      -0.2
+     ],
+     "color": "#e8dcc0"
+    },
+    {
+     "kind": "cyl",
+     "name": "flour_bowl",
+     "r": 0.07,
+     "r2": 0.05,
+     "h": 0.06,
+     "pos": [
+      0.3,
+      0.96,
+      -0.1
+     ],
+     "color": "#f1ede4"
+    }
+   ],
+   "camera": {
+    "fov": 48,
+    "from": [
+     0.0,
+     1.5,
+     1.2
+    ],
+    "to": [
+     0.0,
+     1.5,
+     1.2
+    ],
+    "look_from": [
+     -0.1,
+     1.2,
+     -0.5
+    ],
+    "look_to": [
+     -0.1,
+     1.2,
+     -0.5
+    ]
+   }
+  },
+  "wipe_flour": {
+   "figure": {
+    "pos": [
+     0.2,
+     0,
+     -0.72
+    ],
+    "rotY": -0.1
+   },
+   "motion": "wipe",
+   "props": [
+    {
+     "kind": "cyl",
+     "name": "dough",
+     "r": 0.12,
+     "h": 0.07,
+     "pos": [
+      0.2,
+      0.965,
+      -0.2
+     ],
+     "color": "#e8dcc0"
+    }
+   ],
+   "camera": {
+    "fov": 40,
+    "from": [
+     0.0,
+     1.5,
+     0.85
+    ],
+    "to": [
+     0.0,
+     1.5,
+     0.85
+    ],
+    "look_from": [
+     0.02,
+     1.4,
+     -0.7
+    ],
+    "look_to": [
+     0.02,
+     1.4,
+     -0.7
+    ]
+   }
+  },
+  "wash_hands": {
+   "figure": {
+    "pos": [
+     -1.22,
+     0,
+     -0.95
+    ],
+    "rotY": -1.5708
+   },
+   "motion": "wash",
+   "props": [],
+   "camera": {
+    "fov": 50,
+    "from": [
+     -1.4,
+     1.35,
+     0.75
+    ],
+    "to": [
+     -1.4,
+     1.35,
+     0.75
+    ],
+    "look_from": [
+     -1.6,
+     1.15,
+     -0.95
+    ],
+    "look_to": [
+     -1.6,
+     1.15,
+     -0.95
+    ]
+   }
+  },
+  "cook_meat_side": {
+   "figure": {
+    "pos": [
+     0.35,
+     0,
+     -0.98
+    ],
+    "rotY": 3.14159
+   },
+   "motion": "tongs",
+   "held": "tongs",
+   "props": [
+    {
+     "kind": "cyl",
+     "name": "cast_iron_skillet",
+     "r": 0.15,
+     "h": 0.04,
+     "pos": [
+      0.35,
+      0.98,
+      -1.68
+     ],
+     "color": "#1c1c1c"
+    },
+    {
+     "kind": "box",
+     "name": "skillet_handle",
+     "size": [
+      0.03,
+      0.02,
+      0.18
+     ],
+     "pos": [
+      0.35,
+      0.99,
+      -1.45
+     ],
+     "color": "#1c1c1c"
+    },
+    {
+     "kind": "box",
+     "name": "chicken",
+     "size": [
+      0.16,
+      0.03,
+      0.12
+     ],
+     "pos": [
+      0.35,
+      1.01,
+      -1.68
+     ],
+     "color": "#b9783f"
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "from": [
+     -1.5,
+     1.4,
+     -1.3
+    ],
+    "to": [
+     -1.5,
+     1.4,
+     -1.3
+    ],
+    "look_from": [
+     0.35,
+     1.2,
+     -1.15
+    ],
+    "look_to": [
+     0.35,
+     1.2,
+     -1.15
+    ]
+   }
+  },
+  "slice_vegetables": {
+   "figure": {
+    "pos": [
+     -0.25,
+     0,
+     -0.72
+    ],
+    "rotY": 0.12
+   },
+   "motion": "chop",
+   "held": "knife",
+   "props": [
+    {
+     "kind": "box",
+     "name": "cutting_board",
+     "size": [
+      0.5,
+      0.035,
+      0.32
+     ],
+     "pos": [
+      -0.12,
+      0.945,
+      -0.2
+     ],
+     "color": "#b07b45"
+    },
+    {
+     "kind": "box",
+     "name": "zucchini",
+     "size": [
+      0.2,
+      0.045,
+      0.045
+     ],
+     "pos": [
+      -0.04,
+      0.985,
+      -0.2
+     ],
+     "color": "#3f7d3a"
+    },
+    {
+     "kind": "box",
+     "name": "zucchini_rounds",
+     "size": [
+      0.12,
+      0.012,
+      0.06
+     ],
+     "pos": [
+      -0.3,
+      0.97,
+      -0.18
+     ],
+     "color": "#9fc27a"
+    },
+    {
+     "kind": "box",
+     "name": "red_pepper_half",
+     "size": [
+      0.09,
+      0.05,
+      0.08
+     ],
+     "pos": [
+      0.07,
+      0.99,
+      -0.1
+     ],
+     "color": "#c0392b"
+    }
+   ],
+   "camera": {
+    "fov": 48,
+    "from": [
+     0.0,
+     1.42,
+     1.2
+    ],
+    "to": [
+     0.0,
+     1.42,
+     1.2
+    ],
+    "look_from": [
+     -0.1,
+     1.22,
+     -0.5
+    ],
+    "look_to": [
+     -0.1,
+     1.22,
+     -0.5
+    ]
+   }
+  },
+  "light_dance": {
+   "figure": {
+    "pos": [
+     0.3,
+     0,
+     -0.95
+    ],
+    "rotY": 0
+   },
+   "motion": "dance",
+   "held": "spoon",
+   "props": [
+    {
+     "kind": "box",
+     "name": "cutting_board",
+     "size": [
+      0.5,
+      0.035,
+      0.32
+     ],
+     "pos": [
+      -0.4,
+      0.945,
+      -0.1
+     ],
+     "color": "#b07b45"
+    }
+   ],
+   "camera": {
+    "fov": 42,
+    "from": [
+     -0.1,
+     1.4,
+     0.95
+    ],
+    "to": [
+     -0.1,
+     1.4,
+     0.95
+    ],
+    "look_from": [
+     0.14,
+     1.3,
+     -0.95
+    ],
+    "look_to": [
+     0.14,
+     1.3,
+     -0.95
+    ]
+   }
+  },
+  "chop_herbs": {
+   "figure": {
+    "pos": [
+     -0.25,
+     0,
+     -0.72
+    ],
+    "rotY": 0.12
+   },
+   "motion": "chop",
+   "held": "knife",
+   "props": [
+    {
+     "kind": "box",
+     "name": "cutting_board",
+     "size": [
+      0.5,
+      0.035,
+      0.32
+     ],
+     "pos": [
+      -0.12,
+      0.945,
+      -0.2
+     ],
+     "color": "#b07b45"
+    },
+    {
+     "kind": "box",
+     "name": "parsley_bunch",
+     "size": [
+      0.16,
+      0.04,
+      0.08
+     ],
+     "pos": [
+      -0.05,
+      0.985,
+      -0.2
+     ],
+     "color": "#3f7d3a"
+    },
+    {
+     "kind": "box",
+     "name": "parsley_chopped",
+     "size": [
+      0.12,
+      0.015,
+      0.1
+     ],
+     "pos": [
+      -0.3,
+      0.97,
+      -0.18
+     ],
+     "color": "#3f7d3a"
+    }
+   ],
+   "camera": {
+    "fov": 48,
+    "from": [
+     0.0,
+     1.42,
+     1.2
+    ],
+    "to": [
+     0.0,
+     1.42,
+     1.2
+    ],
+    "look_from": [
+     -0.1,
+     1.22,
+     -0.5
+    ],
+    "look_to": [
+     -0.1,
+     1.22,
+     -0.5
+    ]
+   }
+  },
+  "base_island_left": {
+   "figure": {
+    "pos": [
+     -0.25,
+     0,
+     -0.72
+    ],
+    "rotY": 0.12
+   },
+   "motion": "stand",
+   "held": null,
+   "props": [],
+   "camera": {
+    "fov": 64,
+    "from": [
+     -0.85,
+     1.38,
+     0.78
+    ],
+    "to": [
+     -0.85,
+     1.38,
+     0.78
+    ],
+    "look_from": [
+     -0.05,
+     1.2,
+     -0.8
+    ],
+    "look_to": [
+     -0.05,
+     1.2,
+     -0.8
+    ]
+   }
+  },
+  "base_island_right": {
+   "figure": {
+    "pos": [
+     -0.25,
+     0,
+     -0.72
+    ],
+    "rotY": 0.12
+   },
+   "motion": "stand",
+   "held": null,
+   "props": [],
+   "camera": {
+    "fov": 64,
+    "from": [
+     0.9,
+     1.33,
+     0.78
+    ],
+    "to": [
+     0.9,
+     1.33,
+     0.78
+    ],
+    "look_from": [
+     -0.35,
+     1.2,
+     -0.8
+    ],
+    "look_to": [
+     -0.35,
+     1.2,
+     -0.8
+    ]
+   }
+  },
+  "base_island_close": {
+   "figure": {
+    "pos": [
+     -0.25,
+     0,
+     -0.72
+    ],
+    "rotY": 0.12
+   },
+   "motion": "stand",
+   "held": null,
+   "props": [],
+   "camera": {
+    "fov": 70,
+    "from": [
+     0.03,
+     1.25,
+     0.52
+    ],
+    "to": [
+     0.03,
+     1.25,
+     0.52
+    ],
+    "look_from": [
+     -0.2,
+     1.17,
+     -0.72
+    ],
+    "look_to": [
+     -0.2,
+     1.17,
+     -0.72
+    ]
+   }
+  },
+  "base_board_down": {
+   "figure": {
+    "pos": [
+     -0.25,
+     0,
+     -0.72
+    ],
+    "rotY": 0.12
+   },
+   "motion": "stand",
+   "held": null,
+   "props": [
+    {
+     "kind": "box",
+     "name": "cutting_board",
+     "size": [
+      0.55,
+      0.04,
+      0.38
+     ],
+     "pos": [
+      -0.12,
+      0.95,
+      -0.12
+     ],
+     "color": "#8a5a33"
+    }
+   ],
+   "camera": {
+    "fov": 64,
+    "from": [
+     -0.1,
+     1.7,
+     0.6
+    ],
+    "to": [
+     -0.1,
+     1.7,
+     0.6
+    ],
+    "look_from": [
+     -0.12,
+     0.93,
+     -0.15
+    ],
+    "look_to": [
+     -0.12,
+     0.93,
+     -0.15
+    ]
+   }
+  },
+  "base_stove_side": {
+   "figure": {
+    "pos": [
+     0.95,
+     0,
+     -1.15
+    ],
+    "rotY": 3.64159
+   },
+   "motion": "stand",
+   "held": null,
+   "props": [],
+   "camera": {
+    "fov": 56,
+    "from": [
+     -0.55,
+     1.42,
+     0.3
+    ],
+    "to": [
+     -0.55,
+     1.42,
+     0.3
+    ],
+    "look_from": [
+     0.5,
+     1.2,
+     -1.74
+    ],
+    "look_to": [
+     0.5,
+     1.2,
+     -1.74
+    ]
+   }
+  }
+ },
+ "handheld": false
+}

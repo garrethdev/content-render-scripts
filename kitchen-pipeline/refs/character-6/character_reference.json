@@ -1,0 +1,144 @@
+{
+ "output": {
+  "aspect_ratio": "9:16 vertical",
+  "style": "photorealistic ordinary phone photograph of a real woman, a character reference image, not a portrait shoot",
+  "framing": "waist-up"
+ },
+ "subject": {
+  "description": "One woman, apparent age mid 40s (about 44 to 47), not younger. Olive skin, dark wavy hair, hazel-green eyes. An ordinary private person at home, not a model, not styled for a shoot.",
+  "count": 1
+ },
+ "identity_visual_characteristics": {
+  "face_shape": "Slightly long oval to heart shape, a little fuller through the mid cheek than the jaw, strong straight forehead, moderate cheekbones, softly defined jaw with the start of mild softness along the jawline, medium chin that is rounded and a little narrow.",
+  "proportions": "Eyes sit fairly wide apart, nose is medium length with a strong straight bridge, philtrum medium, full lower face. Face is not symmetrical: the left eyebrow (viewer left) sits slightly higher and is thicker at the inner end, the right side of the mouth lifts a little more than the left.",
+  "age_signs": "Real mid 40s face: fine lines at the outer eye corners, a few faint horizontal forehead lines, soft nasolabial folds, faint lines from the nose to the mouth corners, slight softening of the jaw and neck.",
+  "key_marks": "Scattered freckles and small sun spots across the nose and both cheeks, denser on the cheeks; one small dark mole on the left cheek of the woman (her left, viewer right side as she faces the camera), slightly below and outside the eye."
+ },
+ "head_and_face": {
+  "forehead": "Medium height, slightly broad, a few very faint horizontal lines, small freckles at the temples, matte with a light sheen on the brighter side.",
+  "cheeks": "Moderately full, a little soft, with warm uneven redness over the cheek apples and around the nose.",
+  "jaw_and_chin": "Jaw is soft rather than sharp; chin small, rounded, slightly narrow, with a faint crease below the lower lip.",
+  "neck": "Medium length, a little soft, with two faint horizontal neck lines and freckles at the base of the neck and upper chest.",
+  "asymmetry": "Keep the natural asymmetry: uneven eyebrows, slightly different eye openings, a mouth that is a touch crooked, one ear slightly lower. Do not even the face out."
+ },
+ "eyes": {
+  "shape": "Almond, medium size, slightly hooded upper lids with a visible crease, lower lids with soft puffiness.",
+  "iris": "Hazel green with a lighter yellow-olive ring near the pupil and a darker outer edge, visible catchlight from the window on one side only.",
+  "details": "Fine lines fan out from the outer corners; visible light creases and a faint darker, slightly textured under-eye area with soft tear troughs; thin natural lashes, not lengthened, no visible mascara clumps; whites of the eyes slightly warm, a few tiny red veins at the corners.",
+  "gaze": "Looking straight at the camera lens, relaxed, calm, a little shy."
+ },
+ "eyebrows": {
+  "shape": "Dark brown-black, thick and straight with a soft angled arch, strong and natural, not tidied into a perfect shape.",
+  "asymmetry": "Slightly uneven: one brow higher and a bit more arched, the other lower and flatter. A few stray hairs below the brow line and between the brows.",
+  "color": "Near black, a little softer at the tails."
+ },
+ "nose": {
+  "bridge": "Straight, medium-high bridge, a little broad at the top.",
+  "tip_and_nostrils": "Rounded slightly bulbous tip, medium nostrils, slight flare, medium alar width, a few visible pores and slight pink redness on the tip and sides.",
+  "freckles": "Freckles and tiny dark spots across the bridge and cheeks."
+ },
+ "lips_and_mouth": {
+  "lips": "Medium to full, the lower lip a little fuller than the upper, soft cupid's bow, natural dusty rose-brown color with no lipstick and no gloss, with fine vertical lines and slight dryness.",
+  "expression": "Mouth closed, a calm neutral expression with a very slight natural smile, one corner (her right) lifting a touch more. No teeth visible.",
+  "corners_and_folds": "Faint smile lines at the corners and soft nasolabial folds, mild marionette shadow below the corners."
+ },
+ "skin": {
+  "tone": "Medium olive skin with a warm golden undertone, slightly lighter on the chest, with a warmer reddish cast on cheeks and nose.",
+  "texture": "Real, uneven skin: visible open pores on the nose, cheeks and forehead, fine peach fuzz catching the window light along the cheeks and upper lip, a slightly shiny T-zone, small dry patches, a couple of faint blemishes or red marks, tiny dark spots, freckles of different sizes. Under-eye area a little darker and textured.",
+  "tonal_variation": "Uneven natural color: redness around the nose and cheeks, slight darker patches near the temples, lighter forehead center.",
+  "lighting_on_skin": "Soft window light makes realistic specular highlights on forehead, nose bridge and cheekbone on the lit side, with no plastic sheen, no airbrushing, no smoothing."
+ },
+ "hair": {
+  "style": "Dark brown-black, almost black, thick wavy hair pulled back into a low loose ponytail at the nape of the neck, held with a plain dark elastic. The ponytail is a little messy, not sleek, and hangs behind or just over one shoulder.",
+  "texture": "Natural medium waves to loose curls, thick, slightly frizzy at the surface, with a soft matte-to-satin sheen and a little warm brown glint in the light.",
+  "around_face": "Loose wavy strands fall free at both temples and in front of the ears, a few curved strands across the cheek, flyaway hairs lifting at the crown, many tiny baby hairs and fine short hairs at the hairline and temples, a loose strand tucked behind one ear.",
+  "hairline_and_parting": "Hair is pulled back off the forehead with a soft off-center part; the hairline is slightly irregular and a little receded at the temples; a few fine grey-silver hairs are visible near the part and temples.",
+  "color": "Black-brown with no highlights, fine natural grey strands at the roots near the temples."
+ },
+ "facial_hair": {
+  "description": "Fine, pale peach fuzz on the cheeks and upper lip only; no stubble; no makeup foundation."
+ },
+ "body": {
+  "build": "Average to soft mid 40s build, not thin, not athletic, softly rounded shoulders of medium width, natural bust and midsection, a normal torso with a little softness at the waist.",
+  "hands": "Both hands visible with five fingers each, medium length fingers, slightly rough knuckles, short plain unpainted nails, olive skin with faint freckles on the backs of hands, visible veins and fine creases, no rings, no bracelet, no watch.",
+  "arms": "Bare forearms, olive skin, a few freckles, slight softness on the upper arm; the short sleeves end above the elbow."
+ },
+ "pose": {
+  "body_angle": "Standing relaxed, the body turned slightly, about 15 degrees, away from the camera, shoulders not square to the lens.",
+  "head_and_face": "Face turned toward the camera, head level or tilted a hair, chin neutral, eyes on the lens.",
+  "arms_and_hands": "Both arms forward, hands visible and resting loosely on the edge of a counter in front of her, fingers relaxed and slightly curled, not clasped, not posed, wrists soft.",
+  "framing": "Waist-up shot, the counter edge visible in the lower part of the frame with her hands on it.",
+  "mood": "Calm, quiet and a little shy, as if a friend just asked to take her picture across the counter. Not staged, not posed like a model, no hand on hip, no head tilt pose."
+ },
+ "clothing": {
+  "top": "Plain white cotton crew neck t-shirt, soft and a little faded from washing, slightly off-white, a relaxed fit, short sleeves ending at mid upper arm, a plain ribbed round neckline that sits slightly uneven, small natural wrinkles and creases at the waist, chest and elbows, and one small faint stain near the lower hem on the front. No logos, no graphics, no printed text.",
+  "bottom": "Mid blue denim jeans, regular fit, soft worn denim with slight fading, seen at the bottom edge of the frame only if at all (waist-up framing)."
+ },
+ "accessories": {
+  "earrings": "Exactly one small gold hoop in each ear, thin, about 15 mm across, plain polished yellow gold, hanging from the lobe, catching a little light.",
+  "necklace": "A thin fine gold chain with one small round gold pendant disc about 8 mm across resting on the upper chest, just below the collarbone, slightly off-center.",
+  "rings_and_other": "No rings, no bracelet, no watch, no glasses, no hair clips, no other jewelry."
+ },
+ "environment": {
+  "location": "An ordinary home kitchen, simple and plain.",
+  "background": "An off-white painted wall behind her, matte, with a faint soft shadow, one subtle scuff, nothing hanging on it, no shelves, no clutter, no decorations.",
+  "foreground": "A strip of pale wood counter along the lower part of the frame, light oak-colored, with a visible natural grain and a couple of small marks; the front edge of the counter is near her hands. The counter is otherwise empty.",
+  "depth": "She stands roughly one meter behind the counter; the wall is about one meter behind her. Both are in nearly the same sharp focus."
+ },
+ "lighting": {
+  "source": "Soft natural window daylight from camera left; the window itself is out of frame.",
+  "effect": "The left side of her face (viewer left) is brighter, the right side in soft shadow with gentle falloff, cool-neutral daylight color, no fill light, no flash, no ring light.",
+  "shadows": "Soft wide shadows under the chin, along the right side of the nose and on the wall behind her to the right; light wraps a little on the left cheek and the left side of her hair.",
+  "catchlights": "A single soft window-shaped catchlight in each eye on the same side.",
+  "note": "The lighting is uneven and natural, never evenly lit, never a studio setup."
+ },
+ "camera": {
+  "type": "An ordinary smartphone rear camera photo, like a recent iPhone main camera, taken by someone standing across the counter.",
+  "lens": "About 24 to 26 mm equivalent, camera held at chest to shoulder height, roughly one and a half meters from her, level or very slightly below eye level.",
+  "focus": "Deep focus: face, hands, counter and the wall are all in focus; the background is only very slightly soft, no portrait-mode blur, no artificial bokeh.",
+  "image_quality": "A little sensor noise in the shadow areas, mild computational sharpening typical of a phone, slightly lifted shadows, natural dynamic range, mild highlight roll-off on the window side. No studio look."
+ },
+ "composition": {
+  "layout": "9:16 vertical, waist-up. Her head is in the upper third, with a small amount of headroom; the subject is slightly off-center because her body is turned.",
+  "edges": "Left edge shows the off-white wall and her shoulder; right edge shows the off-white wall; the bottom edge shows the pale wood counter and her hands resting on it.",
+  "depth_layers": "Counter and hands in the foreground, her in the middle, plain wall behind."
+ },
+ "color_grading": {
+  "look": "Natural phone color, neutral white balance with a faint warm cast on skin, moderate contrast, muted saturation, no color grade, no orange and teal, no filter, no HDR look.",
+  "palette": "Off-white wall, pale wood, faded white shirt, mid blue denim, olive skin, near-black hair, small touches of gold."
+ },
+ "realism": {
+  "preserve": [
+   "Realistic anatomy and facial proportions of a real woman in her mid 40s",
+   "Realistic, uneven skin texture with natural pores, freckles, redness and fine lines",
+   "Subtle facial asymmetry kept as it is",
+   "Realistic individual hair strands, flyaways and baby hairs at the hairline",
+   "Realistic thin eyelashes",
+   "Believable cotton fabric behavior with natural creases",
+   "Physically plausible soft shadows",
+   "Believable phone lens rendering with slight sensor noise",
+   "Authentic small photographic imperfections"
+  ],
+  "avoid": "plastic skin, retouching, perfect symmetry, waxy face, CGI look, over-sharpening, fake pores, HDR, studio bokeh, distorted hands, extra fingers, duplicated jewelry"
+ },
+ "negative_constraints": [
+  "no text",
+  "no UI",
+  "no captions",
+  "no watermarks",
+  "no logos or graphics on the shirt",
+  "no extra people",
+  "no extra or invented jewelry, no rings",
+  "no younger-looking face, no beautified or symmetrical face",
+  "no plastic or smooth skin",
+  "no makeup glam, no lipstick, no gloss",
+  "no CGI or studio look",
+  "no portrait-mode blur",
+  "no cinematic color grade",
+  "no dramatic or posed model pose",
+  "no background objects, clutter, plants, food, appliances or windows visible",
+  "no malformed or extra fingers",
+  "no hair worn down or short hair; it stays a low loose ponytail",
+  "no random background changes"
+ ]
+}
