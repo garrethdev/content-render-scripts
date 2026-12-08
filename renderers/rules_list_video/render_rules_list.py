@@ -8,15 +8,20 @@ Text is black TikTok Sans Bold in white rounded boxes and is never changed here.
 
   python3 render_rules_list.py --batch RUL-224857 --env-file ~/pm-dashboard/.env.local
   python3 render_rules_list.py --batch RUL-224857 --only RUL-224857-3 --force
+  python3 render_rules_list.py --batch RUL-224857 --dry-run     # local files only
 
-Local only for now: it writes <out>/<batch>/<content_id>/deck.mp4 and <out>/<batch>/manifest.json.
-It does not upload and does not write to the table.
+It writes <out>/<batch>/<content_id>/deck.mp4 and <out>/<batch>/manifest.json, then uploads each
+video to kitchen-character/rules-list-video/renders/<YYYY-MM-DD>/<content_id>.mp4 and sets
+video_url, format, render_status = rendered, rendered_at and clip_key on the row. A deck is
+uploaded when it was rendered in this run or when its row has no video yet. The upload needs a
+service key (SUPABASE_SERVICE_KEY). It does not touch posting or scheduler fields.
 
 Pictures come only from rich-life-images/character-6/. The photo list is read fresh from
 carousel_images on every run and each file is checked in storage, so a photo deleted on the
 cleanup page is never used again.
 """
 import argparse
+import datetime
 import json
 import os
 import subprocess
@@ -37,6 +42,7 @@ VIDEO_TEXT_TOP = 800                # her face sits above 770 px in every kitche
 FONT = os.environ.get("RULES_LIST_FONT", os.path.expanduser("~/Library/Fonts/TikTokSans[opsz,slnt,wdth,wght].ttf"))
 FOLDER = "/rich-life-images/character-6/"
 CACHE = os.path.join(HERE, "cache")
+PREFIX = "rules-list-video"          # in the kitchen-character bucket, next to story-wall-video
 
 # Photo picks are carousel_images ids, chosen by eye on 2026-12-08 from the fresh list.
 # Each one shows her alone with her face in the top 45% of the 9:16 crop, so text at the bottom clears it.
@@ -248,6 +254,14 @@ def render_video(deck, out, clips, counts):
     return {"clips": [a["clip_no"], b["clip_no"]]}
 
 
+def patch(content_id, body):
+    url, h = SW.service()
+    r = requests.patch(f"{url}/rest/v1/rules_list_video", params={"content_id": "eq." + content_id},
+                       headers={**h, "Content-Type": "application/json", "Prefer": "return=minimal"},
+                       json=body, timeout=60)
+    r.raise_for_status()
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--batch", required=True)
@@ -255,9 +269,14 @@ def main():
     ap.add_argument("--out", default=os.path.join(HERE, "out"))
     ap.add_argument("--only", help="one content_id; its place in the batch still decides its format and picks")
     ap.add_argument("--force", action="store_true", help="render again even when deck.mp4 exists")
+    ap.add_argument("--dry-run", action="store_true", help="render to local files only, no upload, no row changes")
     a = ap.parse_args()
     env.load_env(a.env_file)
-    rows = SW.get("rules_list_video", select="content_id,hook_text,slides,caption", batch="eq." + a.batch)
+    if not a.dry_run:
+        SW.service()                # stop before rendering when the service key is missing
+    day = datetime.date.today().isoformat()
+    rows = SW.get("rules_list_video", select="content_id,hook_text,slides,caption,video_url,render_status",
+                  batch="eq." + a.batch)
     rows.sort(key=lambda r: int(r["content_id"].split("-")[-1]))
     if not rows:
         sys.exit("no rows in batch " + a.batch)
@@ -279,8 +298,21 @@ def main():
         else:
             info = render_slideshow(d, i // 2, out, photos, used)
         json.dump(info, open(out + "/picks.json", "w"))
-        res.append({"content_id": d["content_id"], "format": fmt, "file": out + "/deck.mp4", **info})
-        print(d["content_id"], fmt, info, flush=True)
+        item = {"content_id": d["content_id"], "format": fmt, "file": out + "/deck.mp4", **info}
+        # a deck is saved when it was rendered in this run, or when its row has no video yet
+        inscope = not (a.only and a.only != d["content_id"])
+        if not a.dry_run and inscope and os.path.exists(out + "/deck.mp4") and (not skip or not d.get("video_url")):
+            try:
+                item["video_url"] = SW.upload(f"{PREFIX}/renders/{day}/{d['content_id']}.mp4", out + "/deck.mp4")
+                patch(d["content_id"], dict(
+                    video_url=item["video_url"], format=fmt, render_status="rendered", render_error=None,
+                    rendered_at=datetime.datetime.now(datetime.timezone.utc).isoformat(),
+                    clip_key="+".join(str(n) for n in info["clips"]) if fmt == "video" else None))
+            except Exception as e:
+                item["upload_error"] = str(e)[:300]
+                print("  upload failed:", item["upload_error"], flush=True)
+        res.append(item)
+        print(d["content_id"], fmt, info, item.get("video_url", ""), flush=True)
     json.dump(res, open(os.path.join(a.out, a.batch, "manifest.json"), "w"), indent=1)
 
 

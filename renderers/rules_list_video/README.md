@@ -8,6 +8,7 @@ from the n8n writer and is never changed here.
 pip install -r requirements.txt
 python3 render_rules_list.py --batch RUL-224857 --env-file ~/pm-dashboard/.env.local
 python3 render_rules_list.py --batch RUL-224857 --only RUL-224857-3 --force
+python3 render_rules_list.py --batch RUL-224857 --dry-run
 ```
 
 The renderer splits a batch in half, in order: odd decks are text over her kitchen clips
@@ -28,6 +29,10 @@ The renderer splits a batch in half, in order: odd decks are text over her kitch
   `carousel_images` on every run and each file is checked in storage first.
 - **Font:** `~/Library/Fonts/TikTokSans[opsz,slnt,wdth,wght].ttf`, or set `RULES_LIST_FONT`.
 
-Local only for now. It writes `out/<batch>/<content_id>/deck.mp4` and `out/<batch>/manifest.json`
-(format, clips or photo ids per deck). Not built yet: upload to storage, writing `video_url`,
-`format` and `render_status` back to the table, and music.
+It writes `out/<batch>/<content_id>/deck.mp4` and `out/<batch>/manifest.json` (format, clips or
+photo ids per deck), then uploads each video to
+`kitchen-character/rules-list-video/renders/<YYYY-MM-DD>/<content_id>.mp4` and sets `video_url`,
+`format`, `render_status = rendered`, `rendered_at` and `clip_key` on the row. A deck is uploaded
+when it was rendered in this run or when its row has no video yet. The upload needs a service key
+(`SUPABASE_SERVICE_KEY`). `--dry-run` keeps everything local. Posting and scheduler fields are
+never touched. Not built yet: music.
