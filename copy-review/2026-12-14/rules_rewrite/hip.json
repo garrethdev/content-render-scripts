@@ -1,0 +1,4377 @@
+[
+ {
+  "id": "RL-W01",
+  "lane": "rules_list_video",
+  "part": "rule1",
+  "text": "I serve myself. She still hovers over the pie dish, and I still take the slice I want.",
+  "text_humanized": "I don't need her. She's still hovering over the pie dish, and I'm still taking the slice I want.",
+  "text_runner_up": "I serve myself. She's still hovering over the pie plate and I'm still scooping up the slice I want.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: The blunt opening sounds off the cuff, and taking the slice still shows her serving herself.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 4
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.65,
+   "words_before": 18,
+   "words_after": 19
+  }
+ },
+ {
+  "id": "RL-W01",
+  "lane": "rules_list_video",
+  "part": "rule2",
+  "text": "I stopped waiting for my husband to say something. He kept eating that day, and he'd keep eating now.",
+  "text_humanized": "I stopped waiting for my husband to say something. He ate all day. And he's going to keep eating.",
+  "text_runner_up": "I stopped waiting for my husband to say something. He ate every day, he will eat today.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 6: Both keep the moment she gives up waiting, but 6's blunt sentences and abrupt final 'And' sound more like a quick phone draft.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 5
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 4
+    },
+    {
+     "n": 4,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 5,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 6,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 7,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 8,
+     "keeps_facts": false,
+     "sounds_real": 5
+    }
+   ],
+   "tried": 8,
+   "usable": 8,
+   "under_cap": 8,
+   "sameness": 0.63,
+   "words_before": 19,
+   "words_after": 19
+  }
+ },
+ {
+  "id": "RL-W01",
+  "lane": "rules_list_video",
+  "part": "rule3",
+  "text": "I stopped explaining my plate. \"I'm good, thanks\" is a full sentence.",
+  "text_humanized": "No more explaining my plate. \"I'm good, thanks\" is actually a complete sentence.",
+  "text_runner_up": "When I said, \"I'm good, thanks,\" I was not beginning a sentence.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: Rewrite 2 sounds casual and keeps the bit about no longer explaining her plate, which rewrite 1 drops.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 3
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 8,
+   "usable": 2,
+   "under_cap": 2,
+   "sameness": 0.72,
+   "words_before": 12,
+   "words_after": 13
+  }
+ },
+ {
+  "id": "RL-W01",
+  "lane": "rules_list_video",
+  "part": "close",
+  "text": "I'm 46. This Easter I wore the belted dress and went back for seconds.",
+  "text_humanized": "I'm 46 years old. I wore the belted dress for Easter and had seconds.",
+  "text_runner_up": "I am 46. I put on my belted dress this Easter and went back for seconds.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: Both keep the facts, but “I’m” and “had seconds” sound more casual than “I am” and “put on my belted dress.”",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 2,
+   "under_cap": 2,
+   "sameness": 0.57,
+   "words_before": 14,
+   "words_after": 14
+  }
+ },
+ {
+  "id": "RL-W01",
+  "lane": "rules_list_video",
+  "part": "caption",
+  "text": "Who else has a holiday comment that still lives in their head?",
+  "text_humanized": "Any other holiday comment that still resides in your head?",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 3: Only 3 keeps the open-ended prompt about a holiday comment that sticks with you.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 4
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 4,
+     "keeps_facts": false,
+     "sounds_real": 8
+    }
+   ],
+   "tried": 7,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.55,
+   "words_before": 12,
+   "words_after": 10
+  }
+ },
+ {
+  "id": "RL-W02",
+  "lane": "rules_list_video",
+  "part": "rule1",
+  "text": "That I was the boring one. I was doing bedtime, lunches and laundry while he watched golf.",
+  "text_humanized": "That I was the boring one. I'm doing everything and he's watching golf.",
+  "text_runner_up": "I was the boring one. Doing the bedtime, lunches, and the laundry while he was watching golf.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: The abrupt tense shift in 2 feels like fast texting, and 4’s fragment is a close second.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 9
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 8
+    }
+   ],
+   "tried": 8,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.6,
+   "words_before": 17,
+   "words_after": 13
+  }
+ },
+ {
+  "id": "RL-W02",
+  "lane": "rules_list_video",
+  "part": "rule2",
+  "text": "That tired meant lazy. I was carrying a whole house by myself.",
+  "text_humanized": "Tired, well... I guess lazy. I was carrying a whole house by myself.",
+  "text_runner_up": "\"Tired\" meant \"lazy.\" I was carrying a whole house.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 4: 4 keeps the tired-to-lazy framing, and its hesitation sounds more spontaneous than 1's clipped wording.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 8
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 4
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 9
+    }
+   ],
+   "tried": 8,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.72,
+   "words_before": 12,
+   "words_after": 13
+  }
+ },
+ {
+  "id": "RL-W02",
+  "lane": "rules_list_video",
+  "part": "rule3",
+  "text": "That fun had to look like him. Last weekend I raced my daughter down the water slide and won.",
+  "text_humanized": "He just has to look like that. I beat my daughter on the water slide last weekend.",
+  "text_runner_up": "That's how it had to look from him. Last weekend I went down the water slide with my daughter and won.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: Both keep the water-slide win, but 2 sounds more offhand and less forced than 4.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 8,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.5,
+   "words_before": 19,
+   "words_after": 17
+  }
+ },
+ {
+  "id": "RL-W02",
+  "lane": "rules_list_video",
+  "part": "close",
+  "text": "I'm 44, divorced three years. She tells him I'm the fun one now.",
+  "text_humanized": "I'm 44, divorced three years. She tells him I'm the fun one now.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": false,
+   "note": "kept original: no rewrite kept the facts (The first two omit who she tells, and the third replaces what she tells him with what he thinks.)",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 8
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 5
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 1,
+   "words_before": 13,
+   "words_after": 13
+  }
+ },
+ {
+  "id": "RL-W02",
+  "lane": "rules_list_video",
+  "part": "caption",
+  "text": "The things they say in front of the kids hit different.",
+  "text_humanized": "Things they say in front of the kids... hits different",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 3: Only 3 keeps both the kids overhearing and how the words land, and its rough phrasing sounds natural.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 7
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 9
+    },
+    {
+     "n": 4,
+     "keeps_facts": false,
+     "sounds_real": 4
+    }
+   ],
+   "tried": 8,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.67,
+   "words_before": 11,
+   "words_after": 10
+  }
+ },
+ {
+  "id": "RL-W03",
+  "lane": "rules_list_video",
+  "part": "rule1",
+  "text": "I don't hide in the car at pickup anymore. I used to park at the far end and wait for my son to come to me.",
+  "text_humanized": "I'm not hiding in the car anymore at pickup. I used to park at the end of the line and wait for my son to find me.",
+  "text_runner_up": "I no longer hide in the car when I pick my son up. I would park at the end and wait for my son to come to me.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: The slightly awkward placement of 'at pickup' in 2 sounds more like a quick phone draft than 3's formal 'I no longer.'",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 5
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.68,
+   "words_before": 26,
+   "words_after": 27
+  }
+ },
+ {
+  "id": "RL-W03",
+  "lane": "rules_list_video",
+  "part": "rule2",
+  "text": "I don't make the joke about myself first. My son laughed when I did, and I hated teaching him that.",
+  "text_humanized": "I'm not the first person to make that joke. My son laughed when I said it, and I hate teaching him that.",
+  "text_runner_up": "I didn't make the joke about myself first. When I made it he laughed, and I hated teaching him.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: 2 keeps the moment with her son and sounds more offhand than 4.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 5
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.52,
+   "words_before": 20,
+   "words_after": 22
+  }
+ },
+ {
+  "id": "RL-W03",
+  "lane": "rules_list_video",
+  "part": "rule3",
+  "text": "I don't live in the big sweatshirt. I used to wear it in June.",
+  "text_humanized": "\"I don't live in the big sweatshirt. I wore it in June.\"",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: It keeps the June detail and sounds blunt and casual.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 7,
+   "usable": 1,
+   "under_cap": 1,
+   "sameness": 0.69,
+   "words_before": 14,
+   "words_after": 12
+  }
+ },
+ {
+  "id": "RL-W03",
+  "lane": "rules_list_video",
+  "part": "close",
+  "text": "I'm 43. Last month I walked right up to the gate in a t-shirt, and my son ran to me.",
+  "text_humanized": "I am 43 and last month, I walked directly up to the gate in a t-shirt and my son ran to me.",
+  "text_runner_up": "I am 43 years old. Last month I walked right up to the gate with a t-shirt on and my son came running to me.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: Both keep the facts, but 2 reads more like a quick phone-typed run-on.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 4
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 2,
+   "under_cap": 2,
+   "sameness": 0.71,
+   "words_before": 20,
+   "words_after": 22
+  }
+ },
+ {
+  "id": "RL-W03",
+  "lane": "rules_list_video",
+  "part": "caption",
+  "text": "Kids say things. What did one say to you that stuck?",
+  "text_humanized": "What did a kid say to you that got stuck in your mind?",
+  "text_runner_up": "What did one kid say to you that made it stick?",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: Both keep the original question, but 1 changes the phrasing more, while 2 adds an unsupported ‘about you’ detail.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 7
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.5,
+   "words_before": 11,
+   "words_after": 13
+  }
+ },
+ {
+  "id": "RL-W04",
+  "lane": "rules_list_video",
+  "part": "rule1",
+  "text": "A gift with a message attached isn't a gift. I said thank you and put the card in a drawer.",
+  "text_humanized": "If you attach a message to your gift then that's not a gift. I said thank you and put the card in my drawer.",
+  "text_runner_up": "A gift that comes with a note to me isn't a gift. \"Thank you.\" I put the card in a drawer.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: 2 keeps the facts and has a loose, off-the-cuff rhythm; 4 feels a little more staged.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 7
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 5,
+     "keeps_facts": false,
+     "sounds_real": 4
+    },
+    {
+     "n": 6,
+     "keeps_facts": false,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 8,
+   "usable": 6,
+   "under_cap": 6,
+   "sameness": 0.64,
+   "words_before": 20,
+   "words_after": 24
+  }
+ },
+ {
+  "id": "RL-W04",
+  "lane": "rules_list_video",
+  "part": "rule2",
+  "text": "I don't laugh along anymore. He laughed that day, so I laughed too so it wouldn't be weird.",
+  "text_humanized": "I don't laugh the same anymore. I laughed that day because he did. So it didn't feel weird.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: Only 2 keeps him as the person she laughed along with, and its choppy ending sounds natural.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 5
+    }
+   ],
+   "tried": 7,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.5,
+   "words_before": 18,
+   "words_after": 18
+  }
+ },
+ {
+  "id": "RL-W04",
+  "lane": "rules_list_video",
+  "part": "rule3",
+  "text": "I move on my own terms. I walk every morning before the kids are up, and nobody bought me that.",
+  "text_humanized": "I do my own thing. I get up in the morning and walk before the kids wake up. And nobody bought me that.",
+  "text_runner_up": "I walk the dog in my own way. I walk the dog every morning before the kids wake up and they didn't buy me that.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 3: 3 keeps the meaning and sounds offhand, while 2 repeats 'I walk the dog' awkwardly.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 3
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 4,
+     "keeps_facts": false,
+     "sounds_real": 5
+    }
+   ],
+   "tried": 8,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.6,
+   "words_before": 20,
+   "words_after": 23
+  }
+ },
+ {
+  "id": "RL-W04",
+  "lane": "rules_list_video",
+  "part": "close",
+  "text": "I'm 47. The membership ran out unused. The jeans I wore before kids zip again.",
+  "text_humanized": "47. Membership's run out. Jeans I wore before kids are back in.",
+  "text_runner_up": "47. Membership expires unused. Jeans I wore before having kids zip. Again.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: 2 sounds like a quick phone post and reads less like the original than 4 does.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 3
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 3
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 8,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.44,
+   "words_before": 15,
+   "words_after": 12
+  }
+ },
+ {
+  "id": "RL-W04",
+  "lane": "rules_list_video",
+  "part": "caption",
+  "text": "Has anyone else gotten a gift that was really a message?",
+  "text_humanized": "Has anyone ever gotten a gift that ended up being a message?",
+  "text_runner_up": "Has anyone else gotten gifts that were actually messages?",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 4: Both sound casual, but 4 changes the sentence shape more with “ended up being.”",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 4
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 5
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 8
+    }
+   ],
+   "tried": 8,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.7,
+   "words_before": 11,
+   "words_after": 12
+  }
+ },
+ {
+  "id": "RL-W05",
+  "lane": "rules_list_video",
+  "part": "rule1",
+  "text": "He was talking about himself. He'd already found someone.",
+  "text_humanized": "Well he was talking about himself, he found someone already.",
+  "text_runner_up": "What he was saying was about him. He had already found someone.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: The casual “Well” and run-on phrasing make 1 sound more like a quick text than 2.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 9
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 4
+    },
+    {
+     "n": 4,
+     "keeps_facts": false,
+     "sounds_real": 5
+    }
+   ],
+   "tried": 8,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.53,
+   "words_before": 9,
+   "words_after": 10
+  }
+ },
+ {
+  "id": "RL-W05",
+  "lane": "rules_list_video",
+  "part": "rule2",
+  "text": "Two kids isn't a flaw. They're the reason I got up every morning and walked.",
+  "text_humanized": "Two kids isn't a bad thing. It's what got me up in the mornings and out the door.",
+  "text_runner_up": "There's nothing wrong with two kids. They're why I got up each morning and walked.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: The rough grammar and casual “out the door” make 1 sound more spontaneous than 3.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 4
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 4
+    }
+   ],
+   "tried": 8,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.42,
+   "words_before": 15,
+   "words_after": 18
+  }
+ },
+ {
+  "id": "RL-W05",
+  "lane": "rules_list_video",
+  "part": "rule3",
+  "text": "Being wanted was never the goal. I wanted to sit on the floor with my kids and get back up easy.",
+  "text_humanized": "I never wanted to be wanted, I wanted to sit down on the floor with my kids and then get up again easy.",
+  "text_runner_up": "I didn't want to be wanted. I just wanted to sit on the floor with my kids, and get back up and start all over easy.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 5: 5 rolls both thoughts into one casual run-on, while 4 has a similarly rough rhythm but a more familiar two-sentence shape.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 8
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 7
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 5,
+     "keeps_facts": true,
+     "sounds_real": 9
+    },
+    {
+     "n": 6,
+     "keeps_facts": true,
+     "sounds_real": 4
+    },
+    {
+     "n": 7,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 7,
+   "under_cap": 7,
+   "sameness": 0.68,
+   "words_before": 21,
+   "words_after": 23
+  }
+ },
+ {
+  "id": "RL-W05",
+  "lane": "rules_list_video",
+  "part": "close",
+  "text": "I'm 45. Last week I carried my youngest up the stairs to bed, the whole way.",
+  "text_humanized": "I'm 45. Last week, I carried my youngest to bed up the stairs.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: Rewrite 2 keeps the carrying, while rewrite 1 changes it to dragging.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 7
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 2,
+   "under_cap": 2,
+   "sameness": 0.62,
+   "words_before": 16,
+   "words_after": 13
+  }
+ },
+ {
+  "id": "RL-W05",
+  "lane": "rules_list_video",
+  "part": "caption",
+  "text": "What did he get wrong about you?",
+  "text_humanized": "What went wrong with his picture of you?",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: The first keeps the focus on what he misunderstood, while the second adds that he said what he got wrong.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 5
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 5,
+   "usable": 2,
+   "under_cap": 2,
+   "sameness": 0.4,
+   "words_before": 7,
+   "words_after": 8
+  }
+ },
+ {
+  "id": "RL-W06",
+  "lane": "rules_list_video",
+  "part": "rule1",
+  "text": "I sit where I want. I used to stand in the kitchen for the whole party.",
+  "text_humanized": "It's where I wanna sit. I used to have to stand in the kitchen for the whole party.",
+  "text_runner_up": "I sit where I want. I stood in the kitchen the whole time.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: The fragment and “wanna” give 2 a more offhand phone-typed feel than 1.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 4
+    }
+   ],
+   "tried": 7,
+   "usable": 3,
+   "under_cap": 0,
+   "sameness": 0.76,
+   "words_before": 16,
+   "words_after": 18
+  }
+ },
+ {
+  "id": "RL-W06",
+  "lane": "rules_list_video",
+  "part": "rule2",
+  "text": "I don't wait for my husband to back me up. He was cutting the cake and acted like he didn't hear.",
+  "text_humanized": "I won't wait for my husband to support me. He was cutting the cake and just ignored me.",
+  "text_runner_up": "I don't expect my husband to back me up. He was cutting the cake and wasn't paying attention.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: “Just ignored me” keeps the sense that he chose not to respond and sounds more offhand than “wasn’t paying attention.”",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 4
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 4,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 5,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 5,
+   "under_cap": 5,
+   "sameness": 0.62,
+   "words_before": 21,
+   "words_after": 18
+  }
+ },
+ {
+  "id": "RL-W06",
+  "lane": "rules_list_video",
+  "part": "rule3",
+  "text": "I stay for the whole thing. I used to leave right before the group photo.",
+  "text_humanized": "I'll stay for the whole time. Used to leave before the group picture.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: It keeps the contrast between staying the whole time and leaving before the photo, and the fragment sounds casual.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 7,
+   "usable": 1,
+   "under_cap": 1,
+   "sameness": 0.71,
+   "words_before": 15,
+   "words_after": 13
+  }
+ },
+ {
+  "id": "RL-W06",
+  "lane": "rules_list_video",
+  "part": "close",
+  "text": "I'm 48. At the last party I sat on the couch between both skinny aunts, with room to spare.",
+  "text_humanized": "48, I last went to a party, sat on the couch between both of my skinny aunts, with plenty of room left.",
+  "text_runner_up": "I'm 48. At the last party I was sitting on the couch, between both of my skinny aunts.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: Both keep the couch scene, but 2's clipped opening and run-on rhythm sound more like a quick phone message.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 4
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.54,
+   "words_before": 19,
+   "words_after": 22
+  }
+ },
+ {
+  "id": "RL-W06",
+  "lane": "rules_list_video",
+  "part": "caption",
+  "text": "Do you have a family party seat story too?",
+  "text_humanized": "Do you have a family story of a party seat?",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: Rewrite 2 keeps the family party seat question, while rewrite 1 drops the party and adds a call to share.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 2
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 5
+    }
+   ],
+   "tried": 6,
+   "usable": 2,
+   "under_cap": 2,
+   "sameness": 0.63,
+   "words_before": 9,
+   "words_after": 10
+  }
+ },
+ {
+  "id": "RL-W07",
+  "lane": "rules_list_video",
+  "part": "rule1",
+  "text": "I try it on before anyone tells me my size. Sometimes I surprise myself.",
+  "text_humanized": "I put it on without anyone telling me what my size is. Sometimes I shock myself.",
+  "text_runner_up": "I get it on before someone tells me my size. Sometimes I'm surprised at myself.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: Both keep the try-on before anyone gives her size, but 1 changes the sentence shape more.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.6,
+   "words_before": 14,
+   "words_after": 16
+  }
+ },
+ {
+  "id": "RL-W07",
+  "lane": "rules_list_video",
+  "part": "rule2",
+  "text": "I shop alone or with my daughter, never with someone who sighs outside the fitting room.",
+  "text_humanized": "I'm shopping alone or with my daughter but never with a person who sighs outside of the fitting room.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 4: Only 4 keeps both who she shops with and where the sighing happens.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 7
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.69,
+   "words_before": 16,
+   "words_after": 19
+  }
+ },
+ {
+  "id": "RL-W07",
+  "lane": "rules_list_video",
+  "part": "rule3",
+  "text": "I don't buy the bigger size just in case. Just in case never came.",
+  "text_humanized": "I don't want to buy the larger size just in case. 'Just in case' never comes.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 3: Only 3 keeps both the decision to skip the larger size and the point that the need never came up.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 7
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 4
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.67,
+   "words_before": 14,
+   "words_after": 16
+  }
+ },
+ {
+  "id": "RL-W07",
+  "lane": "rules_list_video",
+  "part": "close",
+  "text": "I'm 46. Last week a saleswoman handed me a medium and it fit. Nobody sighed.",
+  "text_humanized": "I am 46. Last week a saleswoman gave me a medium and it fitted. No one took notice.",
+  "text_runner_up": "I am 46. Last week, a saleswoman offered me a medium and it fit. There was no \"sigh.\"",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: Both keep the fitting event, but rewrite 1 sounds less staged than the quoted “sigh” in rewrite 2.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 5
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 4
+    }
+   ],
+   "tried": 8,
+   "usable": 2,
+   "under_cap": 2,
+   "sameness": 0.61,
+   "words_before": 15,
+   "words_after": 18
+  }
+ },
+ {
+  "id": "RL-W07",
+  "lane": "rules_list_video",
+  "part": "caption",
+  "text": "Who used to sigh outside your fitting room?",
+  "text_humanized": "Who used to sigh at the fitting room door?",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 3: Only 3 keeps the sighing habitual; 1 and 2 read like a single occasion.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 8
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 7
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.59,
+   "words_before": 8,
+   "words_after": 9
+  }
+ },
+ {
+  "id": "RL-W08",
+  "lane": "rules_list_video",
+  "part": "rule1",
+  "text": "I don't change in the car anymore. I used to wait until everyone was already in the water.",
+  "text_humanized": "\"oh no, I don't change now in the car. I'd wait until everybody was already in the water\"",
+  "text_runner_up": "I don't change in the car anymore, I used to wait till all of them were in the water.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: The lowercase opening and awkward word order make 1 feel more spontaneous than 3.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 9
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 8
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.61,
+   "words_before": 18,
+   "words_after": 18
+  }
+ },
+ {
+  "id": "RL-W08",
+  "lane": "rules_list_video",
+  "part": "rule2",
+  "text": "My kids learn from what I do, not what I say. My daughter asked me later if her swimsuit was okay too.",
+  "text_humanized": "My kids learn from what I do not from what I say. And my daughter asked me this morning \"was the swimsuit fine with you mom?\".",
+  "text_runner_up": "My kids learned by what I did more than by what I said. My daughter asked me after what her swimsuit was okay too.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: The casual quote and uneven punctuation make 1 feel like a quick phone post, while 2 is rough but harder to read.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 9
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 4
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 4
+    }
+   ],
+   "tried": 8,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.63,
+   "words_before": 22,
+   "words_after": 26
+  }
+ },
+ {
+  "id": "RL-W08",
+  "lane": "rules_list_video",
+  "part": "rule3",
+  "text": "I get in the water. My husband was reading on the dock that day and never looked up.",
+  "text_humanized": "I jump in the water. My husband is on the dock and reading, and hasn't looked up.",
+  "text_runner_up": "I was getting in the water. My husband was reading on the dock that day and was not paying any attention.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: The first has the most offhand rhythm, and the third sounds casual but sticks closer to the original structure.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 4
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.69,
+   "words_before": 18,
+   "words_after": 17
+  }
+ },
+ {
+  "id": "RL-W08",
+  "lane": "rules_list_video",
+  "part": "close",
+  "text": "I'm 44. This summer I jumped off that same dock with my kids, same swimsuit.",
+  "text_humanized": "I'm 44. I jumped off the same dock with my kids this summer in the same swimsuit.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: It keeps the facts, but smoothing out the swimsuit fragment makes it sound tidier.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 4
+    }
+   ],
+   "tried": 8,
+   "usable": 1,
+   "under_cap": 1,
+   "sameness": 0.69,
+   "words_before": 15,
+   "words_after": 17
+  }
+ },
+ {
+  "id": "RL-W08",
+  "lane": "rules_list_video",
+  "part": "caption",
+  "text": "The lake comments are always the worst. Anyone else?",
+  "text_humanized": "Anyone else always finds the lake comments to be the worst? -_-",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: The grammar slip and emoticon feel casual, and the question was already in the original.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 8
+    }
+   ],
+   "tried": 7,
+   "usable": 1,
+   "under_cap": 1,
+   "sameness": 0.38,
+   "words_before": 9,
+   "words_after": 12
+  }
+ },
+ {
+  "id": "RL-W09",
+  "lane": "rules_list_video",
+  "part": "rule1",
+  "text": "Having two babies. Of course I wasn't the woman he married. I grew two people.",
+  "text_humanized": "I am the woman who had two babies. I am not the woman he married. I grew two babies.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: It keeps the meaning, but the repeated phrasing feels stiff.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 4
+    }
+   ],
+   "tried": 8,
+   "usable": 1,
+   "under_cap": 1,
+   "sameness": 0.59,
+   "words_before": 15,
+   "words_after": 19
+  }
+ },
+ {
+  "id": "RL-W09",
+  "lane": "rules_list_video",
+  "part": "rule2",
+  "text": "Ordering what I wanted. He watched every bite that night and said nothing to the waiter.",
+  "text_humanized": "I told him what I was having. He watched every bite that night and didn't speak to the waiter.",
+  "text_runner_up": "He ordered what he wanted. He watched everything he ate that night, but said nothing to the waiter.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: Rewrite 2 sounds more casual and keeps the narrator choosing her meal, while rewrite 1 makes it his order.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 3
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 2,
+   "under_cap": 2,
+   "sameness": 0.69,
+   "words_before": 16,
+   "words_after": 19
+  }
+ },
+ {
+  "id": "RL-W09",
+  "lane": "rules_list_video",
+  "part": "rule3",
+  "text": "Being tired. I was raising our kids while he was out with his friends three nights a week.",
+  "text_humanized": "Being tired. I was raising our kids while he was out with his friends three nights a week.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": false,
+   "note": "kept original: no rewrite kept the facts (The rewrite says kids were home but leaves out that she was raising their kids while he went out.)",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 5
+    }
+   ],
+   "tried": 8,
+   "usable": 1,
+   "under_cap": 1,
+   "sameness": 1,
+   "words_before": 18,
+   "words_after": 18
+  }
+ },
+ {
+  "id": "RL-W09",
+  "lane": "rules_list_video",
+  "part": "close",
+  "text": "I'm 49. He was right. I'm not her. I hiked six miles with my son last Sunday.",
+  "text_humanized": "I am 49. He was right. I'm not her. I just hiked six miles with my son last Sunday.",
+  "text_runner_up": "I'm 49. He was right. I'm not her. I hiked 6 miles with my son last Sunday.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: Both sound casual and abrupt, but 2 changes the rhythm more than 3’s digit swap.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 8
+    }
+   ],
+   "tried": 5,
+   "usable": 3,
+   "under_cap": 0,
+   "sameness": 0.89,
+   "words_before": 17,
+   "words_after": 19
+  }
+ },
+ {
+  "id": "RL-W09",
+  "lane": "rules_list_video",
+  "part": "caption",
+  "text": "Were you ever told you weren't the woman he married?",
+  "text_humanized": "Ever been told you were not the woman he married?",
+  "text_runner_up": "You might have been told you're not the woman he married",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 3: The clipped opening in 3 sounds like a quick text, while 1 feels a little more deliberate.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 4
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 8
+    }
+   ],
+   "tried": 7,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.7,
+   "words_before": 10,
+   "words_after": 10
+  }
+ },
+ {
+  "id": "RL-W10",
+  "lane": "rules_list_video",
+  "part": "rule1",
+  "text": "I sit down without checking the chair first. I used to test every chair with my hand.",
+  "text_humanized": "I sat down without checking the chair. Used to check every chair before sitting on it with my hands.",
+  "text_runner_up": "I sit down without checking the chair first. (I used to touch the chair with my hand to check it first.)",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 5: The dropped ‘I’ and awkward phrasing in 5 feel more offhand than the parenthetical in 6.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 5
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 5,
+     "keeps_facts": true,
+     "sounds_real": 9
+    },
+    {
+     "n": 6,
+     "keeps_facts": true,
+     "sounds_real": 8
+    }
+   ],
+   "tried": 8,
+   "usable": 6,
+   "under_cap": 6,
+   "sameness": 0.61,
+   "words_before": 17,
+   "words_after": 19
+  }
+ },
+ {
+  "id": "RL-W10",
+  "lane": "rules_list_video",
+  "part": "rule2",
+  "text": "I don't accept \"she didn't mean it.\" My husband said it that night, and I let it go. Not anymore.",
+  "text_humanized": "I don't buy \"she didn't mean it.\" He said that that night. I let it go. He said it. I don't let it go.",
+  "text_runner_up": "I've never been one for \"she didn't mean it.\" He said it that night and I just moved on. Never again.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 3: The repetition in 3 feels like rushed phone typing, and it keeps the shift from letting it go then to refusing to now.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 5
+    },
+    {
+     "n": 5,
+     "keeps_facts": false,
+     "sounds_real": 3
+    }
+   ],
+   "tried": 8,
+   "usable": 5,
+   "under_cap": 5,
+   "sameness": 0.55,
+   "words_before": 20,
+   "words_after": 24
+  }
+ },
+ {
+  "id": "RL-W10",
+  "lane": "rules_list_video",
+  "part": "rule3",
+  "text": "I don't skip family dinners to avoid her. I used to say I had a headache.",
+  "text_humanized": "I'm not skipping my family dinners to get away from her. I used to say I had a headache.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: It keeps the same meaning, and the abrupt jump to the headache excuse sounds natural.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 8,
+   "usable": 1,
+   "under_cap": 1,
+   "sameness": 0.69,
+   "words_before": 16,
+   "words_after": 19
+  }
+ },
+ {
+  "id": "RL-W10",
+  "lane": "rules_list_video",
+  "part": "close",
+  "text": "I'm 45. Last Thanksgiving I sat in that same chair and crossed my legs.",
+  "text_humanized": "I'm 45. Last Thanksgiving I was sitting in that chair, crossing my legs.",
+  "text_runner_up": "I'm 45. I sat here in this very chair last Thanksgiving and crossed my legs.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 3: Both sound casual, but 3 has a looser rhythm and changes the sentence shape more.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 4
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 5
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 8,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.67,
+   "words_before": 14,
+   "words_after": 13
+  }
+ },
+ {
+  "id": "RL-W10",
+  "lane": "rules_list_video",
+  "part": "caption",
+  "text": "What's a comment you still think about every time you sit down?",
+  "text_humanized": "What is the comment you are still thinking of every time you sit down?",
+  "text_runner_up": "What's the most common comment you think of every time you sit down?",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: Rewrite 1 keeps the original question, while rewrite 2 adds a ranking with “most common.”",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 5
+    }
+   ],
+   "tried": 5,
+   "usable": 2,
+   "under_cap": 2,
+   "sameness": 0.62,
+   "words_before": 12,
+   "words_after": 14
+  }
+ },
+ {
+  "id": "RL-W11",
+  "lane": "rules_list_video",
+  "part": "rule1",
+  "text": "A compliment that starts with \"at least\" isn't one.",
+  "text_humanized": "\"at least\" doesn't begin a compliment.",
+  "text_runner_up": "\"At least...\" is not a compliment.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 3: Both keep the point, but 3’s lowercase opening and blunt phrasing feel more off-the-cuff.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 2
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 5
+    },
+    {
+     "n": 5,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 6,
+     "keeps_facts": true,
+     "sounds_real": 4
+    },
+    {
+     "n": 7,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 7,
+   "under_cap": 7,
+   "sameness": 0.27,
+   "words_before": 9,
+   "words_after": 6
+  }
+ },
+ {
+  "id": "RL-W11",
+  "lane": "rules_list_video",
+  "part": "rule2",
+  "text": "I go dancing anyway. My sister takes me every other Friday.",
+  "text_humanized": "I'll go dancing anyway. Every other Friday I go with my sister.",
+  "text_runner_up": "I don't want to go dancing, but my sister takes me every other Friday.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: 1 sounds less polished than 3, while 2 flips who takes whom.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 8
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 4
+    }
+   ],
+   "tried": 6,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.43,
+   "words_before": 11,
+   "words_after": 12
+  }
+ },
+ {
+  "id": "RL-W11",
+  "lane": "rules_list_video",
+  "part": "rule3",
+  "text": "I don't ask anyone's permission to have fun.",
+  "text_humanized": "\"I don't ask permission from anyone to have fun.\"",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 3: Only 3 keeps the speaker as the person who doesn't ask permission.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 3
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 7
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.59,
+   "words_before": 8,
+   "words_after": 9
+  }
+ },
+ {
+  "id": "RL-W11",
+  "lane": "rules_list_video",
+  "part": "close",
+  "text": "I'm 47. I danced at my cousin's wedding until they turned the lights on.",
+  "text_humanized": "I'm 47. At my cousin's wedding, I danced until they turned on the lights.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: It keeps the facts, but the second sentence feels neatly arranged.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 4
+    }
+   ],
+   "tried": 6,
+   "usable": 1,
+   "under_cap": 1,
+   "sameness": 0.64,
+   "words_before": 14,
+   "words_after": 14
+  }
+ },
+ {
+  "id": "RL-W11",
+  "lane": "rules_list_video",
+  "part": "caption",
+  "text": "Anyone else get the at least compliment?",
+  "text_humanized": "Has anyone else received the atleast compliment?",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 3: Only 3 still asks whether anyone else got that specific compliment.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 4
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 4,
+     "keeps_facts": false,
+     "sounds_real": 5
+    }
+   ],
+   "tried": 7,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.57,
+   "words_before": 7,
+   "words_after": 7
+  }
+ },
+ {
+  "id": "RL-W12",
+  "lane": "rules_list_video",
+  "part": "rule1",
+  "text": "I know \"maybe next time\" means no, and kids know it too.",
+  "text_humanized": "Kids know when \"maybe next time\" means \"no.\" I do.",
+  "text_runner_up": "\"I know what 'maybe next time' means, it means 'no'! Kids know that, too!\"",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 3: The abrupt “I do” sounds off the cuff and puts the speaker’s point last.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 3
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 9
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.45,
+   "words_before": 12,
+   "words_after": 10
+  }
+ },
+ {
+  "id": "RL-W12",
+  "lane": "rules_list_video",
+  "part": "rule2",
+  "text": "I say yes first and figure out the rest after.",
+  "text_humanized": "I always say yes first, then figure out the details.",
+  "text_runner_up": "I answer yes first and then work out the rest.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 7: 7 keeps the first-person habit and sounds more offhand than 8.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 4
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 4
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 3
+    },
+    {
+     "n": 4,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 5,
+     "keeps_facts": true,
+     "sounds_real": 5
+    },
+    {
+     "n": 6,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 7,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 8,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 8,
+   "under_cap": 8,
+   "sameness": 0.6,
+   "words_before": 10,
+   "words_after": 10
+  }
+ },
+ {
+  "id": "RL-W12",
+  "lane": "rules_list_video",
+  "part": "rule3",
+  "text": "I stopped standing at the bottom taking pictures. Her dad can take them.",
+  "text_humanized": "So much for me standing at the bottom taking pictures. Her dad can do it better.",
+  "text_runner_up": "I stopped doing the picture-taking standing at the bottom. Her dad takes pictures.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: “So much for me” sounds spontaneous and still makes it clear she stopped taking pictures.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.62,
+   "words_before": 13,
+   "words_after": 16
+  }
+ },
+ {
+  "id": "RL-W12",
+  "lane": "rules_list_video",
+  "part": "close",
+  "text": "I'm 43. Last Saturday we did the big slide together, twice.",
+  "text_humanized": "Okay, I'm 43. We did the big slide twice last Saturday.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: The casual “Okay” sounds natural, and “we” still makes it clear they rode together.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 7,
+   "usable": 1,
+   "under_cap": 1,
+   "sameness": 0.64,
+   "words_before": 11,
+   "words_after": 11
+  }
+ },
+ {
+  "id": "RL-W12",
+  "lane": "rules_list_video",
+  "part": "caption",
+  "text": "What did you used to say maybe next time to?",
+  "text_humanized": "What do you normally used to say, \"Maybe next time\" to?",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 6: Only 6 still asks what you habitually said “maybe next time” to.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 4
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 4,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 5,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 6,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 7,
+     "keeps_facts": false,
+     "sounds_real": 7
+    },
+    {
+     "n": 8,
+     "keeps_facts": false,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 8,
+   "usable": 8,
+   "under_cap": 8,
+   "sameness": 0.57,
+   "words_before": 10,
+   "words_after": 11
+  }
+ },
+ {
+  "id": "RL-W13",
+  "lane": "rules_list_video",
+  "part": "rule1",
+  "text": "I don't compete with women he dated in 1998.",
+  "text_humanized": "I never competed with any of the women he dated in 1998.",
+  "text_runner_up": "You will not find me competing with women he dated in 1998.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 3: Both keep the same people and core claim, but 3 sounds more offhand than 2.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 4
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 5
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.67,
+   "words_before": 9,
+   "words_after": 12
+  }
+ },
+ {
+  "id": "RL-W13",
+  "lane": "rules_list_video",
+  "part": "rule2",
+  "text": "I stopped waiting for my husband to defend me. He looked at his plate and asked for the gravy.",
+  "text_humanized": "I stopped waiting for my husband to defend me. \"Oh. You want some gravy?\" He pointed to his plate.",
+  "text_runner_up": "I'm not bothering to wait for my husband to defend me anymore. He was looking at his dinner and asked for the gravy.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: The abrupt dialogue in 1 feels more spontaneous than the casual but more straightforward phrasing in 2.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 4
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.58,
+   "words_before": 19,
+   "words_after": 19
+  }
+ },
+ {
+  "id": "RL-W13",
+  "lane": "rules_list_video",
+  "part": "rule3",
+  "text": "I eat the potatoes.",
+  "text_humanized": "I've eaten the potatoes.",
+  "text_runner_up": "I am eating the potatoes.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 5: Both keep the same eater and the same potatoes, but 5’s contraction sounds more like a quick phone message.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 2
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 3
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 2
+    },
+    {
+     "n": 4,
+     "keeps_facts": false,
+     "sounds_real": 7
+    },
+    {
+     "n": 5,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 6,
+     "keeps_facts": true,
+     "sounds_real": 5
+    },
+    {
+     "n": 7,
+     "keeps_facts": true,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 8,
+   "usable": 7,
+   "under_cap": 7,
+   "sameness": 0.5,
+   "words_before": 4,
+   "words_after": 4
+  }
+ },
+ {
+  "id": "RL-W13",
+  "lane": "rules_list_video",
+  "part": "close",
+  "text": "I'm 46. Last Christmas she asked me where I got my dress.",
+  "text_humanized": "I am 46. She asked me last Christmas where I got my dress.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: It keeps the facts and has a blunt rhythm, though “I am” sounds a little formal.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 4,
+   "usable": 1,
+   "under_cap": 1,
+   "sameness": 0.72,
+   "words_before": 12,
+   "words_after": 13
+  }
+ },
+ {
+  "id": "RL-W13",
+  "lane": "rules_list_video",
+  "part": "caption",
+  "text": "What's the strangest thing an in-law said at dinner?",
+  "text_humanized": "What was the strangest thing one of your in-laws said at dinner?",
+  "text_runner_up": "What's the most bizarre thing you've heard an in-law say at dinner?",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: Both keep the same question, but 'strangest thing' sounds more offhand than 'most bizarre thing.'",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 5
+    }
+   ],
+   "tried": 8,
+   "usable": 2,
+   "under_cap": 2,
+   "sameness": 0.57,
+   "words_before": 9,
+   "words_after": 12
+  }
+ },
+ {
+  "id": "RL-W14",
+  "lane": "rules_list_video",
+  "part": "rule1",
+  "text": "I don't laugh at jokes about me. His friends laughed, and he waited for me to laugh too.",
+  "text_humanized": "I am not laughing at jokes about me. His friends are laughing, he is waiting for me to laugh too.",
+  "text_runner_up": "I did not laugh jokes about me. His friends laughed, and he wanted me to laugh.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: Rewrite 2 keeps the same moment and sounds more like a quick text than rewrite 3.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 4
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 4,
+     "keeps_facts": false,
+     "sounds_real": 3
+    }
+   ],
+   "tried": 8,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.68,
+   "words_before": 18,
+   "words_after": 20
+  }
+ },
+ {
+  "id": "RL-W14",
+  "lane": "rules_list_video",
+  "part": "rule2",
+  "text": "I don't stay seated to keep the peace. I get up and do things, even when nobody asked.",
+  "text_humanized": "I don't just sit there and keep the peace. I stand and do stuff, even if no one asked me to.",
+  "text_runner_up": "\"I don't sit still to keep the peace. I get up and do things, even if nobody asked me to.\"",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 5: Both keep the meaning, but 5’s casual “do stuff” sounds more like a quick phone post.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 3
+    },
+    {
+     "n": 4,
+     "keeps_facts": false,
+     "sounds_real": 4
+    },
+    {
+     "n": 5,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 6,
+     "keeps_facts": true,
+     "sounds_real": 4
+    }
+   ],
+   "tried": 8,
+   "usable": 6,
+   "under_cap": 6,
+   "sameness": 0.46,
+   "words_before": 18,
+   "words_after": 21
+  }
+ },
+ {
+  "id": "RL-W14",
+  "lane": "rules_list_video",
+  "part": "rule3",
+  "text": "I don't let a nickname decide who I am.",
+  "text_humanized": "I won't let a nickname define me.",
+  "text_runner_up": "I don't let my nickname define me.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 5: Both sound casual and keep the meaning, but 5 changes the original’s phrasing more.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 4
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 4
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 5,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 6,
+     "keeps_facts": true,
+     "sounds_real": 4
+    }
+   ],
+   "tried": 8,
+   "usable": 6,
+   "under_cap": 6,
+   "sameness": 0.5,
+   "words_before": 9,
+   "words_after": 7
+  }
+ },
+ {
+  "id": "RL-W14",
+  "lane": "rules_list_video",
+  "part": "close",
+  "text": "I'm 48. Last month I helped my son carry his actual couch up three flights into his dorm.",
+  "text_humanized": "I'm 48 years old. Last month I assisted my son in moving his real couch up three flights of stairs into his dorm.",
+  "text_runner_up": "I'm 48. Last month, my son needed help carrying his real couch up three flights of stairs into his dorm.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: Rewrite 1 sounds stiff, but rewrite 2 never says she actually helped her son.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 3
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 2,
+   "under_cap": 2,
+   "sameness": 0.68,
+   "words_before": 18,
+   "words_after": 23
+  }
+ },
+ {
+  "id": "RL-W14",
+  "lane": "rules_list_video",
+  "part": "caption",
+  "text": "Did anyone else have a nickname they hated?",
+  "text_humanized": "Did any of you have a nickname that you hated?",
+  "text_runner_up": "Has anybody else ever had a nickname that they hated?",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: “Any of you” sounds like a quick group post, while “anybody else ever” is a little wordier.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 6,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.56,
+   "words_before": 8,
+   "words_after": 10
+  }
+ },
+ {
+  "id": "RL-W15",
+  "lane": "rules_list_video",
+  "part": "rule1",
+  "text": "I sit in the front row now. I used to stand at the back so nobody would look at me.",
+  "text_humanized": "I'm in the front row. I used to be standing at the back so I wouldn't be stared at.",
+  "text_runner_up": "I'm sitting in the front now. Before, I was in the back of the classroom so nobody would look at me.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: The clunky “used to be standing” feels more off-the-cuff than the tidier phrasing in 2 and 3.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 5
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 4
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.51,
+   "words_before": 20,
+   "words_after": 19
+  }
+ },
+ {
+  "id": "RL-W15",
+  "lane": "rules_list_video",
+  "part": "rule2",
+  "text": "I stopped saying \"I'm just the mom.\" I'm a person too.",
+  "text_humanized": "I'm done with \"I'm just the mom\" I'm a person.",
+  "text_runner_up": "\"I'm just the mom,\" I used to say. I am a person too.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: All three keep the facts, but 2 feels the most off-the-cuff and 3 changes the opening more than 1.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 4
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 9
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 5
+    }
+   ],
+   "tried": 7,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.48,
+   "words_before": 11,
+   "words_after": 10
+  }
+ },
+ {
+  "id": "RL-W15",
+  "lane": "rules_list_video",
+  "part": "rule3",
+  "text": "I take care of me while he's at practice. I walk the track instead of sitting in the car.",
+  "text_humanized": "I do stuff while he's at practice. I walk the track rather than sit in the car.",
+  "text_runner_up": "I make sure that I take care of me while he goes to practice. I go the track instead of staying in the car.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 3: The blunt 'I do stuff' sounds more like a quick phone post than the awkward 'I go the track.'",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 4,
+     "keeps_facts": false,
+     "sounds_real": 4
+    },
+    {
+     "n": 5,
+     "keeps_facts": true,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 8,
+   "usable": 5,
+   "under_cap": 5,
+   "sameness": 0.67,
+   "words_before": 19,
+   "words_after": 17
+  }
+ },
+ {
+  "id": "RL-W15",
+  "lane": "rules_list_video",
+  "part": "close",
+  "text": "I'm 45. At the spring concert the same mom asked if I'd been on vacation.",
+  "text_humanized": "I'm 45. \"You went on vacation?\" the same mom at the spring concert asked.",
+  "text_runner_up": "I'm 45. The same mom asked if I had been on vacation at the spring concert.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: The first sounds more offhand, while the second makes it a little unclear where the question was asked.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 5
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.41,
+   "words_before": 15,
+   "words_after": 14
+  }
+ },
+ {
+  "id": "RL-W15",
+  "lane": "rules_list_video",
+  "part": "caption",
+  "text": "Has anyone ever mistaken you for older? How did you handle it?",
+  "text_humanized": "Have you ever been mistaken for older? How did you react?",
+  "text_runner_up": "Have you ever been mistaken for being older? How did you deal with it?",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 4: Both keep the original meaning, but 4 sounds more like a quick text.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 4
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 4
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 4
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 5,
+     "keeps_facts": true,
+     "sounds_real": 5
+    }
+   ],
+   "tried": 8,
+   "usable": 5,
+   "under_cap": 5,
+   "sameness": 0.61,
+   "words_before": 12,
+   "words_after": 11
+  }
+ },
+ {
+  "id": "RL-W16",
+  "lane": "rules_list_video",
+  "part": "rule1",
+  "text": "I stopped telling people who bet against me.",
+  "text_humanized": "I didn't tell people who bet against me anymore.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: Only 2 keeps the same people and the act of no longer telling them.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 3
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 8
+    },
+    {
+     "n": 4,
+     "keeps_facts": false,
+     "sounds_real": 5
+    }
+   ],
+   "tried": 8,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.59,
+   "words_before": 8,
+   "words_after": 9
+  }
+ },
+ {
+  "id": "RL-W16",
+  "lane": "rules_list_video",
+  "part": "rule2",
+  "text": "I don't announce every pound. The people who matter can see it.",
+  "text_humanized": "I'm not saying every single pound but the people that matter can see it.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: 2 sounds casual and keeps who can see it, while 1 leaves that unclear and shifts it to the future.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 7
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 8
+    }
+   ],
+   "tried": 8,
+   "usable": 2,
+   "under_cap": 2,
+   "sameness": 0.54,
+   "words_before": 12,
+   "words_after": 14
+  }
+ },
+ {
+  "id": "RL-W16",
+  "lane": "rules_list_video",
+  "part": "rule3",
+  "text": "I measure it by what I can do, like tying my shoes standing up and taking the stairs at work.",
+  "text_humanized": "I measure it by the things I can do. I'm able to tie my shoes standing up and take the stairs at work.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: Rewrite 2 sounds casual and keeps the point about measuring progress by what she can do; rewrite 1 drops it.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 3
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 8,
+   "usable": 2,
+   "under_cap": 2,
+   "sameness": 0.7,
+   "words_before": 20,
+   "words_after": 23
+  }
+ },
+ {
+  "id": "RL-W16",
+  "lane": "rules_list_video",
+  "part": "close",
+  "text": "I'm 47. It's been two years. The jeans I bought after the divorce are too big now.",
+  "text_humanized": "Me 47 I think. It's been two years now. My divorce jeans are a little too big.",
+  "text_runner_up": "I am 47 years old. Two years have passed. The jeans I got after a divorce don't fit anymore.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 3: Three keeps the divorce-jeans detail and sounds more like a quick phone post than two.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 4
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 4,
+     "keeps_facts": false,
+     "sounds_real": 4
+    }
+   ],
+   "tried": 8,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.35,
+   "words_before": 17,
+   "words_after": 17
+  }
+ },
+ {
+  "id": "RL-W16",
+  "lane": "rules_list_video",
+  "part": "caption",
+  "text": "Who told you that you couldn't?",
+  "text_humanized": "Who told you that you couldn't?",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": false,
+   "note": "kept original: no rewrite kept the facts (Neither rewrite asks who told the other person they couldn't.)",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 8
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 5
+    }
+   ],
+   "tried": 5,
+   "usable": 2,
+   "under_cap": 2,
+   "sameness": 1,
+   "words_before": 6,
+   "words_after": 6
+  }
+ },
+ {
+  "id": "RL-W17",
+  "lane": "rules_list_video",
+  "part": "rule1",
+  "text": "I walk because I want to, not because somebody suggested it.",
+  "text_humanized": "I walk, because I want to. Not because someone said I should.",
+  "text_runner_up": "I walk because I want to and not because somebody suggested that I should.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: Both keep the suggestion rather than turning it into an instruction, but 2’s stray comma and abrupt fragment sound more like a quick text.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 9
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 4
+    },
+    {
+     "n": 4,
+     "keeps_facts": false,
+     "sounds_real": 4
+    },
+    {
+     "n": 5,
+     "keeps_facts": false,
+     "sounds_real": 3
+    },
+    {
+     "n": 6,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 7,
+     "keeps_facts": true,
+     "sounds_real": 4
+    }
+   ],
+   "tried": 8,
+   "usable": 7,
+   "under_cap": 7,
+   "sameness": 0.52,
+   "words_before": 11,
+   "words_after": 12
+  }
+ },
+ {
+  "id": "RL-W17",
+  "lane": "rules_list_video",
+  "part": "rule2",
+  "text": "I don't laugh to make the room comfortable. He laughed. I laughed too. I don't anymore.",
+  "text_humanized": "I don't laugh to make things better. He laughed. So I laughed. Now, I don't.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: It keeps the same shift from laughing along to stopping, and the clipped wording sounds casual, if a little deliberate.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 1,
+   "under_cap": 1,
+   "sameness": 0.58,
+   "words_before": 16,
+   "words_after": 15
+  }
+ },
+ {
+  "id": "RL-W17",
+  "lane": "rules_list_video",
+  "part": "rule3",
+  "text": "I walk with my kids, not behind them.",
+  "text_humanized": "I take my kids for walks, not behind them.",
+  "text_runner_up": "My kids walk with me, not behind me.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: The second keeps the direction of the original, while the first switches who isn't walking behind whom.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 4
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 7,
+   "usable": 2,
+   "under_cap": 2,
+   "sameness": 0.59,
+   "words_before": 8,
+   "words_after": 9
+  }
+ },
+ {
+  "id": "RL-W17",
+  "lane": "rules_list_video",
+  "part": "close",
+  "text": "I'm 44. At the county fair last month she had to sit down, and I kept going with the kids.",
+  "text_humanized": "I'm 44 years old. Last month at the county fair, she had to take a break, and I kept running with the kids.",
+  "text_runner_up": "I am 44. Last month, at the county fair, she had to sit down, but I went on with the kids.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: Both keep the fair outing intact, but the first sounds a little more casual and less tidy.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 5
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 4
+    }
+   ],
+   "tried": 8,
+   "usable": 2,
+   "under_cap": 2,
+   "sameness": 0.6,
+   "words_before": 20,
+   "words_after": 23
+  }
+ },
+ {
+  "id": "RL-W17",
+  "lane": "rules_list_video",
+  "part": "caption",
+  "text": "Have your in-laws ever talked about you like you weren't there?",
+  "text_humanized": "Have you ever heard your in-laws talk about you as if you weren't there?",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 4: Only 4 keeps the idea that the in-laws talked about you as though you weren't there.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 3
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 8
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.64,
+   "words_before": 11,
+   "words_after": 14
+  }
+ },
+ {
+  "id": "RL-W18",
+  "lane": "rules_list_video",
+  "part": "rule1",
+  "text": "Say yes before you think about it. I hadn't done one since college.",
+  "text_humanized": "Say yes before thinking about it. Haven't done one of these in a while.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: It keeps the same setup, and the clipped second sentence sounds casually typed.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 7,
+   "usable": 1,
+   "under_cap": 1,
+   "sameness": 0.52,
+   "words_before": 13,
+   "words_after": 14
+  }
+ },
+ {
+  "id": "RL-W18",
+  "lane": "rules_list_video",
+  "part": "rule2",
+  "text": "Practice in the backyard first. Nobody needs to see the first three tries.",
+  "text_humanized": "Just to practice in the backyard before anyone sees it with the first three attempts.",
+  "text_runner_up": "Try out in the backyard first - nobody needs to see the first three times!",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 3: The third keeps the idea of three private practice tries but reads like a rushed text and breaks the original two-sentence shape.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 4
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 4,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 5,
+     "keeps_facts": true,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 8,
+   "usable": 5,
+   "under_cap": 5,
+   "sameness": 0.5,
+   "words_before": 13,
+   "words_after": 15
+  }
+ },
+ {
+  "id": "RL-W18",
+  "lane": "rules_list_video",
+  "part": "rule3",
+  "text": "Kids remember you showing up. My husband filmed the whole thing, laughing.",
+  "text_humanized": "Kids remember when you show up. My husband recorded the whole thing and laughing.",
+  "text_runner_up": "Kids remember when you're there. My husband recorded the whole thing, laughing.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: Both keep the same events, but the grammar slip in 2 sounds more like a hurried phone post.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 4
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 8,
+   "usable": 2,
+   "under_cap": 2,
+   "sameness": 0.69,
+   "words_before": 12,
+   "words_after": 14
+  }
+ },
+ {
+  "id": "RL-W18",
+  "lane": "rules_list_video",
+  "part": "close",
+  "text": "I'm 45. It wasn't pretty, but both feet left the ground and the team cheered.",
+  "text_humanized": "45. It wasn't pretty but both feet went for the sky and the entire team cheered.",
+  "text_runner_up": "I'm 45. 'It wasn't pretty but both of my feet left the ground and the lads were cheering.'",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 6: The clipped opening and rushed rhythm sound more like a quick phone post while keeping the team’s cheer.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 4
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 8
+    },
+    {
+     "n": 4,
+     "keeps_facts": false,
+     "sounds_real": 7
+    },
+    {
+     "n": 5,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 6,
+     "keeps_facts": true,
+     "sounds_real": 8
+    }
+   ],
+   "tried": 8,
+   "usable": 6,
+   "under_cap": 6,
+   "sameness": 0.71,
+   "words_before": 15,
+   "words_after": 16
+  }
+ },
+ {
+  "id": "RL-W18",
+  "lane": "rules_list_video",
+  "part": "caption",
+  "text": "What did your kid volunteer you for?",
+  "text_humanized": "What did your kid volunteer you for?",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": false,
+   "note": "kept original: no rewrite kept the facts (All three reverse who volunteered whom.)",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 3
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 8
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 1,
+   "words_before": 7,
+   "words_after": 7
+  }
+ },
+ {
+  "id": "RL-W19",
+  "lane": "rules_list_video",
+  "part": "rule1",
+  "text": "I don't owe her updates on my life. She gets the kids and the car seats.",
+  "text_humanized": "She shouldn't have expected updates. (She has the kids and the car seats.)",
+  "text_runner_up": "I don't have to give her an update on my life. She has the kids and car seats.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: The parenthetical in 1 feels like a quick afterthought, while 3 sounds casual but follows the original rhythm.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 5
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.41,
+   "words_before": 16,
+   "words_after": 13
+  }
+ },
+ {
+  "id": "RL-W19",
+  "lane": "rules_list_video",
+  "part": "rule2",
+  "text": "I don't dress down for her anymore. I used to wear his old hoodie so she wouldn't think I was trying.",
+  "text_humanized": "I don't dress down for her anymore. I used to wear his old hoodie so she wouldn't think I was trying.",
+  "text_runner_up": "I don't wear normal clothes for her any more. I used to wear his old hoodie because I didn't want her to think I was trying.",
+  "humanize": {
+   "changed": false,
+   "note": "kept original: no rewrite kept the facts (Rewrite 1 changes dressing down to not wearing normal clothes, while rewrite 2 reverses why she wore the hoodie.)",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 4
+    }
+   ],
+   "tried": 8,
+   "usable": 2,
+   "under_cap": 2,
+   "sameness": 1,
+   "words_before": 21,
+   "words_after": 21
+  }
+ },
+ {
+  "id": "RL-W19",
+  "lane": "rules_list_video",
+  "part": "rule3",
+  "text": "My ex standing behind her nodding doesn't make it a fair question.",
+  "text_humanized": "Just because my ex is standing behind nodding doesn't make this question fair.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 4: Only 4 preserves the point that the ex’s nodding doesn’t make the question fair, and its phrasing sounds spontaneous.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 4
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 7
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 5,
+     "keeps_facts": false,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 5,
+   "under_cap": 5,
+   "sameness": 0.56,
+   "words_before": 12,
+   "words_after": 13
+  }
+ },
+ {
+  "id": "RL-W19",
+  "lane": "rules_list_video",
+  "part": "close",
+  "text": "I'm 46. Last Friday I opened the door in jeans I couldn't zip two years ago and said \"the kids are ready.\"",
+  "text_humanized": "I'm 46. Last Friday I opened the door in jeans I couldn't zip two years ago and said \"the kids are ready.\"",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": false,
+   "note": "kept original: no rewrite kept the facts (Not having zipped the jeans for two years is different from being unable to zip them two years ago.)",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 5
+    }
+   ],
+   "tried": 7,
+   "usable": 1,
+   "under_cap": 1,
+   "sameness": 1,
+   "words_before": 22,
+   "words_after": 22
+  }
+ },
+ {
+  "id": "RL-W19",
+  "lane": "rules_list_video",
+  "part": "caption",
+  "text": "Does anyone else still deal with their ex's mom every week?",
+  "text_humanized": "Does anybody else still talk to their exes mom every week?",
+  "text_runner_up": "Has anyone else had to speak to their ex's mom every week?",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 3: Rewrite 3 keeps the ongoing weekly contact and sounds the most like a quick phone post.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 9
+    },
+    {
+     "n": 4,
+     "keeps_facts": false,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 8,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.64,
+   "words_before": 11,
+   "words_after": 11
+  }
+ },
+ {
+  "id": "RL-W20",
+  "lane": "rules_list_video",
+  "part": "rule1",
+  "text": "I order my own food, even at her table.",
+  "text_humanized": "I order my own food, even at her table.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": false,
+   "note": "kept original: no rewrite kept the facts (None preserves the core event of ordering my own food at her table.)",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 7
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 4
+    }
+   ],
+   "tried": 7,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 1,
+   "words_before": 9,
+   "words_after": 9
+  }
+ },
+ {
+  "id": "RL-W20",
+  "lane": "rules_list_video",
+  "part": "rule2",
+  "text": "I stopped needing my husband to step in. He was on his phone that whole dinner.",
+  "text_humanized": "I don't need my husband to bail me out anymore. He was on his phone the entire dinner.",
+  "text_runner_up": "I didn't need my husband to rescue me anymore. He was on his phone all night during dinner.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 4: The present-tense opening in 4 changes the sentence shape more than 5 does, and “bail me out” sounds casual.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 5
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 7
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 5,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 6,
+     "keeps_facts": true,
+     "sounds_real": 3
+    },
+    {
+     "n": 7,
+     "keeps_facts": true,
+     "sounds_real": 4
+    }
+   ],
+   "tried": 8,
+   "usable": 7,
+   "under_cap": 7,
+   "sameness": 0.59,
+   "words_before": 16,
+   "words_after": 18
+  }
+ },
+ {
+  "id": "RL-W20",
+  "lane": "rules_list_video",
+  "part": "rule3",
+  "text": "I don't pretend I'm not hungry.",
+  "text_humanized": "I'm not going to pretend that I'm not hungry.",
+  "text_runner_up": "I'm not pretending that I'm not hungry.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 6: Both keep the refusal to fake being full, but 6 sounds more offhand and changes the phrasing more.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 8
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 4,
+     "keeps_facts": false,
+     "sounds_real": 7
+    },
+    {
+     "n": 5,
+     "keeps_facts": false,
+     "sounds_real": 8
+    },
+    {
+     "n": 6,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 7,
+     "keeps_facts": false,
+     "sounds_real": 4
+    }
+   ],
+   "tried": 8,
+   "usable": 7,
+   "under_cap": 7,
+   "sameness": 0.53,
+   "words_before": 6,
+   "words_after": 9
+  }
+ },
+ {
+  "id": "RL-W20",
+  "lane": "rules_list_video",
+  "part": "close",
+  "text": "I'm 48. This year at her birthday I ordered the steak and wore the dress from her 70th.",
+  "text_humanized": "I'm 48. This year at her birthday I ordered the steak and wore the dress from her 70th.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": false,
+   "note": "kept original: no rewrite kept the facts (All three move the event to her 70th instead of keeping the 70th as the occasion the dress came from.)",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 4
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 8
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 1,
+   "words_before": 18,
+   "words_after": 18
+  }
+ },
+ {
+  "id": "RL-W20",
+  "lane": "rules_list_video",
+  "part": "caption",
+  "text": "Has anyone ever ordered for you? Be honest about what you did.",
+  "text_humanized": "Anyone order for you? Tell me, what did you do?",
+  "text_runner_up": "Has anyone ever ordered for you? Have to be honest about your past.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: 1 sounds casual and stays on the same event; 2 is next closest but asks about the past generally.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 5
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.45,
+   "words_before": 12,
+   "words_after": 10
+  }
+ },
+ {
+  "id": "RL-W21",
+  "lane": "rules_list_video",
+  "part": "rule1",
+  "text": "I don't answer texts that are meant to hurt.",
+  "text_humanized": "I don't text back texts meant to hurt.",
+  "text_runner_up": "I won't respond to texts that are supposed to hurt.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 6: Both keep the intent to hurt, but the clunky “text back texts” sounds more like someone typing fast.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 7
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 5
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 4
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 4
+    },
+    {
+     "n": 5,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 6,
+     "keeps_facts": true,
+     "sounds_real": 8
+    }
+   ],
+   "tried": 8,
+   "usable": 6,
+   "under_cap": 6,
+   "sameness": 0.71,
+   "words_before": 9,
+   "words_after": 8
+  }
+ },
+ {
+  "id": "RL-W21",
+  "lane": "rules_list_video",
+  "part": "rule2",
+  "text": "I'm not trying to get her back. She was 26 and scared of everything.",
+  "text_humanized": "I'm not trying to get her back. She was 26 and scared of everything.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": false,
+   "note": "kept original: no rewrite kept the facts (Saying she wasn't his type doesn't say he isn't trying to get her back.)",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 6,
+   "usable": 1,
+   "under_cap": 1,
+   "sameness": 1,
+   "words_before": 14,
+   "words_after": 14
+  }
+ },
+ {
+  "id": "RL-W21",
+  "lane": "rules_list_video",
+  "part": "rule3",
+  "text": "The woman I am now would never have stayed that long.",
+  "text_humanized": "I cannot imagine the kind of woman I am now staying that long.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 4: Only 4 keeps the point that who she is now wouldn't have stayed that long.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 7
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 3
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 5
+    }
+   ],
+   "tried": 8,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.58,
+   "words_before": 11,
+   "words_after": 13
+  }
+ },
+ {
+  "id": "RL-W21",
+  "lane": "rules_list_video",
+  "part": "close",
+  "text": "I'm 49. I kept the photo. I wore the earrings from it to my daughter's graduation.",
+  "text_humanized": "I am 49. I still have the picture. I wore the earrings in the picture to my daughter's graduation.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: It keeps the facts, but the phrasing feels stiff, and there’s no second rewrite.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 4
+    }
+   ],
+   "tried": 6,
+   "usable": 1,
+   "under_cap": 1,
+   "sameness": 0.63,
+   "words_before": 16,
+   "words_after": 19
+  }
+ },
+ {
+  "id": "RL-W21",
+  "lane": "rules_list_video",
+  "part": "caption",
+  "text": "What would you tell the girl in your wedding photo?",
+  "text_humanized": "The girl in your wedding photo - what would you say to her?",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: The casual dash makes the same question sound more like a quick text.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 8,
+   "usable": 1,
+   "under_cap": 1,
+   "sameness": 0.43,
+   "words_before": 10,
+   "words_after": 13
+  }
+ },
+ {
+  "id": "RL-W22",
+  "lane": "rules_list_video",
+  "part": "rule1",
+  "text": "Sitting on the edge with my feet in, pretending that was the fun part.",
+  "text_humanized": "I had my feet in the water, sitting on the edge, pretending that was the fun part.",
+  "text_runner_up": "On the edge, feet in, pretending that's the fun part.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: Both sound casual and keep the pretense, but 2 changes the sentence order more.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 5,
+     "keeps_facts": false,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 8,
+   "usable": 5,
+   "under_cap": 5,
+   "sameness": 0.58,
+   "words_before": 14,
+   "words_after": 17
+  }
+ },
+ {
+  "id": "RL-W22",
+  "lane": "rules_list_video",
+  "part": "rule2",
+  "text": "Wearing shorts over my swimsuit.",
+  "text_humanized": "My swimsuit, with shorts.",
+  "text_runner_up": "Wearing shorts on top of my swimming suit.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: The first sounds like a quick caption and changes the sentence shape more than the second.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.22,
+   "words_before": 5,
+   "words_after": 4
+  }
+ },
+ {
+  "id": "RL-W22",
+  "lane": "rules_list_video",
+  "part": "rule3",
+  "text": "Telling them I'd get in after I finished my book. I never finished it.",
+  "text_humanized": "\"I'll be there after I'm done with my book.\" I never finished it.",
+  "text_runner_up": "Said to them that I would get in after I finished my book. I never did.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: Both sound casual, but 1 changes the structure more by opening with direct speech.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 5
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 8
+    }
+   ],
+   "tried": 8,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.44,
+   "words_before": 14,
+   "words_after": 13
+  }
+ },
+ {
+  "id": "RL-W22",
+  "lane": "rules_list_video",
+  "part": "close",
+  "text": "I'm 44. I did a cannonball this summer. My son gave it a 9.",
+  "text_humanized": "Well, I'm 44 and I cannonballed this summer. And my son gave it a 9.",
+  "text_runner_up": "I'm 44 and did a cannonball this summer. My son rated it a 9",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: Both keep the facts, but “Well” and the sentence starting with “And” give the first rewrite a more off-the-cuff rhythm.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 7,
+   "usable": 2,
+   "under_cap": 2,
+   "sameness": 0.69,
+   "words_before": 14,
+   "words_after": 15
+  }
+ },
+ {
+  "id": "RL-W22",
+  "lane": "rules_list_video",
+  "part": "caption",
+  "text": "What did you used to sit out at the pool?",
+  "text_humanized": "What did you used to sit out at the pool?",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": false,
+   "note": "kept original: no rewrite kept the facts (It sounds casual, but it drops the question about what the person used to sit on at the pool.)",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 6,
+   "usable": 1,
+   "under_cap": 1,
+   "sameness": 1,
+   "words_before": 10,
+   "words_after": 10
+  }
+ },
+ {
+  "id": "RL-W23",
+  "lane": "rules_list_video",
+  "part": "rule1",
+  "text": "\"Brave\" isn't a compliment when it's about a sundress.",
+  "text_humanized": "\"Brave\" isn't a compliment when it's about a sundress.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": false,
+   "note": "kept original: no rewrite kept the facts (None keeps the point that calling a sundress choice “brave” isn’t a compliment.)",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 2
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 1,
+   "words_before": 9,
+   "words_after": 9
+  }
+ },
+ {
+  "id": "RL-W23",
+  "lane": "rules_list_video",
+  "part": "rule2",
+  "text": "My ex stood next to her smiling, and that told me everything.",
+  "text_humanized": "When I see my ex next to her, smiling...everything is understood.",
+  "text_runner_up": "The fact that my ex was standing next to her, smiling, told me all.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 5: Both keep the same scene, but 5’s uneven rhythm sounds more like a quick phone post.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 7
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 8
+    },
+    {
+     "n": 4,
+     "keeps_facts": false,
+     "sounds_real": 4
+    },
+    {
+     "n": 5,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 6,
+     "keeps_facts": true,
+     "sounds_real": 4
+    }
+   ],
+   "tried": 8,
+   "usable": 6,
+   "under_cap": 6,
+   "sameness": 0.35,
+   "words_before": 12,
+   "words_after": 11
+  }
+ },
+ {
+  "id": "RL-W23",
+  "lane": "rules_list_video",
+  "part": "rule3",
+  "text": "I wear the sundress anyway.",
+  "text_humanized": "I am still wearing the sundress.",
+  "text_runner_up": "I'll wear the sundress regardless.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: The first sounds like a quick, natural update, while the fifth keeps the defiance but sounds a little more deliberate.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 9
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 7
+    },
+    {
+     "n": 4,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 5,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 6,
+     "keeps_facts": true,
+     "sounds_real": 5
+    }
+   ],
+   "tried": 8,
+   "usable": 6,
+   "under_cap": 6,
+   "sameness": 0.36,
+   "words_before": 5,
+   "words_after": 6
+  }
+ },
+ {
+  "id": "RL-W23",
+  "lane": "rules_list_video",
+  "part": "close",
+  "text": "I'm 47. I wore it again to my son's first game, and she asked me where I got it.",
+  "text_humanized": "47. Wore it to my son's first game and she asked me where I got it.",
+  "text_runner_up": "I am 47. I wore it again to my sons first game and she asked me where I got it.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 3: The clipped opening and dropped subject make 3 feel most like a quick phone post without changing the core event.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 4
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 9
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 0,
+   "sameness": 0.86,
+   "words_before": 19,
+   "words_after": 16
+  }
+ },
+ {
+  "id": "RL-W23",
+  "lane": "rules_list_video",
+  "part": "caption",
+  "text": "What's the worst so brave comment you've gotten?",
+  "text_humanized": "What's the worst \"so brave\" comment you ever received?",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 3: Only 3 clearly asks about a ‘so brave’ comment the reader received.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 8
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 4,
+     "keeps_facts": false,
+     "sounds_real": 3
+    }
+   ],
+   "tried": 8,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.47,
+   "words_before": 8,
+   "words_after": 9
+  }
+ }
+]
