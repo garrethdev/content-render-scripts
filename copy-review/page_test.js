@@ -38,7 +38,7 @@ setTimeout(async () => {
   ok(!d.body.innerHTML.includes('RUL-2267'), 'old repeat decks are gone');
   ok(d.querySelector('.card[data-id="RL-N23"]') && d.querySelector('.card[data-id="RL-N23"]').textContent.includes('Swimsuit'), 'new Rules List card shows its hook');
   d.querySelector('.lane[data-l="rules_list_video"]').click();
-  ok((d.querySelector('.card[data-id="TS-N05"]')||{}).textContent.includes('bedroom'), 'Thursday card names its backdrop');
+  ok((d.querySelector('.card[data-id="TS-N05"]')||{}).textContent.includes('glasses backdrop'), 'Thursday card names its backdrop');
   // filters
   d.querySelector('.lane[data-l="trend_format_video"]').click();
   ok(d.querySelectorAll('.card').length === 23, 'Trend Format filter shows 23');
