@@ -1,0 +1,255 @@
+[
+ {
+  "id": "RL-W01",
+  "hook": "Your mother-in-law still has opinions about your plate after you lose the weight.",
+  "rules": [
+   "\"You'll thank me later.\" My mother-in-law said that and handed me the thinnest slice of pie at Easter.",
+   "I serve myself now. She still hovers over the pie dish, and I still take the slice I want.",
+   "My husband kept eating that day. I stopped waiting for him to say something."
+  ],
+  "close": "I'm 46. This Easter I wore the belted dress and went back for seconds.",
+  "caption": "Who else has a holiday comment that still lives in their head?"
+ },
+ {
+  "id": "RL-W02",
+  "hook": "Nobody warns you what your ex says the first time he sees you smaller.",
+  "rules": [
+   "He'll act like you finally started trying. Mine said \"so you finally decided to try\" at our daughter's recital.",
+   "I was trying the whole time. I was raising two kids on four hours of sleep.",
+   "The people who never helped always have the most to say about the result."
+  ],
+  "close": "I'm 44. I sat in the third row in a fitted dress and didn't hold my coat over my lap once.",
+  "caption": "What did your ex say the first time he saw you?"
+ },
+ {
+  "id": "RL-W03",
+  "hook": "Lose weight after 40 and suddenly the other parents know your name.",
+  "rules": [
+   "My son's coach said \"wow, what happened to you?\" like something went wrong. Nothing went wrong. I walked every night.",
+   "The same parents who looked right past me at the fence now save me a spot.",
+   "Kids hear how adults say it. My son asked me later if I was sick."
+  ],
+  "close": "I'm 43. I stood right at the fence this time, not in the car.",
+  "caption": "Has anyone said what happened to you like it was a bad thing?"
+ },
+ {
+  "id": "RL-W04",
+  "hook": "Some gifts are really messages about your weight.",
+  "rules": [
+   "My mother-in-law gave my husband a gym membership for Christmas \"for the two of you.\"",
+   "He laughed, so I laughed too so it wouldn't be weird. I don't laugh along anymore.",
+   "I walk every morning before the kids are up, and nobody bought me that."
+  ],
+  "close": "I'm 47. The membership ran out unused. The jeans I wore before kids zip again.",
+  "caption": "Has anyone else gotten a gift that was really a message?"
+ },
+ {
+  "id": "RL-W05",
+  "hook": "Lose weight after 40 and somebody will decide you must be sick.",
+  "rules": [
+   "My mother-in-law didn't ask me. She asked my husband \"is she sick?\" at Thanksgiving.",
+   "Some people can't picture you smaller unless something is wrong with you.",
+   "My husband said \"she's just walking, Mom\" and went back to the game. That was the whole defense."
+  ],
+  "close": "I'm 45. I carried the turkey to the table this year without anyone's help.",
+  "caption": "Did anyone think you were sick when you lost weight?"
+ },
+ {
+  "id": "RL-W06",
+  "hook": "Family parties feel completely different once you lose the weight.",
+  "rules": [
+   "\"Let the skinny aunts sit down first.\" My mother-in-law said that at my nephew's party.",
+   "My husband was cutting the cake and acted like he didn't hear. I don't wait for him to back me up.",
+   "I used to stand in the kitchen for the whole party. Now I sit where I want."
+  ],
+  "close": "I'm 48. At the last party I sat on the couch between both skinny aunts, with room to spare.",
+  "caption": "Do you have a family party seat story too?"
+ },
+ {
+  "id": "RL-W07",
+  "hook": "Nobody tells you how much shopping changes after you lose the weight.",
+  "rules": [
+   "My ex used to tell the saleswoman \"she'll need the bigger size\" before I even tried anything on.",
+   "I try it on first now. Sometimes I surprise myself.",
+   "I shop alone or with my daughter, never with someone who sighs outside the fitting room."
+  ],
+  "close": "I'm 46. Last week a saleswoman handed me a medium and it fit. Nobody sighed.",
+  "caption": "Who used to sigh outside your fitting room?"
+ },
+ {
+  "id": "RL-W08",
+  "hook": "The first summer after you lose the weight, people still have swimsuit opinions.",
+  "rules": [
+   "\"Are you sure about that swimsuit?\" My mother-in-law said it in front of my kids at the lake.",
+   "My daughter asked me later if her swimsuit was okay too. Kids learn from what we do.",
+   "My husband was reading on the dock and never looked up. I got in the water anyway."
+  ],
+  "close": "I'm 44. This summer I jumped off that same dock with my kids, same swimsuit.",
+  "caption": "The lake comments are always the worst. Anyone else?"
+ },
+ {
+  "id": "RL-W09",
+  "hook": "Lose the weight and people decide you must have had it easy.",
+  "rules": [
+   "\"Must be nice to have time for yourself.\" My sister-in-law said that. I walked at 5 a.m. before work.",
+   "\"Must be nice\" is a sentence that's really about them.",
+   "My brother laughed and changed the subject. Family doesn't always pick your side."
+  ],
+  "close": "I'm 49. At Christmas I sat on the floor with my nieces for an hour and got up without grabbing the couch.",
+  "caption": "What's the must be nice comment you got?"
+ },
+ {
+  "id": "RL-W10",
+  "hook": "Some people keep joking about your weight even after you lose it.",
+  "rules": [
+   "My mother-in-law asked if her new dining chair would \"hold up\" when I sat down.",
+   "My husband said \"she didn't mean it.\" I don't accept that anymore.",
+   "I used to test every chair with my hand first. Now I just sit down."
+  ],
+  "close": "I'm 45. Last Thanksgiving I sat in that same chair and crossed my legs.",
+  "caption": "What's a comment you still think about every time you sit down?"
+ },
+ {
+  "id": "RL-W11",
+  "hook": "Your ex will find a way to make a compliment about your weight hurt.",
+  "rules": [
+   "\"At least you have a pretty face.\" My ex said that when I asked him to go dancing.",
+   "A compliment that starts with \"at least\" isn't one.",
+   "I go dancing anyway. My sister takes me every other Friday."
+  ],
+  "close": "I'm 47. I danced at my cousin's wedding until they turned the lights on.",
+  "caption": "Anyone else get the at least compliment?"
+ },
+ {
+  "id": "RL-W12",
+  "hook": "Your kids notice your weight loss before anyone else does.",
+  "rules": [
+   "My daughter borrowed my jeans and said \"Mom, these are too big on me.\"",
+   "She asked me how I did it, quietly, in the car. I told her the truth. Walking and more sleep.",
+   "I stopped calling myself names in front of her. She'd been listening the whole time."
+  ],
+  "close": "I'm 43. We share jeans now. She still takes my good pair.",
+  "caption": "What did your kids notice first?"
+ },
+ {
+  "id": "RL-W13",
+  "hook": "Some people only like your body when it suits someone else.",
+  "rules": [
+   "\"Don't lose too much, he likes something to hold.\" My mother-in-law said that at Easter.",
+   "My husband laughed and reached for the ham. I noticed who laughed.",
+   "My body isn't a gift for anyone at that table."
+  ],
+  "close": "I'm 46. I wore jeans with my shirt tucked in to Easter, first time in ten years.",
+  "caption": "Did anyone tell you not to lose too much?"
+ },
+ {
+  "id": "RL-W14",
+  "hook": "After you lose the weight, some people walk right past you.",
+  "rules": [
+   "My ex walked right by me at the grocery store. Ten years married and he didn't know it was me.",
+   "When I said his name he said \"you look different\" like it was a complaint.",
+   "His girlfriend was standing right there and said nothing at all."
+  ],
+  "close": "I'm 48. I walked out carrying both bags in one hand.",
+  "caption": "Has anyone you knew walked right past you after?"
+ },
+ {
+  "id": "RL-W15",
+  "hook": "Somebody in your family is waiting for you to gain it back.",
+  "rules": [
+   "\"She'll put it back on, they always do.\" My aunt said it to my mom at the reunion.",
+   "My mom didn't argue. She said \"we'll see.\" I heard that too.",
+   "Proving them wrong isn't the goal. Keeping my own pace is."
+  ],
+  "close": "I'm 45. At this year's reunion I played the whole volleyball game.",
+  "caption": "Who in your family is waiting for you to gain it back?"
+ },
+ {
+  "id": "RL-W16",
+  "hook": "Not everyone wants to hear that you're losing weight.",
+  "rules": [
+   "\"You'll never keep it off.\" My ex said that when I told him I'd lost the first 20 pounds.",
+   "I stopped telling people who bet against me.",
+   "I measure it by what I can do, like tying my shoes standing up and taking the stairs at work."
+  ],
+  "close": "I'm 47. It's been two years. The jeans I bought after the divorce are too big now.",
+  "caption": "Who told you that you couldn't?"
+ },
+ {
+  "id": "RL-W17",
+  "hook": "Some people talk about your weight like you aren't in the room.",
+  "rules": [
+   "My mother-in-law told my husband \"you should take her on more walks\" like I was the dog.",
+   "He laughed. I laughed too. I don't anymore.",
+   "I walk because I want to, with my kids, not behind them."
+  ],
+  "close": "I'm 44. At the county fair last month she had to sit down, and I kept going with the kids.",
+  "caption": "Have your in-laws ever talked about you like you weren't there?"
+ },
+ {
+  "id": "RL-W18",
+  "hook": "Lose weight after 40 and people start talking to your husband about you.",
+  "rules": [
+   "At his Christmas party a coworker told him \"you must be so proud of her,\" like I was his project.",
+   "My husband said \"she did it herself\" and went to get another drink.",
+   "Nobody at that party had asked me a single question in ten years."
+  ],
+  "close": "I'm 45. I danced with him that night, and my dress didn't ride up once.",
+  "caption": "Who talked to your partner about you instead of to you?"
+ },
+ {
+  "id": "RL-W19",
+  "hook": "Everyone assumes you lost the weight for a man.",
+  "rules": [
+   "My ex's mom said \"I hope you're not doing this for him\" at drop-off.",
+   "My ex was standing behind her and didn't say a word. He didn't have to.",
+   "I did it so I could keep up with my kids. I don't explain that at the door anymore."
+  ],
+  "close": "I'm 46. I opened the door in jeans I couldn't zip two years ago and said \"the kids are ready.\"",
+  "caption": "Did people assume you did it for someone?"
+ },
+ {
+  "id": "RL-W20",
+  "hook": "Everyone has an opinion about what you order once they know you're losing weight.",
+  "rules": [
+   "At her birthday dinner my mother-in-law told the waiter \"she'll have the soup, she's watching it.\"",
+   "My husband was on his phone that whole dinner. I stopped needing him to step in.",
+   "I order my own food now, even at her table."
+  ],
+  "close": "I'm 48. This year at her birthday I ordered the steak and wore the dress from her 70th.",
+  "caption": "Has anyone ever ordered for you? Be honest about what you did."
+ },
+ {
+  "id": "RL-W21",
+  "hook": "Your doctor's office talks to you differently after you lose the weight.",
+  "rules": [
+   "Twelve years of lectures, and this time my doctor said \"well, look at you.\"",
+   "The nurse used to sigh when I stepped on the scale. This time she said \"nice\" and wrote it down.",
+   "Same doctor, same office. Only the way they talk to me changed."
+  ],
+  "close": "I'm 49. I sat on the exam table and didn't hold my breath.",
+  "caption": "Did your doctor treat you differently after?"
+ },
+ {
+  "id": "RL-W22",
+  "hook": "Lose the weight and you find out your kids kept count of everything you sat out.",
+  "rules": [
+   "My son yelled \"Mom's actually getting in!\" to the whole pool.",
+   "Strangers don't care. Not one person at the pool looked up.",
+   "My husband was on the lounge chair and just gave me a thumbs up. That was enough."
+  ],
+  "close": "I'm 44. I did a cannonball this summer. My son gave it a 9.",
+  "caption": "What did your kids notice you sitting out?"
+ },
+ {
+  "id": "RL-W23",
+  "hook": "The compliments get weirder after you lose the weight.",
+  "rules": [
+   "My ex's new girlfriend called my sundress \"so brave\" at our son's graduation.",
+   "\"Brave\" isn't a compliment when it's about a sundress. My ex stood next to her smiling.",
+   "I wear the sundress anyway."
+  ],
+  "close": "I'm 47. I wore it again to my son's first game, and she asked me where I got it.",
+  "caption": "What's the worst so brave comment you've gotten?"
+ }
+]

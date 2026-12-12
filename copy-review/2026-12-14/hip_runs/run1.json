@@ -1,0 +1,1205 @@
+[
+ {
+  "id": "TF-N01",
+  "lane": "trend_format_video",
+  "part": "body",
+  "text": "eleven years married and he forgot it four times. this year, two years after the divorce and about forty pounds lighter, he sent a card. an actual card, in the mail, with a stamp. my daughter found it on the counter and asked if somebody died. i put it in the drawer with the takeout menus.",
+  "text_humanized": "eleven years married and he forgot it four times. this year, two years after the divorce and about forty pounds lighter, he sent a card. an actual card, in the mail, with a stamp. my daughter found it on the counter and asked if somebody died. i put it in the drawer with the takeout menus.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": false,
+   "note": "kept original: no rewrite kept the facts (Rewrites 1 and 3 frame the marriage as ongoing despite the divorce, and 2 moves the card from this year to last year.)",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 4
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 8
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 0,
+   "sameness": 1,
+   "words_before": 56,
+   "words_after": 56
+  }
+ },
+ {
+  "id": "TF-N02",
+  "lane": "trend_format_video",
+  "part": "body",
+  "text": "Not me. I kept one. The beige one I wore to my cousin's wedding, the one I had to lie on the bed to get into. Last weekend I wore a dress to dinner with my sister with nothing under it but regular underwear. I kept checking my reflection in the restaurant window like I forgot something.",
+  "text_humanized": "Not me. I kept one. That beige one that I wore to my cousin's wedding and where I had to lie on the bed to get in? Last weekend I wore a dress to dinner with my sister with nothing underneath other than my usual underwear. I looked in the window to the restaurant to see what I had forgotten.",
+  "text_runner_up": "Not me. I had one. I wore it to my cousin's wedding. I had to lie in bed just to get it on. Last weekend, I wore a dress to dinner with my sister, but with nothing under it other than regular underwear. I kept checking to see if I forgot something in the window of the restaurant.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: The beige-one fragment sounds casual, and \u201ckept\u201d preserves what \u201chad\u201d leaves out.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 2,
+   "under_cap": 2,
+   "sameness": 0.68,
+   "words_before": 57,
+   "words_after": 60
+  }
+ },
+ {
+  "id": "TF-N03",
+  "lane": "trend_format_video",
+  "part": "body",
+  "text": "i don't have a husband anymore so they tell my kids. my son is fifteen and it kills him. at his game last week one of the moms said your mom looks amazing and he said yeah she rides a bike now and walked off. i've been laughing about it for days.",
+  "text_humanized": "i don't have a husband anymore so they tell my kids. my son is fifteen and it kills him. at his game last week one of the moms said your mom looks amazing and he said yeah she rides a bike now and walked off. i've been laughing about it for days.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": false,
+   "note": "kept original: no rewrite kept the facts (The rewrite sounds casual, but it changes who gets told from the kids to the narrator.)",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 8,
+   "usable": 1,
+   "under_cap": 1,
+   "sameness": 1,
+   "words_before": 52,
+   "words_after": 52
+  }
+ },
+ {
+  "id": "TF-N04",
+  "lane": "trend_format_video",
+  "part": "body",
+  "text": "I was the family photographer for twenty years. There are maybe six photos of me from my whole marriage. At Thanksgiving my brother in law grabbed my phone and said get in there. I stood in the middle. I didn't even think about where to put my arms.",
+  "text_humanized": "I was the family photographer for 20 years. There's like six pictures of me from the entire duration of my marriage. At Thanksgiving, my brother in law takes my phone and says \"get in there\" and I was in the middle. I did not even think of where to put my arms.",
+  "text_runner_up": "I was the family photographer for 20 years. I don't have any pictures of me from my whole marriage there are maybe like six. At Thanksgiving, my brother in law grabbed my phone and said \"get in there.\" I stood in the middle and didn't even think about where to put my arms.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 3: Both sound spontaneous, but 3 changes the sentence shape more, while 4 mostly follows the original with a quick self-correction.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 5
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 4
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 9
+    }
+   ],
+   "tried": 8,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.68,
+   "words_before": 48,
+   "words_after": 52
+  }
+ },
+ {
+  "id": "TF-N05",
+  "lane": "trend_format_video",
+  "part": "body",
+  "text": "i wear my grandmother's ring on my right hand. it used to leave a dent. now it spins every time i wash my hands and i keep catching it with my thumb before it slides off. took it to the jeweler saturday to get it sized down and the guy asked if it was a gift. i said kind of.",
+  "text_humanized": "i wear my grandmother's ring on my right hand. it used to leave a dent. now it spins every time i wash my hands and i keep catching it with my thumb before it slides off. took it to the jeweler saturday to get it sized down and the guy asked if it was a gift. i said kind of.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": false,
+   "note": "kept original: no rewrite kept the facts (It sounds casual, but the ring now leaves a mark and actually slips off, unlike in the original.)",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 1,
+   "under_cap": 1,
+   "sameness": 1,
+   "words_before": 60,
+   "words_after": 60
+  }
+ },
+ {
+  "id": "TF-N06",
+  "lane": "trend_format_video",
+  "part": "body",
+  "text": "I moved mine forward. Not because my legs got longer, obviously. The steering wheel used to sit right against me and I never noticed because it had always been that way. Now there's a gap. I sat in the Target parking lot for a minute just putting my hand in it.",
+  "text_humanized": "So I moved mine forward. Because my legs got longer, not really. It was just because it used to be right there and I never knew because it's always always been like that. Then there's a gap and I sat in the Target parking lot for a minute just putting my hand in it.",
+  "text_runner_up": "So I moved mine forward. I don't know. It's not like my legs have gotten any longer, obviously. The steering wheel used to be right on me and I never noticed because it has been that way for all my driving years. Now there's a little space. I just sat in the Target parking lot for like 1 minute with my hand in it.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 5: Five\u2019s mid-sentence backtrack and run-on ending sound more spontaneous than six\u2019s casual asides.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 5
+    },
+    {
+     "n": 4,
+     "keeps_facts": false,
+     "sounds_real": 4
+    },
+    {
+     "n": 5,
+     "keeps_facts": true,
+     "sounds_real": 9
+    },
+    {
+     "n": 6,
+     "keeps_facts": true,
+     "sounds_real": 8
+    }
+   ],
+   "tried": 8,
+   "usable": 6,
+   "under_cap": 6,
+   "sameness": 0.69,
+   "words_before": 51,
+   "words_after": 54
+  }
+ },
+ {
+  "id": "TF-N07",
+  "lane": "trend_format_video",
+  "part": "body",
+  "text": "i'm the woman in a cardigan in july now. my ex used to fight me about the thermostat every night and i never cared either way. now i live alone, it's on 73, and i'm still wearing socks to bed. my daughter calls the house the sauna.",
+  "text_humanized": "i am the woman in a cardigan in july. my ex and i would fight about the thermostat every night. i didn't care one way or the other. now i am living alone and the thermostat is at 73 degrees. I wear socks to bed. My daughter keeps saying the house is the sauna.",
+  "text_runner_up": "I am now the woman in the cardigan in July. My ex would fight me over the thermostat every night, but I didn't really care either way. I am now alone and it is set to 73 and I still wear socks to bed. My daughter thinks it's the sauna.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: The choppy rhythm and midstream capitalization in 1 feel like quick phone typing, and 2 changes the sentence structure more than 4 does.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 5
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.51,
+   "words_before": 47,
+   "words_after": 54
+  }
+ },
+ {
+  "id": "TF-N08",
+  "lane": "trend_format_video",
+  "part": "body",
+  "text": "I didn't even notice I was doing it. I was on the floor of my daughter's room helping her wrap presents and she looked at me and said Mom, your legs. I was sitting the way I did in college. I hadn't sat like that since before she was born.",
+  "text_humanized": "I don't even remember doing it. I was helping my daughter wrap presents in her room and she looked at me and said, Mom, your legs. I was sitting the way I sat in college. I hadn't been sitting the way I was sitting before she was born.",
+  "text_runner_up": "I didn't realize I was doing it until she asked. I was in the floor of my daughter's room helping her wrap presents and she said Mom, your legs. I was sitting the same way I was in college. It had been a while since I had been sitting like this before she was born.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: Both keep the core moment, but 2's uneven rhythm feels more like a quick phone retelling.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 3
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.65,
+   "words_before": 50,
+   "words_after": 48
+  }
+ },
+ {
+  "id": "TF-N09",
+  "lane": "trend_format_video",
+  "part": "body",
+  "text": "I do it without thinking. Last week at brunch the only seat left had arms and I froze for a second. My friend was already talking and didn't notice. I sat down. There was room on both sides. I ordered the eggs benedict and didn't say a word about it to anyone until now.",
+  "text_humanized": "I just do it. Last week I was going to brunch and there was only one seat available that had arms on it and I just froze there for a second. My friend was talking and she wasn't even noticing, so I sat down. There was room on both sides. I ordered eggs benedict. I didn't bring it up with anyone until now.",
+  "text_runner_up": "I do it without thinking. Last week at brunch, there was only one empty seat and it had arms on it and I paused for a second. My friend was chatting on the other side of the table and I wasn't taking attention away. I sat down. There was room on both sides of the table. I ordered the eggs benedict and didn't say a thing about it until now.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: The first sounds more off-the-cuff than the second, while the third swaps the armrests for a headrest.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 9
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.63,
+   "words_before": 54,
+   "words_after": 63
+  }
+ },
+ {
+  "id": "TF-N10",
+  "lane": "trend_format_video",
+  "part": "body",
+  "text": "i've been going for a year. same studio, same tuesday class. this week the back was full and the teacher put me right up front and i wanted to die for the first ten minutes. by the end i forgot about it. i'm still getting there early next week for the back corner though.",
+  "text_humanized": "I've been doing it for a year. Same studio, same Tuesday class. This week it was full in the back and the teacher was putting me in the front row and I really wanted to die for the first 10 minutes, and at the end I had forgotten about it. I still get in early next week for the back corner.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: It keeps the same classroom moment, and the run-on sounds casual even though the last sentence feels forced.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 1,
+   "under_cap": 1,
+   "sameness": 0.68,
+   "words_before": 54,
+   "words_after": 61
+  }
+ },
+ {
+  "id": "TF-N11",
+  "lane": "trend_format_video",
+  "part": "body",
+  "text": "I ordered a cycling jacket online in a medium because I didn't trust myself. It came and it was huge on me. I had to send it back for the small. The woman at the post office asked if everything was okay with the order and I said it was too big and laughed at nothing.",
+  "text_humanized": "I ordered an online cycling jacket in medium because I didnt trust myself to know how to wear it. It turned up and it was too big. I had to send it back for small. The woman in the post office asks if everything is fine with the order and I say its too big and laughed at nothing.",
+  "text_runner_up": "I went on the internet and ordered this cycling jacket I saw in the medium size, because I didn't trust myself. And when I got it it was too big on me, I had to send it back for the small. And the woman at the post office asked me, 'Is everything alright with the order?' And I said, 'It's too big on me and I laughed at nothing'.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 4: Four's spelling and tense slips feel spontaneous, while three's final quote makes the laugh sound like something she said aloud.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 5
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 4
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 5,
+     "keeps_facts": false,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 8,
+   "usable": 5,
+   "under_cap": 5,
+   "sameness": 0.68,
+   "words_before": 56,
+   "words_after": 59
+  }
+ },
+ {
+  "id": "TF-N12",
+  "lane": "trend_format_video",
+  "part": "body",
+  "text": "we went out for my son's birthday, six of us, and she walked us straight to a booth by the window. old me would have asked for a table. i just slid in next to my mom. my sister kept looking at me across the table and finally mouthed booth and i almost spit out my water.",
+  "text_humanized": "I was with six people, and on my son's birthday we were all out celebrating. She walked us right to the window side booth. Old me would've asked for a table. I just slid in next to my mom. My sister kept staring at me across the table until she mouthed 'booth,' and I almost swallowed my water.",
+  "text_runner_up": "My daughter's birthday and my son is getting three on Saturday so we went out. Six of us. And she walked us right to a window booth. That's the way I would have gotten the table laid out. I just dropped in next to my mom. My sister kept giving me these looks across the table but then finally said 'booth' and I threw up my water.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: Rewrite 1 has a rougher rhythm, but rewrite 2 is the only one that keeps the son's birthday as the reason for the outing.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 4
+    }
+   ],
+   "tried": 8,
+   "usable": 2,
+   "under_cap": 2,
+   "sameness": 0.61,
+   "words_before": 57,
+   "words_after": 58
+  }
+ },
+ {
+  "id": "TF-N13",
+  "lane": "trend_format_video",
+  "part": "body",
+  "text": "I went in for socks. I tried on a pair of jeans because they were on a table by the register. Size 10. I was a 16 two years ago. I sat on the little bench in my coat and cried while some teenager in the next stall was on FaceTime. Bought the jeans. Forgot the socks.",
+  "text_humanized": "Socks. Jeans. Jeans were on the counter by the register, I pulled them on. I am a 10. 16 two years ago. I sat on the little bench, I was crying in my coat because a teenager was on FaceTime in the stall across from me. Bought jeans. Lost socks.",
+  "text_runner_up": "I was going to buy socks. I put on a pair of jeans, they were sitting by the register at the counter. They were size 10. I was size 16, two years ago. I sat down on the little bench with my coat on, sobbing while a teenager was on FaceTime in the next stall. I bought the jeans, and the socks.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: The first keeps the sock errand and jeans try-on intact, and its choppy rhythm sounds the most like a quick phone post.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 4
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.5,
+   "words_before": 57,
+   "words_after": 50
+  }
+ },
+ {
+  "id": "TF-N14",
+  "lane": "trend_format_video",
+  "part": "body",
+  "text": "i don't even know why i kept it. the divorce has been final for two years. i was bored, the kids were at their dad's, and i pulled the bag out of the closet. it zipped. easier than it did on the actual day, when my mom and my aunt had to do it together. i took it off, hung it back up and ate a yogurt.",
+  "text_humanized": "I don't even know why I kept it. The divorce has been finalized for two years. I was bored and the kids were at my ex-husband's and I took it out of the closet. It's light and easy (easyer than when I did it the day of on the actual wedding day where my mom and my aunt had to help). I undid it, put it back and had a yogurt.",
+  "text_runner_up": "I don't even know why I saved it. I've been divorced for two years, and I was bored anyway, the kids were at their dad's and I opened it out of the closet. It zipped. Easier than it did on the day actually, where I'd of to have my mom and my aunt do it together. I take it off, hang it up, then eat yogurt.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: Both sound casually typed, but 1 changes the sentence shape more without moving the fitting to the divorce day.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.65,
+   "words_before": 67,
+   "words_after": 71
+  }
+ },
+ {
+  "id": "TF-N15",
+  "lane": "trend_format_video",
+  "part": "body",
+  "text": "Three people didn't. One of them was my old lab partner. He introduced himself to me at the bar like we'd never met. When I told him who I was he said no, twice. I stayed until they turned the lights on, which I have never done at anything.",
+  "text_humanized": "Three people didn't. One of them was my old lab partner. He comes up to me at the bar as if we've never met. When I tell him who I am, he says no, no. I was there until they turn the lights on. I've never been there until they turn the lights on.",
+  "text_runner_up": "Three didn't. One was my old lab partner. He walked up to me and introduced himself, as if he'd never seen me before. I told him who I was and he kept telling me no. I stuck around to see when they turned the lights on, which I've never been known to do at anything.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: The tense slips and repeated lights-on phrasing in 2 sound more spontaneous than 1.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 9
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 4,
+     "keeps_facts": false,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 8,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.62,
+   "words_before": 49,
+   "words_after": 54
+  }
+ },
+ {
+  "id": "TF-N16",
+  "lane": "trend_format_video",
+  "part": "body",
+  "text": "i'm 46. i've been riding my daughter's old one for a year and the guy at the shop let me test a real one and i just kept riding laps around the parking lot. my best friend said i should sleep on it. i did not sleep on it. it's in my dining room right now because i don't trust the garage.",
+  "text_humanized": "46 years old. I've been riding the old one my daughter had for a year. The guy at the shop let me try a real one, so i just rode around the parking lot on it for a while. My best friend says i should sleep on it, but i did not sleep on it. It's in my dining room now because i don't trust the garage.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: Rewrite 2 sounds casually typed, while rewrite 1 changes who tested the bike.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 8
+    }
+   ],
+   "tried": 8,
+   "usable": 2,
+   "under_cap": 2,
+   "sameness": 0.71,
+   "words_before": 62,
+   "words_after": 67
+  }
+ },
+ {
+  "id": "TF-N17",
+  "lane": "trend_format_video",
+  "part": "body",
+  "text": "i wore one to the pool. to the pool. this summer i went to my nephew's party in just a sundress and kept reaching for a sweater that wasn't there. my sister handed me her drink so i'd have something to hold. she knows me.",
+  "text_humanized": "i wore it to the pool to the pool this summer, i went to my nephew's party in just a sundress and kept reaching for a sweater that wasn't there. i took my sister's drink so i'd have something to hold onto. she knows me.",
+  "text_runner_up": "i went to the pool in one. this summer i went to my nephew's party in just a sundress and kept trying to reach for a sweater that wasn't there. my sister gave me her drink so i'd have something to hold on to. she knows me.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: All three keep the pool opening, but 2's breathless run-on feels most like a quick phone retelling.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 9
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 6,
+   "usable": 3,
+   "under_cap": 0,
+   "sameness": 0.8,
+   "words_before": 45,
+   "words_after": 45
+  }
+ },
+ {
+  "id": "TF-N18",
+  "lane": "trend_format_video",
+  "part": "body",
+  "text": "I walked into a store last month and didn't know where to go. For years I went straight to the back wall. I stood in the middle like a tourist until a girl who couldn't have been 20 asked if I needed help. I said I don't know my size. She said that's okay, nobody does.",
+  "text_humanized": "Last month, I was in a store and I wasn't sure where to go. I used to go to the back wall for years. I'm in the middle acting like a tourist and a girl came up who couldn't have been 20 years old and asked me if she can help me. I said that I don't know my size. She said, \"That's fine, nobody knows.\"",
+  "text_runner_up": "I went into a store last month and I didn't know where to go. I've always gone straight to the back wall of the store. I was standing in the middle of it like a tourist, but then there was a girl that probably couldn't be older than 20 that asked if she could help me. I told her I didn't know my size. She said it's fine nobody knows their size.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 3: The tense jump and uneven rhythm in 3 sound more like someone typing the story as it comes to her.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 4
+    },
+    {
+     "n": 5,
+     "keeps_facts": true,
+     "sounds_real": 5
+    },
+    {
+     "n": 6,
+     "keeps_facts": true,
+     "sounds_real": 4
+    }
+   ],
+   "tried": 8,
+   "usable": 6,
+   "under_cap": 6,
+   "sameness": 0.57,
+   "words_before": 56,
+   "words_after": 66
+  }
+ },
+ {
+  "id": "TF-N19",
+  "lane": "trend_format_video",
+  "part": "body",
+  "text": "my ex sister in law did it every holiday for fifteen years. this thanksgiving she said oh, just salad? and i said no, i'm going back for stuffing, want some? she didn't know what to do with that. i went back for the stuffing. it was good stuffing.",
+  "text_humanized": "my ex sister in law did it every holiday for fifteen years. this thanksgiving she said oh, just salad? and i said no, i'm going back for stuffing, want some? she didn't know what to do with that. i went back for the stuffing. it was good stuffing.",
+  "text_runner_up": null,
+  "humanize": {
+   "changed": false,
+   "note": "kept original: no rewrite kept the facts (It sounds casual, but it drops \u201cex\u201d and changes the wording of the reply.)",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 8,
+   "usable": 1,
+   "under_cap": 1,
+   "sameness": 1,
+   "words_before": 48,
+   "words_after": 48
+  }
+ },
+ {
+  "id": "TF-N20",
+  "lane": "trend_format_video",
+  "part": "body",
+  "text": "I thought it was just age. I'm 45, my mom had bad knees, everybody has bad knees. The stairs at my house used to sound like a bowl of cereal. Last week I ran up them to get my phone, didn't touch the rail, and didn't notice until I was already at the top.",
+  "text_humanized": "I thought it was just age. I'm 45. My mom had bad knees. Everybody has bad knees. The stairs at my house used to sound like a bowl of cereal. Last week I went to go get my phone up to the second floor and I just ran up the stairs and didn't go to the rail and I was halfway up the stairs and didn't even notice.",
+  "text_runner_up": "I always thought it was just old age. I'm 45, my mom had bad knees, everybody has bad knees. It was crazy to run up the stairs and have them sound like a bowl of cereal. Last week I was running up the stairs to get my phone, no rails, and I didn't realize until I got to the top.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: The choppy opening and breathless last sentence in 2 sound the most like someone typing fast on her phone.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 9
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.66,
+   "words_before": 54,
+   "words_after": 68
+  }
+ },
+ {
+  "id": "TF-N21",
+  "lane": "trend_format_video",
+  "part": "body",
+  "text": "my daughter is twelve. last month she tried on a dress for a school dance and said i look fat in this, in the exact voice i used to use in my mirror. i heard it and felt sick. we went for a walk after dinner and she held my hand the whole way, which she hasn't done since she was eight.",
+  "text_humanized": "My daughter is 12. She was trying on dresses for a school dance last month and I heard her say \"I look fat in this\" in the exact same tone that I used to use in the mirror and I was just so sick and nauseated. We went for a walk after dinner and she took my hand for the whole walk and that's something she hasn't done since she was 8.",
+  "text_runner_up": "I am a mother to a 12-year-old girl. Last month, she tried on a dress to wear to a dance at school. \"I look fat in this!\" she said, right out of the exact voice I use when I'm looking in the mirror. (I looked shocked. She looked surprised.) We took a walk afterwards and she took my hand the entire time, which she hasn't done since she was eight years old.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: Rewrite 2 keeps the key details, and its run-on rhythm feels the most like someone typing on her phone.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 9
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 4,
+     "keeps_facts": false,
+     "sounds_real": 3
+    }
+   ],
+   "tried": 8,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.64,
+   "words_before": 62,
+   "words_after": 72
+  }
+ },
+ {
+  "id": "TF-N22",
+  "lane": "trend_format_video",
+  "part": "body",
+  "text": "I wore two at once for years. Two. Under a big t shirt. I started spin in January in a single one I bought for $14 and kept waiting for something to go wrong. Nothing went wrong. The instructor called me out for pedaling too fast.",
+  "text_humanized": "I wore two at the same time for years! Two. Under a big t shirt. I've been spinning a lot since I joined in January with the one I picked up for 14. I kept expecting something to go wrong and it hasn't. My instructor called me out because I was pedaling too fast.",
+  "text_runner_up": "I wore two at the same time for years. Two. Under a big t shirt. I was just spinning all the time in January, wearing this one I bought for 14, and kept waiting for something to go wrong. Nothing went wrong. I got called out by the instructor for going too fast.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: Both keep the story intact, but 2 sounds more offhand and breaks up the original rhythm more.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 2
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 4,
+     "keeps_facts": false,
+     "sounds_real": 3
+    },
+    {
+     "n": 5,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 6,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 6,
+   "under_cap": 6,
+   "sameness": 0.56,
+   "words_before": 46,
+   "words_after": 54
+  }
+ },
+ {
+  "id": "TF-N23",
+  "lane": "trend_format_video",
+  "part": "body",
+  "text": "no grunt, no hand on the door frame. i never even heard myself doing it until i stopped. my son was in the passenger seat and said you got out like a ninja and i didn't know what he meant until i thought about it on the walk into the grocery store.",
+  "text_humanized": "no grunt or anything on the door frame. i never even realized i was doing it until i noticed i hadn't been. my son was in the backseat and he said you got out like a ninja and i was like what ninja? until he was like wait hold up why didn't I do that...when we were walking into the grocery store.",
+  "text_runner_up": "It was like he was doing it all in one smooth motion (no grunt, no hand on the door frame) and I never even heard myself doing it, until I stopped. My son is in the passenger seat and he said \"You got out like a ninja\" and I had no clue what that meant until I thought about it on the way to the grocery store.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: Rewrite 1 has the rougher phone-typed rhythm and keeps the narrator getting out, while rewrite 2 opens with a confusing shift to \u201che.\u201d",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 5
+    }
+   ],
+   "tried": 8,
+   "usable": 2,
+   "under_cap": 2,
+   "sameness": 0.6,
+   "words_before": 52,
+   "words_after": 62
+  }
+ },
+ {
+  "id": "TS-N01",
+  "lane": "thursday_story",
+  "part": "full_story",
+  "text": "me telling my bestie that my husband bought a lock for the pantry and gave the only key to our son. our son was nine. he said it was for my own good and that i would thank him later. i stood in the kitchen and watched my little boy try to figure out where to hide a key from his own mother. i did not argue. i just stopped buying anything to put in there. we separated that spring. i started riding my old bike to the farmers market on saturdays, then to work twice a week. over that year i lost about thirty pounds. last week our son found the key in a coat pocket and asked if he could throw it in the lake. we drove out on saturday and he did.",
+  "text_humanized": "me telling my best friend about how my husband got a lock for the pantry in the kitchen and gave the only key to our son. he was nine. \"it was for your own good,\" he said. \"you will thank me later.\" I stood in the kitchen and watched my little boy work his way through figuring out how to hide a key away from his own mother. I didn't argue with him. I stopped buying things for the pantry. I had a baby. The three of us separated that spring. I started riding my old bike to the farmers market on Saturday morning then to work twice a week. During that year I lost 30 pounds. A week ago our son found the key in a coat pocket and asked if he could throw it in the lake. we drove out there on Saturday and he did.",
+  "text_runner_up": "Telling my best friend that my husband had bought a lock for the pantry and gave my son the only key that was in it. My son was nine years old at that time and said it was good for me and I'd thank him later. I stood in the kitchen and watched my son figure out where he could hide the key from his own mom. I didn't argue, I just stopped buying anything to put in the pantry. We split that spring and I started riding my bike to the farmer's market on Saturdays then to work twice a week. I lost about thirty pounds that year. Last week our son found the key in a coat pocket and asked to throw it in the lake. We went out Saturday and he did.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: Rewrite 1 has a choppier phone-typed rhythm, while rewrite 2 makes the son the one who justifies the lock.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 2,
+   "under_cap": 2,
+   "sameness": 0.71,
+   "words_before": 135,
+   "words_after": 148
+  }
+ },
+ {
+  "id": "TS-N02",
+  "lane": "thursday_story",
+  "part": "full_story",
+  "text": "my husband signed me up for his office weight loss contest without asking me. my name was on a whiteboard in his break room with a starting weight that he guessed. he guessed high. i found out when his coworker's wife came up to me at the company picnic and said good luck, girl. i smiled and finished my hot dog. that night i asked him to take my name off the board and he said i was being dramatic. we separated the next fall. i joined a yoga class with my sister on thursday nights and started walking every morning before the kids woke up. it took a year and a half and i lost about forty pounds. last month the same coworker's wife messaged me that my name is still up on the board.",
+  "text_humanized": "My husband signed me up for the office weight loss contest, without asking. My name was on the white board in his office's break room with his guessed starting weight. It was too high, but I found out when the coworker's wife came up to me at our company picnic to wish me good luck, girl! I smiled and stuffed down my hot dog. That evening I asked him to remove my name from the board. He told me I was being dramatic. We split up in the fall. My sister and I started a weekly yoga class on Thursdays and I started walking every morning before the kids woke up. It took over a year and I lost forty pounds. Last month the same coworker's wife messaged me, saying her name is still up on the board.",
+  "text_runner_up": "I don't weigh much, and my husband signed me up to his office weight-loss contest without asking me first. My name and a guess at my starting weight was on the whiteboard in his break room. His guess was off by a lot, but I hadn't seen it until his coworker's wife stood by me at the company picnic and said good luck, girl. I smiled and finished off my hot dog. Later that night, I asked him to remove my name from the board, but he said I was being dramatic. We broke up the following fall. I started taking a yoga class with my sister on Thursday nights, and I began to go for a walk before the kids got up. It took me over a year and a half to drop forty pounds. The same coworker's wife called me last month to let me know my name is still on the board.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: Rewrite 2 keeps the same core event, and its choppier rhythm and small slips sound more like a quick phone post.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 5
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 7
+    }
+   ],
+   "tried": 8,
+   "usable": 2,
+   "under_cap": 2,
+   "sameness": 0.69,
+   "words_before": 136,
+   "words_after": 138
+  }
+ },
+ {
+  "id": "TS-N03",
+  "lane": "thursday_story",
+  "part": "full_story",
+  "text": "me telling my bestie that my husband made our christmas cards this year and i was cropped out of the family photo. he said the picture was better of the kids that way. you could still see my hand on my daughter's shoulder at the edge. he mailed a hundred and twenty of them. my mom called me the day hers came. we split up in february. the first thing i did was sign up for a spin class at six in the morning because it was the only hour nobody needed me. i kept going. i lost about thirty five pounds that year. this december my daughter made the cards. she put a picture of just the two of us on the front.",
+  "text_humanized": "so me telling my best friend that my husband did our Christmas cards this year, and that I was cropped out of the family picture. He said it made the picture better to make the kids the picture. He could still see my hand on the shoulder of my daughter at the edge of the picture. He sent a hundred and twenty of them. My mom calls me the day they come. We break up in February. The first thing I do is sign up for a spin class at 6AM because it's the only time nobody needs me. I keep it up. I lost like thirty five pounds that year. This December, my daughter makes our cards. She puts a picture of just the two of us on the front.",
+  "text_runner_up": "\"Hey my best friend, my husband designed the cards for us for this year and he cropped me out of the picture. The picture was better of the kids,\" my bestie told me that day. My husband sent me 120. The next day, my mother called me and said that was what she got with her cards. We had split up in february. The first thing I did after being split up was sign up for a spin class at 6 am because that was the only time where nobody needed me. I kept going and lost about 35 pounds that year. This December, my daughter made the cards and put a picture of just the two of us on the front.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: Rewrite 2 sounds casually typed and keeps the narrator telling her best friend, while rewrite 1 reverses who tells whom.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 8
+    }
+   ],
+   "tried": 8,
+   "usable": 2,
+   "under_cap": 2,
+   "sameness": 0.71,
+   "words_before": 124,
+   "words_after": 131
+  }
+ },
+ {
+  "id": "TS-N04",
+  "lane": "thursday_story",
+  "part": "full_story",
+  "text": "my mother in law gave me a dress for my birthday that was two sizes too small and said it was something to grow into. she wrapped it with the tags still on. my husband thought it was funny and told me to try it on in front of everyone. i said i would do it later and put it in the back of my closet. it stayed there for six years, through the whole end of the marriage. after the divorce i started walking with a neighbor every night after dinner and doing a beginner yoga video on weekends. i lost about forty pounds. last saturday i wore that dress to his sister's wedding. his mother saw me at the buffet and set her plate down.",
+  "text_humanized": "I was given a dress for my birthday by my mother in law that was 2 sizes to small and she said \"I wanted you to have something to grow into.\" She put the tags on it. My husband found it hysterical, \"Hey, put on the dress for everyone.\" \"I'll do it later,\" I said. \"It'll be in the back of the closet.\" It was in the back of my closet for six years as my marriage ended. After the marriage ended, I began to walk around my neighborhood each night after dinner, and I had a beginner's yoga workout video on the weekend. I lost 40 pounds. Last Saturday, I wore this dress to his sister's wedding. His mother saw me at the buffet and she set her plate down.",
+  "text_runner_up": "I was given a dress by my mother in law that was two sizes too small, said she was buying something for me to grow into. She kept the tags on the dress because she wrapped it up. My husband thought it was funny and told me to try it on in front of everyone. I said i'd try it on later and put it in the back of my closet. It sat there for 6 years and the entire duration of my marriage. After we divorced I started walking with my neighbor every night after dinner, doing a beginners yoga video on the weekend. I lost about 40lbs. Last Saturday I put that dress on to his sister's wedding. His mother saw me at the buffet and she set her plate down.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: Both sound casually typed, but 1 changes the sentence shapes more by turning the try-on exchange into dialogue.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 8
+    }
+   ],
+   "tried": 8,
+   "usable": 2,
+   "under_cap": 2,
+   "sameness": 0.5,
+   "words_before": 127,
+   "words_after": 131
+  }
+ },
+ {
+  "id": "TS-N05",
+  "lane": "thursday_story",
+  "part": "full_story",
+  "text": "me telling my bestie that my husband skipped our daughter's piano recital for a work dinner. that night he posted a photo from the dinner with a woman from his team and wrote the dream team. our daughter saw it before i did. she was eleven. she asked me if she played badly. i sat on the end of her bed until she fell asleep. we separated that summer. i started taking her to the park after school and walking laps while she practiced her scooter tricks. then i joined a cycling class on sundays. i lost about thirty pounds over the next year. at her recital this spring he sat three rows behind us and clapped the loudest.",
+  "text_humanized": "telling my best friend that my husband went to a work dinner instead of our daughter's piano recital, i sat on the edge of her bed and told her he left her once again, she was 11. i waited until she slept before i left. we broke up that summer. i started going to the park after school and walking laps to let her practice her scooter tricks. i enrolled in a cycling class on Sundays and lost 30lbs in the next year. he sat three rows behind us and clapped loudest, at her recital this spring.",
+  "text_runner_up": "\"Hey my best friend, my husband didn't go to our daughter's piano recital. Instead he went to a work dinner with a woman from his team. Tonight he posted a picture from the dinner and wrote 'dream team.' Our daughter saw it before I did. She was 11. She asked me if she played badly. So I sat on the end of her bed until she fell asleep. That summer we split up. I started bringing her to the park after school and walking laps while she did her scooter tricks. I then signed up for a cycling class on sundays. I lost 30 pounds in the next year. At her recital this spring he sat in three rows behind us and clapped the loudest.\"",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 1: Rewrite 1 keeps the core event and sounds more like a rushed text, while rewrite 3 follows the original beat by beat.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.47,
+   "words_before": 119,
+   "words_after": 97
+  }
+ },
+ {
+  "id": "TS-N06",
+  "lane": "thursday_story",
+  "part": "full_story",
+  "text": "my husband told our friends at a barbecue that he rates women at the beach out of ten. one of them asked what he would give me. he said a four, but a seven in a dark room. everybody laughed and somebody handed him another beer. i went inside and washed the same bowl for ten minutes. i did not say anything on the drive home. we separated that winter. i started going to a water aerobics class at the y because it was the only exercise where nobody could see my legs. then lap swimming. it took two years and i lost about forty five pounds. this summer i ran into him at the lake and he asked if i wanted to get a drink.",
+  "text_humanized": "My husband told our friends at a barbecue that he rates women at the beach on a scale of ten. One asked \"How about you?\" He answered 4, but 7 in a dark room. Everyone laughed and one of them gave him another beer. I walked inside and washed the same bowl for ten minutes. I didn't say a word on the way home. We separated that winter. I joined a water aerobics class at the Y because it was the only exercise you couldn't see my legs. Then I joined the lap swim classes. I only lost about 45 pounds but it took two years. This summer I ran into him at the lake. He asked if I wanted a drink.",
+  "text_runner_up": "My husband had told our friends at a barbecue he had graded a woman at the beach on a 10 point scale. One of them asked him what he'd give me. \"A four\" he said, \"But a seven if we were in a dark room\". Everyone laughed. \"And you're still drinking?\" one of them asked and gave him another beer. I went inside and washed the same bowl for ten minutes. I said nothing on the drive home. We split up that winter. I went to a water aerobics class at the Y because that was the only place where nobody could see my legs. Then to lap swimming. It took two years. I lost forty five pounds. This summer I ran into him at the lake and asked him if he'd like to get a drink.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: Only 2 keeps the core barbecue exchange intact, and its uneven phrasing sounds like a quick phone retelling.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 3
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 7
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 5
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 3,
+   "sameness": 0.69,
+   "words_before": 126,
+   "words_after": 122
+  }
+ },
+ {
+  "id": "TS-N07",
+  "lane": "thursday_story",
+  "part": "full_story",
+  "text": "me telling my bestie that i heard my husband on a work call in the next room call me the warden. he said the warden says i have to be home by six. his coworkers laughed. i was folding his shirts on the bed. i finished folding them and put them in his drawer. i never told him i heard. we separated about a year later. i started walking the long way home from the bus stop, then a pilates class on wednesday nights. over that year i lost about thirty pounds. last month he called and asked if he could take the kids for the weekend and could i be home by six to get them back.",
+  "text_humanized": "me telling my bestie i heard my husband on a work call in the next room calling me the warden. he says the warden says i have to be home by six. his coworkers all laughed. me folding his shirts in bed. me getting done with them and placing them in his drawer. me never saying it to him. us getting a divorce about a year later. me getting off the bus at the long walk home and then a pilates class on wednesday nights. me losing 30lbs that year. last month he called and said could he take the kids for the weekend and could i be home by 6 to get them back.",
+  "text_runner_up": "I told my bestie that I heard my husband in the next room on a work call saying to me \"the warden says you have to be home by six.\" Everyone in the room laughed. I was folding his shirts up on the bed. I was folding all his shirts up and putting them in his drawer when I folded the last one. I never told him I heard. I separated from him about a year ago. I started walking the long way home when I got off the bus and then a pilates class on Wednesday nights. I lost about 30 pounds in the year I was with him. Last month he called me and asked if he could take the kids out for the weekend and if I could be home by six to get him. He had a wife and kids he was with in his home town.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: Rewrite 2 keeps the overheard joke and sounds casually typed, while rewrite 1 turns it into a remark addressed to her and tacks on a new ending.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 3
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 8
+    }
+   ],
+   "tried": 8,
+   "usable": 2,
+   "under_cap": 2,
+   "sameness": 0.7,
+   "words_before": 118,
+   "words_after": 115
+  }
+ },
+ {
+  "id": "TS-N08",
+  "lane": "thursday_story",
+  "part": "full_story",
+  "text": "my husband told me he was going on a guys trip to vegas for his friend's fortieth. i packed his bag and drove him to the airport. on sunday i saw a photo his friend's wife posted from the pool. he was in the back of it with his ex girlfriend from college. she had her sunglasses on his head. i did not call him. i picked him up at the airport on monday like nothing happened and asked how the weather was. we separated that fall. i started swimming at the community pool before work and doing yoga on sundays. it took a year and i lost about thirty five pounds. last week he texted me asking if i still had his sunglasses.",
+  "text_humanized": "He told me he was going on a guys trip to vegas with his friend for his 40th birthday. I packed his bag and drove him to the airport. Sunday I saw a photo his friends wife posted at the pool. He was in it in the back with his ex gf from college. She had her sunglasses on his head. I did not call him. Monday I picked him up from the airport and as if nothing happened asked him how the weather was. We separated in fall. I went swimming at the community pool before work. I went to yoga on sunday. It took a year and I lost 35 pounds. Last week he texted me asking if I had his sunglasses.",
+  "text_runner_up": "I know that my husband was going to vegas for his friend's fortieth. He told me that. I packed his bags and took him to the airport. On Sunday I saw a picture his friend's wife posted from the pool. My husband was at the back of it with his college girlfriend. She had sunglasses on his head. I didn't call him. I picked him up at the airport on Monday as if nothing happened and asked him how the weather was. I separated from him that fall. I began swimming at the community pool before work and began doing yoga on Sundays. It took a year and I lost 35 pounds. Last week he texted me asking if I still had his sunglasses.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 2: Rewrite 2's shorthand and choppy rhythm sound most like someone typing fast on her phone.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": true,
+     "sounds_real": 6
+    },
+    {
+     "n": 2,
+     "keeps_facts": true,
+     "sounds_real": 9
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 4
+    }
+   ],
+   "tried": 8,
+   "usable": 3,
+   "under_cap": 0,
+   "sameness": 0.8,
+   "words_before": 124,
+   "words_after": 124
+  }
+ },
+ {
+  "id": "TS-N09",
+  "lane": "thursday_story",
+  "part": "full_story",
+  "text": "me telling my bestie that my husband asked me to wait in the car during his twenty year high school reunion. he said he would only be an hour and that i would not know anyone anyway. i sat in the parking lot for almost three hours with the heat on. i could see the gym doors from where i parked. when he came out he smelled like perfume and said it was boring. we separated the next spring. i started walking the trail by my house every morning and doing a strength class twice a week. i lost about forty pounds over the next two years. his thirty year reunion was last month and he asked if i would come as his date.",
+  "text_humanized": "So, me saying to my best friend about my husband asking me to wait for him in the parking lot in his twenty year high school reunion and he was going to be there for an hour and he knew he wouldn't see anyone anyway. I sat in the parking lot for almost three hours with the heater on. I could see the gym doors from where I parked. I wasn't the only one there, but I could see everyone come out. When he finally got out there, he smelled of perfume and said it was boring. We separated in the spring. I started doing an hour walk trail every morning near our house and strength twice a week. I lost forty pounds in the next two years. His thirty year reunion was last month and he asked me if I wanted to be his date.",
+  "text_runner_up": "Me telling my bestie my husband asked me to wait in the car for his 20 year high school reunion. I told him I was sure he would be there an hour or two and I wouldn't have to worry about knowing anyone anyway. He told me I could just stay in the car. I sat in the parking lot for almost 3 hours with the heat on. I could see the gym doors from where I was parked. He came out smelling like perfume, and told me it was boring. I separated from him the following spring. I started walking the trail outside my house every morning and taking a strength class twice a week. I lost about 40 pounds over the next 2 years. His 30 year reunion is last month, and he asked if I would go with him.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 3: 3 keeps the husband\u2019s request intact and sounds more like a rushed text than 4.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 3,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 4,
+   "under_cap": 4,
+   "sameness": 0.67,
+   "words_before": 124,
+   "words_after": 146
+  }
+ },
+ {
+  "id": "TS-N10",
+  "lane": "thursday_story",
+  "part": "full_story",
+  "text": "my husband told me he had been laid off four months after it happened. he kept leaving the house every morning in a suit. i found out when the bank called about the mortgage, which i had been paying out of my own account without knowing it was the only payment going in. i asked where he went every day. he said the library. we separated that summer. i started walking during my lunch break with a woman from my office and taking a spin class on saturdays. over that year i lost about thirty pounds. last month his mom called to ask if i knew he was out of work again.",
+  "text_humanized": "My husband told me he was laid off 4 months after it actually happened. I noticed he would leave the house every morning in a suit. I found out when the bank called about my mortgage, which i had been paying with my own account but didnt know was the only payment being made. I asked \"Where do you go every morning?\" He said he would go to the library. We split up that summer. I walked to work with a woman who worked with me in my office and took spin classes on saturdays. I lost 30 pounds in the course of that year. His mom called last month and asked if I knew he was out of work again.",
+  "text_runner_up": "My husband said he had just been laid off 4 months after it happened. He had been leaving every day in a suit. I found out when the bank called about my mortgage, which I had been paying on my own (I didn't realize it was the only thing going in). I asked him, \"Where are you going every day?\" He said he went to the library. That summer we decided to separate. I started walking during my lunch break with a woman from my office and doing spin classes on Saturdays. I lost about 30 pounds in that year. His mom called me last month to ask if I knew he was unemployed again.",
+  "humanize": {
+   "changed": true,
+   "note": "rewritten by HIP, judge picked try 4: Four keeps the delayed layoff reveal intact and reads more like a hurried phone retelling than five.",
+   "judge": "openai/gpt-6.2-sol",
+   "scores": [
+    {
+     "n": 1,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 2,
+     "keeps_facts": false,
+     "sounds_real": 6
+    },
+    {
+     "n": 3,
+     "keeps_facts": false,
+     "sounds_real": 5
+    },
+    {
+     "n": 4,
+     "keeps_facts": true,
+     "sounds_real": 8
+    },
+    {
+     "n": 5,
+     "keeps_facts": true,
+     "sounds_real": 6
+    }
+   ],
+   "tried": 8,
+   "usable": 5,
+   "under_cap": 5,
+   "sameness": 0.64,
+   "words_before": 112,
+   "words_after": 121
+  }
+ }
+]

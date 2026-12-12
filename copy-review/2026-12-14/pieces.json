@@ -1,0 +1,664 @@
+[
+ {
+  "id": "TS-N01",
+  "lane": "thursday_story",
+  "text": "i'm telling my best friend that my husband gave his golf friend's wife my number because she was starting a group on a diet, and he told her i \"really needed\" it. she texts me on tuesday morning with a photo of a scale and a smiley face. i am at my desk eating a muffin. i text her back \"thank you\" and put my phone face down. that night he asks me if she has reached out yet. we split in the spring. i never joined her group. i started riding my old bike to the farmers market on saturdays, and to work twice a week. that year, i lose 30 pounds. last month, she texts me back asking what i'm up to, because she wants to try it.",
+  "on_screen": "i'm telling my best friend that my husband gave his golf friend's wife my number because she was starting a group on a diet, and he told her i \"really needed\" it. she texts me on tuesday morning with a photo of a scale and a smiley face. i am at my desk eating a muffin. i text her back \"thank you\" and put my phone face down.\n(rest of story below)",
+  "comment": "that night he asks me if she has reached out yet. we split in the spring. i never joined her group. i started riding my old bike to the farmers market on saturdays, and to work twice a week. that year, i lose 30 pounds. last month, she texts me back asking what i'm up to, because she wants to try it.",
+  "caption": "the rest is pinned in the comments",
+  "original": "me telling my bestie that my husband gave his golf buddy's wife my number because she was starting a diet group and he told her i really needed it. she texted me on a tuesday morning with a picture of a scale and a smiley face. i was at my desk eating a muffin. i wrote back thank you and put my phone face down. that night he asked if she had reached out yet. we separated that spring. i did not join her group. i started riding my old bike to the farmers market on saturdays, then to work twice a week. over that year i lost about thirty pounds. last month she texted again to ask what i was doing, because she wanted to try it.",
+  "meta": "Character 6 eyes-and-nose format, glasses backdrop (panelled wall)",
+  "flag": "third HIP pass; dropped a stray 'On Facebook' opener"
+ },
+ {
+  "id": "TS-N02",
+  "lane": "thursday_story",
+  "text": "my husband signed me up for the office weight loss contest, without asking. my name was on the white board in his office's break room with his guessed starting weight. it was too high, but i found out when the coworker's wife came up to me at our company picnic to wish me good luck, girl! i smiled and stuffed down my hot dog. that evening i asked him to remove my name from the board. he told me i was being dramatic. we split up in the fall. my sister and i started a weekly yoga class on thursdays and i started walking every morning before the kids woke up. it took over a year and i lost forty pounds. last month the same coworker's wife messaged me, saying my name is still up on the board.",
+  "on_screen": "my husband signed me up for the office weight loss contest, without asking. my name was on the white board in his office's break room with his guessed starting weight. it was too high, but i found out when the coworker's wife came up to me at our company picnic to wish me good luck, girl! i smiled and stuffed down my hot dog.\n(end of story pinned)",
+  "comment": "that evening i asked him to remove my name from the board. he told me i was being dramatic. we split up in the fall. my sister and i started a weekly yoga class on thursdays and i started walking every morning before the kids woke up. it took over a year and i lost forty pounds. last month the same coworker's wife messaged me, saying my name is still up on the board.",
+  "caption": "part 2 is in the comments",
+  "original": "my husband signed me up for his office weight loss contest without asking me. my name was on a whiteboard in his break room with a starting weight that he guessed. he guessed high. i found out when his coworker's wife came up to me at the company picnic and said good luck, girl. i smiled and finished my hot dog. that night i asked him to take my name off the board and he said i was being dramatic. we separated the next fall. i joined a yoga class with my sister on thursday nights and started walking every morning before the kids woke up. it took a year and a half and i lost about forty pounds. last month the same coworker's wife messaged me that my name is still up on the board.",
+  "meta": "Character 6 eyes-and-nose format, teal wall backdrop",
+  "flag": "HIP pick; fixed one pronoun (her name to my name)"
+ },
+ {
+  "id": "TS-N03",
+  "lane": "thursday_story",
+  "text": "i was telling my best friend about how my husband had booked us a table for four for our anniversary, and then invited his brother and his brother's gf and he didn't tell me. he said we'd have more fun. my husband's brother talked the entire time, showing us photos of his gf's marathon. my husband said \"you know, maybe you two could train together.\" everybody was looking at me. i ordered dessert anyway. we broke up in february. the first thing i did was sign up for a spin class at 6am, because it was the only time of day nobody was asking me. and then i kept going. i lost 35 pounds that year. last month his brother's gf asked if i wanted to run a half-marathon with her.",
+  "on_screen": "i was telling my best friend about how my husband had booked us a table for four for our anniversary, and then invited his brother and his brother's gf and he didn't tell me. he said we'd have more fun. my husband's brother talked the entire time, showing us photos of his gf's marathon. my husband said \"you know, maybe you two could train together.\" everybody was looking at me.\n(rest of story below)",
+  "comment": "i ordered dessert anyway. we broke up in february. the first thing i did was sign up for a spin class at 6am, because it was the only time of day nobody was asking me. and then i kept going. i lost 35 pounds that year. last month his brother's gf asked if i wanted to run a half-marathon with her.",
+  "caption": "the rest of the story is in the comments",
+  "original": "me telling my bestie that my husband booked a table for four on our anniversary and invited his brother and his brother's girlfriend without telling me. he said it would be more fun that way. his brother spent the whole dinner showing us photos of his girlfriend's marathon. my husband said maybe you two could train together and everybody looked at me. i ordered dessert anyway. we split up in february. the first thing i did was sign up for a spin class at six in the morning because it was the only hour nobody needed me. i kept going. i lost about thirty five pounds that year. last month his brother's girlfriend asked if i wanted to run a half marathon with her.",
+  "meta": "Character 6 eyes-and-nose format, glasses backdrop (panelled wall)",
+  "flag": "second HIP pass runner-up; fixed 'telling us photos' to 'showing us photos'"
+ },
+ {
+  "id": "TS-N04",
+  "lane": "thursday_story",
+  "text": "i was given a dress for my birthday by my mother in law that was 2 sizes to small and she said \"i wanted you to have something to grow into.\" she put the tags on it. my husband found it hysterical, \"hey, put on the dress for everyone.\" \"i'll do it later,\" i said. \"it'll be in the back of the closet.\" it was in the back of my closet for six years as my marriage ended. after the marriage ended, i began to walk around my neighborhood each night after dinner, and i had a beginner's yoga workout video on the weekend. i lost 40 pounds. last saturday, i wore this dress to his sister's wedding. his mother saw me at the buffet and she set her plate down.",
+  "on_screen": "i was given a dress for my birthday by my mother in law that was 2 sizes to small and she said \"i wanted you to have something to grow into.\" she put the tags on it. my husband found it hysterical, \"hey, put on the dress for everyone.\" \"i'll do it later,\" i said. \"it'll be in the back of the closet.\" it was in the back of my closet for six years as my marriage ended.\n(end of story pinned)",
+  "comment": "after the marriage ended, i began to walk around my neighborhood each night after dinner, and i had a beginner's yoga workout video on the weekend. i lost 40 pounds. last saturday, i wore this dress to his sister's wedding. his mother saw me at the buffet and she set her plate down.",
+  "caption": "what happened next is pinned below",
+  "original": "my mother in law gave me a dress for my birthday that was two sizes too small and said it was something to grow into. she wrapped it with the tags still on. my husband thought it was funny and told me to try it on in front of everyone. i said i would do it later and put it in the back of my closet. it stayed there for six years, through the whole end of the marriage. after the divorce i started walking with a neighbor every night after dinner and doing a beginner yoga video on weekends. i lost about forty pounds. last saturday i wore that dress to his sister's wedding. his mother saw me at the buffet and set her plate down.",
+  "meta": "Character 6 eyes-and-nose format, teal wall backdrop",
+  "flag": "HIP pick"
+ },
+ {
+  "id": "TS-N05",
+  "lane": "thursday_story",
+  "text": "me telling my bestie that my husband had gone to his work dinner, missing my daughter's piano recital. that night he sent me a picture of himself and the woman he was with at the dinner and captioned the picture \"dream team.\" our daughter saw it before me. she was 11 years old. she asked me if she played badly. i sat on the end of her bed until she fell asleep. we split that summer. i started taking her to the park after school and walking laps while she practiced her scooter tricks. i joined a cycling class on sundays and lost 30 lbs in the year following. at her recital this spring, he sat three rows behind us and clapped the loudest.",
+  "on_screen": "me telling my bestie that my husband had gone to his work dinner, missing my daughter's piano recital. that night he sent me a picture of himself and the woman he was with at the dinner and captioned the picture \"dream team.\" our daughter saw it before me. she was 11 years old. she asked me if she played badly.\n(rest of story below)",
+  "comment": "i sat on the end of her bed until she fell asleep. we split that summer. i started taking her to the park after school and walking laps while she practiced her scooter tricks. i joined a cycling class on sundays and lost 30 lbs in the year following. at her recital this spring, he sat three rows behind us and clapped the loudest.",
+  "caption": "part 2 is pinned in the comments",
+  "original": "me telling my bestie that my husband skipped our daughter's piano recital for a work dinner. that night he posted a photo from the dinner with a woman from his team and wrote the dream team. our daughter saw it before i did. she was eleven. she asked me if she played badly. i sat on the end of her bed until she fell asleep. we separated that summer. i started taking her to the park after school and walking laps while she practiced her scooter tricks. then i joined a cycling class on sundays. i lost about thirty pounds over the next year. at her recital this spring he sat three rows behind us and clapped the loudest.",
+  "meta": "Character 6 eyes-and-nose format, glasses backdrop (panelled wall)",
+  "flag": "third HIP pass"
+ },
+ {
+  "id": "TS-N06",
+  "lane": "thursday_story",
+  "text": "my husband told our friends at a barbecue that he rates women out of 10 on the beach. one of my husband's friends asked him what he would give me. he said a 4, but a 7 in a dark room. they all laughed and he was handed another beer. i went inside and washed the same bowl for 10 minutes. i did not say anything on the way home. we split up that winter. i started going to a water aerobics class at the y because that was the only way you could exercise without people seeing your legs. then i would lap swim. it took two years and i lost 45 pounds. this summer i ran into him at the lake and he asked if i wanted a drink.",
+  "on_screen": "my husband told our friends at a barbecue that he rates women out of 10 on the beach. one of my husband's friends asked him what he would give me. he said a 4, but a 7 in a dark room. they all laughed and he was handed another beer.\n(end of story pinned)",
+  "comment": "i went inside and washed the same bowl for 10 minutes. i did not say anything on the way home. we split up that winter. i started going to a water aerobics class at the y because that was the only way you could exercise without people seeing your legs. then i would lap swim. it took two years and i lost 45 pounds. this summer i ran into him at the lake and he asked if i wanted a drink.",
+  "caption": "the full story is in the comments",
+  "original": "my husband told our friends at a barbecue that he rates women at the beach out of ten. one of them asked what he would give me. he said a four, but a seven in a dark room. everybody laughed and somebody handed him another beer. i went inside and washed the same bowl for ten minutes. i did not say anything on the drive home. we separated that winter. i started going to a water aerobics class at the y because it was the only exercise where nobody could see my legs. then lap swimming. it took two years and i lost about forty five pounds. this summer i ran into him at the lake and he asked if i wanted to get a drink.",
+  "meta": "Character 6 eyes-and-nose format, teal wall backdrop",
+  "flag": "third HIP pass"
+ },
+ {
+  "id": "TS-N07",
+  "lane": "thursday_story",
+  "text": "me telling my bestie that i heard my husband on a work call in the next room call me the warden. he said the warden says i have to be home by six. his coworkers laughed. i was folding his shirts on the bed. i finished folding them and put them in his drawer. i never told him i heard. we separated about a year later. i started walking the long way home from the bus stop, then a pilates class on wednesday nights. over that year i lost about thirty pounds. last month he called and asked if he could take the kids for the weekend and could i be home by six to get them back.",
+  "on_screen": "me telling my bestie that i heard my husband on a work call in the next room call me the warden. he said the warden says i have to be home by six. his coworkers laughed. i was folding his shirts on the bed.\n(rest of story below)",
+  "comment": "i finished folding them and put them in his drawer. i never told him i heard. we separated about a year later. i started walking the long way home from the bus stop, then a pilates class on wednesday nights. over that year i lost about thirty pounds. last month he called and asked if he could take the kids for the weekend and could i be home by six to get them back.",
+  "caption": "the rest is in the comments",
+  "original": "me telling my bestie that i heard my husband on a work call in the next room call me the warden. he said the warden says i have to be home by six. his coworkers laughed. i was folding his shirts on the bed. i finished folding them and put them in his drawer. i never told him i heard. we separated about a year later. i started walking the long way home from the bus stop, then a pilates class on wednesday nights. over that year i lost about thirty pounds. last month he called and asked if he could take the kids for the weekend and could i be home by six to get them back.",
+  "meta": "Character 6 eyes-and-nose format, glasses backdrop (panelled wall)",
+  "flag": "HIP kept the original in all four tries (every rewrite changed who said the warden line)"
+ },
+ {
+  "id": "TS-N08",
+  "lane": "thursday_story",
+  "text": "he told me he was going on a guys trip to vegas with his friend for his 40th birthday. i packed his bag and drove him to the airport. sunday i saw a photo his friends wife posted at the pool. he was in it in the back with his ex gf from college. she had her sunglasses on his head. i did not call him. monday i picked him up from the airport and as if nothing happened asked him how the weather was. we separated in fall. i went swimming at the community pool before work. i went to yoga on sunday. it took a year and i lost 35 pounds. last week he texted me asking if i had his sunglasses.",
+  "on_screen": "he told me he was going on a guys trip to vegas with his friend for his 40th birthday. i packed his bag and drove him to the airport. sunday i saw a photo his friends wife posted at the pool. he was in it in the back with his ex gf from college. she had her sunglasses on his head.\n(end of story pinned)",
+  "comment": "i did not call him. monday i picked him up from the airport and as if nothing happened asked him how the weather was. we separated in fall. i went swimming at the community pool before work. i went to yoga on sunday. it took a year and i lost 35 pounds. last week he texted me asking if i had his sunglasses.",
+  "caption": "send this to your bestie. part 2 in the comments",
+  "original": "my husband told me he was going on a guys trip to vegas for his friend's fortieth. i packed his bag and drove him to the airport. on sunday i saw a photo his friend's wife posted from the pool. he was in the back of it with his ex girlfriend from college. she had her sunglasses on his head. i did not call him. i picked him up at the airport on monday like nothing happened and asked how the weather was. we separated that fall. i started swimming at the community pool before work and doing yoga on sundays. it took a year and i lost about thirty five pounds. last week he texted me asking if i still had his sunglasses.",
+  "meta": "Character 6 eyes-and-nose format, teal wall backdrop",
+  "flag": "HIP pick"
+ },
+ {
+  "id": "TS-N09",
+  "lane": "thursday_story",
+  "text": "i let my best friend know that my husband asked me to wait in the car while he went to his 20 year high school reunion. he said he'd only be an hour and that i wouldn't know anyone anyway. i sat in my car for almost 3 hours in the heat. i could see the gym doors from where i parked. when he got out, he smelled like perfume and told me it was boring. we split that spring. i started walking the trail by my house every morning and went to a strength class twice a week. i lost 40 pounds in the next 2 years. his 30 year reunion was last month, and he asked me if i wanted to be his date.",
+  "on_screen": "i let my best friend know that my husband asked me to wait in the car while he went to his 20 year high school reunion. he said he'd only be an hour and that i wouldn't know anyone anyway. i sat in my car for almost 3 hours in the heat. i could see the gym doors from where i parked. when he got out, he smelled like perfume and told me it was boring.\n(rest of story below)",
+  "comment": "we split that spring. i started walking the trail by my house every morning and went to a strength class twice a week. i lost 40 pounds in the next 2 years. his 30 year reunion was last month, and he asked me if i wanted to be his date.",
+  "caption": "part 2 is in the comments",
+  "original": "me telling my bestie that my husband asked me to wait in the car during his twenty year high school reunion. he said he would only be an hour and that i would not know anyone anyway. i sat in the parking lot for almost three hours with the heat on. i could see the gym doors from where i parked. when he came out he smelled like perfume and said it was boring. we separated the next spring. i started walking the trail by my house every morning and doing a strength class twice a week. i lost about forty pounds over the next two years. his thirty year reunion was last month and he asked if i would come as his date.",
+  "meta": "Character 6 eyes-and-nose format, glasses backdrop (panelled wall)",
+  "flag": "third HIP pass runner-up; restored 'i wouldn't know anyone'"
+ },
+ {
+  "id": "TS-N10",
+  "lane": "thursday_story",
+  "text": "my husband told me he was laid off 4 months after it actually happened. i noticed he would leave the house every morning in a suit. i found out when the bank called about my mortgage, which i had been paying with my own account but didnt know was the only payment being made. i asked \"where do you go every morning?\" he said he would go to the library. we split up that summer. i walked to work with a woman who worked with me in my office and took spin classes on saturdays. i lost 30 pounds in the course of that year. his mom called last month and asked if i knew he was out of work again.",
+  "on_screen": "my husband told me he was laid off 4 months after it actually happened. i noticed he would leave the house every morning in a suit. i found out when the bank called about my mortgage, which i had been paying with my own account but didnt know was the only payment being made.\n(end of story pinned)",
+  "comment": "i asked \"where do you go every morning?\" he said he would go to the library. we split up that summer. i walked to work with a woman who worked with me in my office and took spin classes on saturdays. i lost 30 pounds in the course of that year. his mom called last month and asked if i knew he was out of work again.",
+  "caption": "the rest is pinned in the comments",
+  "original": "my husband told me he had been laid off four months after it happened. he kept leaving the house every morning in a suit. i found out when the bank called about the mortgage, which i had been paying out of my own account without knowing it was the only payment going in. i asked where he went every day. he said the library. we separated that summer. i started walking during my lunch break with a woman from my office and taking a spin class on saturdays. over that year i lost about thirty pounds. last month his mom called to ask if i knew he was out of work again.",
+  "meta": "Character 6 eyes-and-nose format, teal wall backdrop",
+  "flag": "HIP pick"
+ },
+ {
+  "id": "TF-N01",
+  "lane": "trend_format_video",
+  "hook": "i saw a video saying that when a woman loses weight, her ex suddenly remembers her birthday.",
+  "text": "i saw a video saying that when a woman loses weight, her ex suddenly remembers her birthday. he was eleven years married, and had forgotten it four times. he sent a card, this year, two years after the divorce, forty pounds lighter. \"he sent a card,\" my daughter said. \"is somebody dead?\" i placed the card in the drawer next to the menus we got last night. an actual card. in the mail. with a stamp.",
+  "original": "i saw a video saying that when a woman loses weight, her ex suddenly remembers her birthday. eleven years married and he forgot it four times. this year, two years after the divorce and about forty pounds lighter, he sent a card. an actual card, in the mail, with a stamp. my daughter found it on the counter and asked if somebody died. i put it in the drawer with the takeout menus.",
+  "caption": "The card says \"Thinking of you.\" He writes it in his handwriting. I haven't been thought of since 2014 lol",
+  "meta": "saw video, lowercase",
+  "flag": "second HIP pass: the first pass changed forty pounds to ten; caption: HIP runner-up"
+ },
+ {
+  "id": "TF-N02",
+  "lane": "trend_format_video",
+  "hook": "I saw a video saying that when a woman loses weight, the first thing she throws out is the shapewear.",
+  "text": "I saw a video saying that when a woman loses weight, the first thing she throws out is the shapewear. Not me. I kept one. That beige one that I wore to my cousin's wedding and where I had to lie on the bed to get in? Last weekend I wore a dress to dinner with my sister with nothing underneath other than my usual underwear. I looked in the window to the restaurant to see what I had forgotten.",
+  "original": "I saw a video saying that when a woman loses weight, the first thing she throws out is the shapewear. Not me. I kept one. The beige one I wore to my cousin's wedding, the one I had to lie on the bed to get into. Last weekend I wore a dress to dinner with my sister with nothing under it but regular underwear. I kept checking my reflection in the restaurant window like I forgot something.",
+  "caption": "my sister saw it first. she was just like, \"you look comfortable\" 😭",
+  "meta": "saw video, normal",
+  "flag": ""
+ },
+ {
+  "id": "TF-N03",
+  "lane": "trend_format_video",
+  "hook": "i saw a video saying that when a woman loses weight, people start telling her family how proud they must be.",
+  "text": "i saw a video saying that when a woman loses weight, people start telling her family how proud they must be. i don't have a husband anymore so they tell my kids. my son is fifteen and it kills him. at his game last week one of the moms said your mom looks amazing and he said yeah she rides a bike now and walked off. i've been laughing about it for days.",
+  "original": "i saw a video saying that when a woman loses weight, people start telling her family how proud they must be. i don't have a husband anymore so they tell my kids. my son is fifteen and it kills him. at his game last week one of the moms said your mom looks amazing and he said yeah she rides a bike now and walked off. i've been laughing about it for days.",
+  "caption": "But later that week he told me he likes it. As close to proud as a fifteen-year-old gets",
+  "meta": "saw video, lowercase",
+  "flag": "HIP kept the original in all three tries (every rewrite changed who talks to the kids)"
+ },
+ {
+  "id": "TF-N04",
+  "lane": "trend_format_video",
+  "hook": "I saw a video saying that when a woman loses weight, she stops volunteering to take the picture.",
+  "text": "I saw a video saying that when a woman loses weight, she stops volunteering to take the picture. I was the family photographer for 20 years. There's like six pictures of me from the entire duration of my marriage. At Thanksgiving, my brother in law takes my phone and says \"get in there\" and I was in the middle. I did not even think of where to put my arms.",
+  "original": "I saw a video saying that when a woman loses weight, she stops volunteering to take the picture. I was the family photographer for twenty years. There are maybe six photos of me from my whole marriage. At Thanksgiving my brother in law grabbed my phone and said get in there. I stood in the middle. I didn't even think about where to put my arms.",
+  "caption": "now it's on my lockscreen. My mom was like, \"Can you send me a copy?\" and she never asks for anything.",
+  "meta": "saw video, normal",
+  "flag": ""
+ },
+ {
+  "id": "TF-N05",
+  "lane": "trend_format_video",
+  "hook": "ok i can confirm the \"your rings will spin\" thing is real.",
+  "text": "ok i can confirm the \"your rings will spin\" thing is real. i wear my grandmother's ring on my right hand. it used to leave a dent. now it spins every time i wash my hands and i keep catching it with my thumb before it slides off. took it to the jeweler saturday to get it sized down and the guy asked if it was a gift. i said kind of.",
+  "original": "ok i can confirm the \"your rings will spin\" thing is real. i wear my grandmother's ring on my right hand. it used to leave a dent. now it spins every time i wash my hands and i keep catching it with my thumb before it slides off. took it to the jeweler saturday to get it sized down and the guy asked if it was a gift. i said kind of.",
+  "caption": "it's the third one he's \"sized down\" this month, apparently \"it's a whole thing\"",
+  "meta": "can confirm, lowercase",
+  "flag": "HIP kept the original in all three tries (every rewrite changed what the ring does)"
+ },
+ {
+  "id": "TF-N06",
+  "lane": "trend_format_video",
+  "hook": "Ok, I can confirm the \"you'll have to move your car seat\" thing is real.",
+  "text": "Ok, I can confirm the \"you'll have to move your car seat\" thing is real. So I moved mine forward. I don't know. It's not like my legs have gotten any longer, obviously. The steering wheel used to be right on me and I never noticed because it has been that way for all my driving years. Now there's a little space. I just sat in the Target parking lot for like 1 minute with my hand in it.",
+  "original": "Ok, I can confirm the \"you'll have to move your car seat\" thing is real. I moved mine forward. Not because my legs got longer, obviously. The steering wheel used to sit right against me and I never noticed because it had always been that way. Now there's a gap. I sat in the Target parking lot for a minute just putting my hand in it.",
+  "caption": "i didnt even go in, i just drove home 🤣",
+  "meta": "can confirm, normal",
+  "flag": "HIP runner-up used: the top pick dropped the steering wheel"
+ },
+ {
+  "id": "TF-N07",
+  "lane": "trend_format_video",
+  "hook": "ok i can confirm the \"you'll be cold all the time\" thing is real.",
+  "text": "ok i can confirm the \"you'll be cold all the time\" thing is real. i am the woman in a cardigan in july. my ex and i would fight about the thermostat every night. i didn't care one way or the other. now i am living alone and the thermostat is at 73 degrees. i wear socks to bed. my daughter keeps saying the house is the sauna.",
+  "original": "ok i can confirm the \"you'll be cold all the time\" thing is real. i'm the woman in a cardigan in july now. my ex used to fight me about the thermostat every night and i never cared either way. now i live alone, it's on 73, and i'm still wearing socks to bed. my daughter calls the house the sauna.",
+  "caption": "She gave me fuzzy socks as a joke for my birthday and I wear them every night.",
+  "meta": "can confirm, lowercase",
+  "flag": ""
+ },
+ {
+  "id": "TF-N08",
+  "lane": "trend_format_video",
+  "hook": "Ok, I can confirm the \"you'll sit cross legged again\" thing is real.",
+  "text": "Ok, I can confirm the \"you'll sit cross legged again\" thing is real. I don't even remember doing it. I was helping my daughter wrap presents in her room and she looked at me and said, Mom, your legs. I was sitting the way I sat in college. I hadn't been sitting the way I was sitting before she was born.",
+  "original": "Ok, I can confirm the \"you'll sit cross legged again\" thing is real. I didn't even notice I was doing it. I was on the floor of my daughter's room helping her wrap presents and she looked at me and said Mom, your legs. I was sitting the way I did in college. I hadn't sat like that since before she was born.",
+  "caption": "I had to stay like that until she took a picture to send to her brother.",
+  "meta": "can confirm, normal",
+  "flag": ""
+ },
+ {
+  "id": "TF-N09",
+  "lane": "trend_format_video",
+  "hook": "Does anybody else still pick the chair without arms at a restaurant?",
+  "text": "Does anybody else still pick the chair without arms at a restaurant? I just do it. Last week I was going to brunch and there was only one seat available that had arms on it and I just froze there for a second. My friend was talking and she wasn't even noticing, so I sat down. There was room on both sides. I ordered eggs benedict. I didn't bring it up with anyone until now.",
+  "original": "Does anybody else still pick the chair without arms at a restaurant? I do it without thinking. Last week at brunch the only seat left had arms and I froze for a second. My friend was already talking and didn't notice. I sat down. There was room on both sides. I ordered the eggs benedict and didn't say a word about it to anyone until now.",
+  "caption": "Scanning every room to find the perfect chair for the past 20 years. Hard habit to get out of",
+  "meta": "anybody else, normal",
+  "flag": ""
+ },
+ {
+  "id": "TF-N10",
+  "lane": "trend_format_video",
+  "hook": "does anybody else still grab the mat spot in the back row of yoga?",
+  "text": "does anybody else still grab the mat spot in the back row of yoga? i've been doing it for a year. same studio, same tuesday class. this week it was full in the back and the teacher was putting me in the front row and i really wanted to die for the first 10 minutes, and at the end i had forgotten about it. i still get in early next week for the back corner.",
+  "original": "does anybody else still grab the mat spot in the back row of yoga? i've been going for a year. same studio, same tuesday class. this week the back was full and the teacher put me right up front and i wanted to die for the first ten minutes. by the end i forgot about it. i'm still getting there early next week for the back corner though.",
+  "caption": "very flexible baby steps",
+  "meta": "anybody else, lowercase",
+  "flag": ""
+ },
+ {
+  "id": "TF-N11",
+  "lane": "trend_format_video",
+  "hook": "Does anybody else still order the medium just in case?",
+  "text": "Does anybody else still order the medium just in case? I ordered an online cycling jacket in medium because I didnt trust myself to know how to wear it. It turned up and it was too big. I had to send it back for small. The woman in the post office asks if everything is fine with the order and I say its too big and laughed at nothing.",
+  "original": "Does anybody else still order the medium just in case? I ordered a cycling jacket online in a medium because I didn't trust myself. It came and it was huge on me. I had to send it back for the small. The woman at the post office asked if everything was okay with the order and I said it was too big and laughed at nothing.",
+  "caption": "I finally got my small. It fits, and I'm a little still suspicious.",
+  "meta": "anybody else, normal",
+  "flag": ""
+ },
+ {
+  "id": "TF-N12",
+  "lane": "trend_format_video",
+  "hook": "does anybody else still look at the booth before the hostess even grabs the menus?",
+  "text": "does anybody else still look at the booth before the hostess even grabs the menus? i was with six people, and on my son's birthday we were all out celebrating. she walked us right to the window side booth. old me would've asked for a table. i just slid in next to my mom. my sister kept staring at me across the table until she mouthed 'booth,' and i almost swallowed my water.",
+  "original": "does anybody else still look at the booth before the hostess even grabs the menus? we went out for my son's birthday, six of us, and she walked us straight to a booth by the window. old me would have asked for a table. i just slid in next to my mom. my sister kept looking at me across the table and finally mouthed booth and i almost spit out my water.",
+  "caption": "44 years. She's noticed every little thing! 😂",
+  "meta": "anybody else, lowercase",
+  "flag": ""
+ },
+ {
+  "id": "TF-N13",
+  "lane": "trend_format_video",
+  "hook": "I cried in a Kohl's fitting room on a Tuesday.",
+  "text": "I cried in a Kohl's fitting room on a Tuesday. I was going to buy socks. I put on a pair of jeans, they were sitting by the register at the counter. They were size 10. I was size 16, two years ago. I sat down on the little bench with my coat on, sobbing while a teenager was on FaceTime in the next stall. I bought the jeans, and the socks.",
+  "original": "I cried in a Kohl's fitting room on a Tuesday. I went in for socks. I tried on a pair of jeans because they were on a table by the register. Size 10. I was a 16 two years ago. I sat on the little bench in my coat and cried while some teenager in the next stall was on FaceTime. Bought the jeans. Forgot the socks.",
+  "caption": "wore the jeans out of the store. the socks were a bonus",
+  "meta": "confession, normal",
+  "flag": "HIP runner-up used: the top pick garbled the socks ending; caption: HIP kept the original (rewrites read as worn-out jeans)"
+ },
+ {
+  "id": "TF-N14",
+  "lane": "trend_format_video",
+  "hook": "i kept my wedding dress and tried it on last night.",
+  "text": "i kept my wedding dress and tried it on last night. i don't even know why i saved it. i've been divorced for two years, and i was bored anyway, the kids were at their dad's and i opened it out of the closet. it zipped. easier than it did on the day actually, where i had to have my mom and my aunt do it together. i take it off, hang it up, then eat yogurt.",
+  "original": "i kept my wedding dress and tried it on last night. i don't even know why i kept it. the divorce has been final for two years. i was bored, the kids were at their dad's, and i pulled the bag out of the closet. it zipped. easier than it did on the actual day, when my mom and my aunt had to do it together. i took it off, hung it back up and ate a yogurt.",
+  "caption": "i'm gonna donate it this week, i just wanted to know.",
+  "meta": "confession, lowercase",
+  "flag": "HIP runner-up used, one grammar slip fixed (where i had to have)"
+ },
+ {
+  "id": "TF-N15",
+  "lane": "trend_format_video",
+  "hook": "I went to my 25th reunion just to see who would recognize me.",
+  "text": "I went to my 25th reunion just to see who would recognize me. Three people didn't. One of them was my old lab partner. He comes up to me at the bar as if we've never met. When I tell him who I am, he says no, no. I was there until they turn the lights on. I've never been there until they turn the lights on.",
+  "original": "I went to my 25th reunion just to see who would recognize me. Three people didn't. One of them was my old lab partner. He introduced himself to me at the bar like we'd never met. When I told him who I was he said no, twice. I stayed until they turned the lights on, which I have never done at anything.",
+  "caption": "We were sitting next to each other all year for chemistry class, he still owes me a pencil.",
+  "meta": "confession, normal",
+  "flag": ""
+ },
+ {
+  "id": "TF-N16",
+  "lane": "trend_format_video",
+  "hook": "i bought a bike i can't really afford.",
+  "text": "i bought a bike i can't really afford. 46 years old. i've been riding the old one my daughter had for a year. the guy at the shop let me try a real one, so i just rode around the parking lot on it for a while. my best friend says i should sleep on it, but i did not sleep on it. it's in my dining room now because i don't trust the garage.",
+  "original": "i bought a bike i can't really afford. i'm 46. i've been riding my daughter's old one for a year and the guy at the shop let me test a real one and i just kept riding laps around the parking lot. my best friend said i should sleep on it. i did not sleep on it. it's in my dining room right now because i don't trust the garage.",
+  "caption": "my son: \"is the bike coming to dinner?\" yes yes it is.",
+  "meta": "confession, lowercase",
+  "flag": ""
+ },
+ {
+  "id": "TF-N17",
+  "lane": "trend_format_video",
+  "hook": "those who finally stopped wearing a cardigan over everything.",
+  "text": "those who finally stopped wearing a cardigan over everything. i wore it to the pool to the pool this summer, i went to my nephew's party in just a sundress and kept reaching for a sweater that wasn't there. i took my sister's drink so i'd have something to hold onto. she knows me.",
+  "original": "those who finally stopped wearing a cardigan over everything. i wore one to the pool. to the pool. this summer i went to my nephew's party in just a sundress and kept reaching for a sweater that wasn't there. my sister handed me her drink so i'd have something to hold. she knows me.",
+  "caption": "I had eleven cardigans. I counted.",
+  "meta": "those who, lowercase",
+  "flag": ""
+ },
+ {
+  "id": "TF-N18",
+  "lane": "trend_format_video",
+  "hook": "Those who lost weight after 40 and had to learn how to shop again.",
+  "text": "Those who lost weight after 40 and had to learn how to shop again. Last month, I was in a store and I wasn't sure where to go. I used to go to the back wall for years. I'm in the middle acting like a tourist and a girl came up who couldn't have been 20 years old and asked me if she can help me. I said that I don't know my size. She said, \"That's fine, nobody knows.\"",
+  "original": "Those who lost weight after 40 and had to learn how to shop again. I walked into a store last month and didn't know where to go. For years I went straight to the back wall. I stood in the middle like a tourist until a girl who couldn't have been 20 asked if I needed help. I said I don't know my size. She said that's okay, nobody does.",
+  "caption": "she found me 3 pairs of pants in 10 minutes. i complimented her",
+  "meta": "those who, normal",
+  "flag": ""
+ },
+ {
+  "id": "TF-N19",
+  "lane": "trend_format_video",
+  "hook": "those who finally said something back to the relative who always comments on your plate.",
+  "text": "those who finally said something back to the relative who always comments on your plate. my ex-sister-in-law did this for every single holiday for the past 15 years. she told me this year \"oh, just salad?\" and i said \"no, i'm going back for stuffing, want some?\" and she didn't know what to do with that. i went back for the stuffing. it was good stuffing.",
+  "original": "those who finally said something back to the relative who always comments on your plate. my ex sister in law did it every holiday for fifteen years. this thanksgiving she said oh, just salad? and i said no, i'm going back for stuffing, want some? she didn't know what to do with that. i went back for the stuffing. it was good stuffing.",
+  "caption": "she brought a pie to my mom's for christmas and didn't say a word about anybody's plate",
+  "meta": "those who, lowercase",
+  "flag": "caption: HIP kept the original"
+ },
+ {
+  "id": "TF-N20",
+  "lane": "trend_format_video",
+  "hook": "I wish I knew sooner that my knees would stop complaining.",
+  "text": "I wish I knew sooner that my knees would stop complaining. I thought it was just age. I'm 45. My mom had bad knees. Everybody has bad knees. The stairs at my house used to sound like a bowl of cereal. Last week I went to go get my phone up to the second floor and I just ran up the stairs and didn't go to the rail and I was halfway up the stairs and didn't even notice.",
+  "original": "I wish I knew sooner that my knees would stop complaining. I thought it was just age. I'm 45, my mom had bad knees, everybody has bad knees. The stairs at my house used to sound like a bowl of cereal. Last week I ran up them to get my phone, didn't touch the rail, and didn't notice until I was already at the top.",
+  "caption": "I went back down and did it again to make sure. I heard nothing.",
+  "meta": "wish knew, normal",
+  "flag": ""
+ },
+ {
+  "id": "TF-N21",
+  "lane": "trend_format_video",
+  "hook": "i wish i knew sooner that my kids were listening to how i talked about myself.",
+  "text": "i wish i knew sooner that my kids were listening to how i talked about myself. my daughter is 12. she was trying on dresses for a school dance last month and i heard her say \"i look fat in this\" in the exact same tone that i used to use in the mirror and i was just so sick and nauseated. we went for a walk after dinner and she took my hand for the whole walk and that's something she hasn't done since she was 8.",
+  "original": "i wish i knew sooner that my kids were listening to how i talked about myself. my daughter is twelve. last month she tried on a dress for a school dance and said i look fat in this, in the exact voice i used to use in my mirror. i heard it and felt sick. we went for a walk after dinner and she held my hand the whole way, which she hasn't done since she was eight.",
+  "caption": "so she was wearing a dress and she looked like my mom in it and I said that and she rolled her eyes",
+  "meta": "wish knew, lowercase",
+  "flag": ""
+ },
+ {
+  "id": "TF-N22",
+  "lane": "trend_format_video",
+  "hook": "I wish I knew sooner that one sports bra could be enough.",
+  "text": "I wish I knew sooner that one sports bra could be enough. I wore two at the same time for years! Two. Under a big t shirt. I've been spinning a lot since I joined in January with the one I picked up for $14. I kept expecting something to go wrong and it hasn't. My instructor called me out because I was pedaling too fast.",
+  "original": "I wish I knew sooner that one sports bra could be enough. I wore two at once for years. Two. Under a big t shirt. I started spin in January in a single one I bought for $14 and kept waiting for something to go wrong. Nothing went wrong. The instructor called me out for pedaling too fast.",
+  "caption": "The Big T-shirt is now a pajama t-shirt. It's been demoted.",
+  "meta": "wish knew, normal",
+  "flag": "HIP pick, put the $ back on $14"
+ },
+ {
+  "id": "TF-N23",
+  "lane": "trend_format_video",
+  "hook": "i wish i knew sooner how good it feels to get out of the car without a sound.",
+  "text": "i wish i knew sooner how good it feels to get out of the car without a sound. it was like i was doing it all in one smooth motion (no grunt, no hand on the door frame) and i never even heard myself doing it, until i stopped. my son is in the passenger seat and he said \"you got out like a ninja\" and i had no clue what that meant until i thought about it on the way to the grocery store.",
+  "original": "i wish i knew sooner how good it feels to get out of the car without a sound. no grunt, no hand on the door frame. i never even heard myself doing it until i stopped. my son was in the passenger seat and said you got out like a ninja and i didn't know what he meant until i thought about it on the walk into the grocery store.",
+  "caption": "He's called me ninja mom for a week. I'm going to go with it.",
+  "meta": "wish knew, lowercase",
+  "flag": "HIP runner-up used, one pronoun fixed (he to i)"
+ },
+ {
+  "id": "RL-W01",
+  "lane": "rules_list_video",
+  "hook": "Your mother-in-law still has opinions about your plate after you lose the weight.",
+  "slides": [
+   "1. My mother-in-law said, 'You'll thank me later,' and she gave me the thinnest slice of pie at Easter.",
+   "2. I serve myself now. She still hovers over the pie dish, and I still take the slice I want.",
+   "3. That day, my husband was eating. I stopped waiting for him to say something.",
+   "I'm 46. This Easter I wore the belted dress and went back for seconds."
+  ],
+  "caption": "Who else has a holiday comment that still lives in their head?",
+  "meta": "video, list title rewrite",
+  "flag": "Headline rewritten as a list title, with the person and their words moved inside the rules. Through HIP: 0 HIP picks, 2 runner-ups, 3 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-W02",
+  "lane": "rules_list_video",
+  "hook": "Nobody warns you what your ex says the first time he sees you smaller.",
+  "slides": [
+   "1. He'll act like you finally started trying. Mine said \"so you finally decided to try\" at our daughter's recital.",
+   "2. I was trying the whole time. I was raising two kids on four hours of sleep.",
+   "3. The ones who don't help you have the most to say about the result.",
+   "I am 44, third row, fitted dress, and did not hold my coat over my lap."
+  ],
+  "caption": "What was the first thing your ex said when he saw you?",
+  "meta": "video, list title rewrite",
+  "flag": "Headline rewritten as a list title, with the person and their words moved inside the rules. Through HIP: 3 HIP picks, 0 runner-ups, 2 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-W03",
+  "lane": "rules_list_video",
+  "hook": "Lose weight after 40 and suddenly the other parents know your name.",
+  "slides": [
+   "1. My son's coach said \"wow, what happened to you?\" like something went wrong. Nothing went wrong. I walked every night.",
+   "2. The parents who ignored me at the fence are now saving me a seat.",
+   "3. Kids hear how adults say it. My son asked me later if I was sick.",
+   "I'm 43. This time I wasn't in the car, I was right up to the fence."
+  ],
+  "caption": "Has anyone said what happened to you like it was a bad thing?",
+  "meta": "video, list title rewrite",
+  "flag": "Headline rewritten as a list title, with the person and their words moved inside the rules. Through HIP: 2 HIP picks, 0 runner-ups, 3 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-W04",
+  "lane": "rules_list_video",
+  "hook": "Some gifts are really messages about your weight.",
+  "slides": [
+   "1. My husband got a gym membership from my mother-in-law for Christmas \"for the two of you\".",
+   "2. He laughed so I laughed too cause I didn't want to seem weird. I don't laugh along anymore.",
+   "3. Nobody bought me that, I walk every morning before the kids are up.",
+   "I'm 47. The membership ran out unused. The jeans I wore before kids zip again."
+  ],
+  "caption": "Did anyone else get a gift that was basically just a message?",
+  "meta": "video, list title rewrite",
+  "flag": "Headline rewritten as a list title, with the person and their words moved inside the rules. Through HIP: 1 HIP pick, 3 runner-ups, 1 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-W05",
+  "lane": "rules_list_video",
+  "hook": "Lose weight after 40 and somebody will decide you must be sick.",
+  "slides": [
+   "1. My mother-in-law didn't ask me. She asked my husband \"is she sick?\" at Thanksgiving.",
+   "2. Some people can't picture you smaller unless something is wrong with you.",
+   "3. My husband said \"she's just walking, Mom\" and went back to the game. That was the whole defense.",
+   "I am 45. I carried the turkey to the table this year by myself."
+  ],
+  "caption": "Did anyone think you were sick when you lost weight?",
+  "meta": "video, list title rewrite",
+  "flag": "Headline rewritten as a list title, with the person and their words moved inside the rules. Through HIP: 1 HIP pick, 0 runner-ups, 4 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-W06",
+  "lane": "rules_list_video",
+  "hook": "Family parties feel completely different once you lose the weight.",
+  "slides": [
+   "1. \"Let the skinny aunts sit down first.\" My mother-in-law said that at my nephew's party.",
+   "2. My husband was cutting the cake and acted like he didn't hear. I don't wait for him to back me up.",
+   "3. I used to be the one in the kitchen for the party. I'm now the one to choose where to sit.",
+   "I'm 48. At the last party, I was sitting on the couch between both skinny aunts. There was lots of space."
+  ],
+  "caption": "Do you have a story of a family party seat?",
+  "meta": "video, list title rewrite",
+  "flag": "Headline rewritten as a list title, with the person and their words moved inside the rules. Through HIP: 0 HIP picks, 3 runner-ups, 2 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-W07",
+  "lane": "rules_list_video",
+  "hook": "Nobody tells you how much shopping changes after you lose the weight.",
+  "slides": [
+   "1. My ex would always say to the sales assistant \"she'll need the bigger size\" before I even tried on anything.",
+   "2. I try it on first now. Sometimes I surprise myself.",
+   "3. I always shop alone or with my daughter and never with a groaner standing by the fitting room door.",
+   "I'm 46. Last week, a salesperson gave me a \"medium\" and it fit. No one sighed."
+  ],
+  "caption": "Who was sighing outside your fitting room?",
+  "meta": "video, list title rewrite",
+  "flag": "Headline rewritten as a list title, with the person and their words moved inside the rules. Through HIP: 2 HIP picks, 2 runner-ups, 1 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-W08",
+  "lane": "rules_list_video",
+  "hook": "The first summer after you lose the weight, people still have swimsuit opinions.",
+  "slides": [
+   "1. My mother-in-law asks \"Are you sure about that swimsuit?\" right in front of my kids while we're at the lake.",
+   "2. Later, my daughter asked me whether her swimsuit was OK too. Kids learn by example.",
+   "3. My husband was reading on the dock and never looked up. I got in the water anyway.",
+   "I'm 44. I did it with my kids this summer. Same dock, same swimsuit."
+  ],
+  "caption": "The lake comments are always the worst. Anyone else?",
+  "meta": "video, list title rewrite",
+  "flag": "Headline rewritten as a list title, with the person and their words moved inside the rules. Through HIP: 2 HIP picks, 1 runner-up, 2 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-W09",
+  "lane": "rules_list_video",
+  "hook": "Lose the weight and people decide you must have had it easy.",
+  "slides": [
+   "1. \"Must be nice to have time for yourself.\" My sister-in-law said that. I walked at 5 a.m. before work.",
+   "2. \"Must be nice\" is a sentence that's really about them.",
+   "3. My brother laughed and changed the subject. Sometimes family just doesn't support you.",
+   "I'm 49 years old. At Christmas, I sat on the floor with my nieces for an hour and didn't grab the couch when I stood up."
+  ],
+  "caption": "What's the must-be-nice comment you got?",
+  "meta": "video, list title rewrite",
+  "flag": "Headline rewritten as a list title, with the person and their words moved inside the rules. Through HIP: 3 HIP picks, 0 runner-ups, 2 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-W10",
+  "lane": "rules_list_video",
+  "hook": "Some people keep joking about your weight even after you lose it.",
+  "slides": [
+   "1. My mother-in-law asked if her new dining chair would \"hold up\" when I sat down.",
+   "2. \"She didn't mean it\" is what my husband says. I no longer accept that.",
+   "3. I would shake every chair with my hand before sitting in it. But now, I just sit down.",
+   "I'm 45. Last Thanksgiving I sat in that same chair and crossed my legs."
+  ],
+  "caption": "What comment still haunts you as you sit down?",
+  "meta": "video, list title rewrite",
+  "flag": "Headline rewritten as a list title, with the person and their words moved inside the rules. Through HIP: 1 HIP pick, 2 runner-ups, 2 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-W11",
+  "lane": "rules_list_video",
+  "hook": "Your ex will find a way to make a compliment about your weight hurt.",
+  "slides": [
+   "1. I had asked him to go dancing. \"At least you have a pretty face,\" he said.",
+   "2. A compliment that starts with \"at least\" isn't one.",
+   "3. Regardless, I am going dancing. My sister takes me there every other Friday.",
+   "I am 47. I danced until they turned on the lights at my cousin's wedding."
+  ],
+  "caption": "Anyone else get the at least compliment?",
+  "meta": "video, list title rewrite",
+  "flag": "Headline rewritten as a list title, with the person and their words moved inside the rules. Through HIP: 1 HIP pick, 2 runner-ups, 2 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-W12",
+  "lane": "rules_list_video",
+  "hook": "Your kids notice your weight loss before anyone else does.",
+  "slides": [
+   "1. My daughter took my jeans and told me, \"Mom, these are too big on me.\"",
+   "2. She asked me how I did it, quietly, in the car. I told her the truth. Walking and more sleep.",
+   "3. I stopped calling myself names in front of her. She'd been listening the whole time.",
+   "I'm 43. We're sharing jeans. She still takes my good pair."
+  ],
+  "caption": "What was the first thing your kids noticed?",
+  "meta": "video, list title rewrite",
+  "flag": "Headline rewritten as a list title, with the person and their words moved inside the rules. Through HIP: 2 HIP picks, 0 runner-ups, 1 with a small fix, 2 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-W13",
+  "lane": "rules_list_video",
+  "hook": "Some people only like your body when it suits someone else.",
+  "slides": [
+   "1. My mother-in-law said to me at Easter: \"Don't lose too much, he likes something to hold.\"",
+   "2. My husband started laughing and reached for the ham. I saw who was laughing.",
+   "3. This body I have doesn't belong to anyone at that table.",
+   "I'm 46. It's my first time in 10 years wearing jeans and tucking my shirt in for Easter."
+  ],
+  "caption": "Did anyone ever tell you not to lose too much?",
+  "meta": "video, list title rewrite",
+  "flag": "Headline rewritten as a list title, with the person and their words moved inside the rules. Through HIP: 4 HIP picks, 1 runner-up. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-W14",
+  "lane": "rules_list_video",
+  "hook": "After you lose the weight, some people walk right past you.",
+  "slides": [
+   "1. My ex walked right past me at the grocery store. Married for 10 years, he didn't recognize me.",
+   "2. He responded \"you look different\" like it was a complaint when I said his name.",
+   "3. He had a girlfriend standing right there and she didn't say anything.",
+   "I'm 48. I walked out carrying both bags in one hand."
+  ],
+  "caption": "Has anyone you knew walked right past you after?",
+  "meta": "video, list title rewrite",
+  "flag": "Headline rewritten as a list title, with the person and their words moved inside the rules. Through HIP: 0 HIP picks, 3 runner-ups, 2 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-W15",
+  "lane": "rules_list_video",
+  "hook": "Somebody in your family is waiting for you to gain it back.",
+  "slides": [
+   "1. \"She'll put it back on, they always do,\" my aunt told my mom at the reunion.",
+   "2. My mom didn't argue. She said \"we'll see.\" I heard that too.",
+   "3. It's not about proving people wrong. It's about keeping to my own pace.",
+   "I'm 45. At this year's reunion I played the whole volleyball game."
+  ],
+  "caption": "Who in your family is waiting for you to gain it back?",
+  "meta": "video, list title rewrite",
+  "flag": "Headline rewritten as a list title, with the person and their words moved inside the rules. Through HIP: 1 HIP pick, 1 runner-up, 3 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-W16",
+  "lane": "rules_list_video",
+  "hook": "Not everyone wants to hear that you're losing weight.",
+  "slides": [
+   "1. \"You'll never keep it off.\" That was what my ex told me after I lost the first 20 pounds.",
+   "2. I stopped telling people who bet against me.",
+   "3. I measure it by what I can do, like tying my shoes standing up and taking the stairs at work.",
+   "I'm 47. It's been two years. The jeans I bought after the divorce are too big now."
+  ],
+  "caption": "Who said you couldn't?",
+  "meta": "video, list title rewrite",
+  "flag": "Headline rewritten as a list title, with the person and their words moved inside the rules. Through HIP: 1 HIP pick, 1 runner-up, 3 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-W17",
+  "lane": "rules_list_video",
+  "hook": "Some people talk about your weight like you aren't in the room.",
+  "slides": [
+   "1. My mother-in-law told my husband \"you should take her on more walks\" like I was the dog.",
+   "2. He laughed. I laughed too. No more.",
+   "3. I walk because I want to, with my kids, not behind them.",
+   "I am 44. She had to sit down at the county fair last month, and I kept going with the kids."
+  ],
+  "caption": "Have you ever had your in-laws refer to you as if you aren't there?",
+  "meta": "video, list title rewrite",
+  "flag": "Headline rewritten as a list title, with the person and their words moved inside the rules. Through HIP: 2 HIP picks, 1 runner-up, 2 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-W18",
+  "lane": "rules_list_video",
+  "hook": "Lose weight after 40 and people start talking to your husband about you.",
+  "slides": [
+   "1. At his Christmas party a coworker told him \"you must be so proud of her,\" like I was his project.",
+   "2. \"She did it herself,\" my husband said, and went to get another drink.",
+   "3. No one at that party had ever asked me a question in the last 10 years.",
+   "I'm 45. I danced with him that night and my dress never slid up."
+  ],
+  "caption": "Who talked to your partner about you instead of to you?",
+  "meta": "video, list title rewrite",
+  "flag": "Headline rewritten as a list title, with the person and their words moved inside the rules. Through HIP: 1 HIP pick, 2 runner-ups, 2 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-W19",
+  "lane": "rules_list_video",
+  "hook": "Everyone assumes you lost the weight for a man.",
+  "slides": [
+   "1. My ex's mom said \"I hope you're not doing this for him\" at drop-off.",
+   "2. My ex was standing behind her and didn't say a word. He didn't have to.",
+   "3. I did it so I could keep up with my kids. I don't explain that at the door anymore.",
+   "I'm 46. I opened the door in jeans I couldn't zip two years ago and said \"the kids are ready.\""
+  ],
+  "caption": "Did people assume you did it for someone?",
+  "meta": "video, list title rewrite",
+  "flag": "Headline rewritten as a list title, with the person and their words moved inside the rules. Through HIP: 0 HIP picks, 0 runner-ups, 5 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-W20",
+  "lane": "rules_list_video",
+  "hook": "Everyone has an opinion about what you order once they know you're losing weight.",
+  "slides": [
+   "1. My mother-in-law told the waiter at her birthday dinner, \"She'll have the soup. She's watching it.\"",
+   "2. My husband was on his phone the whole dinner. I was no longer relying on him to fix things.",
+   "3. I am now ordering my own food, even at her table.",
+   "I am 48. This year, for her birthday, I ordered a steak and wore the dress from her 70th."
+  ],
+  "caption": "Has anyone ordered food for you? If so, tell me what you did.",
+  "meta": "video, list title rewrite",
+  "flag": "Headline rewritten as a list title, with the person and their words moved inside the rules. Through HIP: 2 HIP picks, 3 runner-ups. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-W21",
+  "lane": "rules_list_video",
+  "hook": "Your doctor's office talks to you differently after you lose the weight.",
+  "slides": [
+   "1. Twelve years of lectures, and this time my doctor said \"well, look at you.\"",
+   "2. I used to hear the nurse sigh when she saw me stepping on the scale. But this time, she said \"nice\" and wrote it down.",
+   "3. Same doctor and same office. Just the way they spoke to me was different.",
+   "I'm 49 years old. I sat on the exam table without holding my breath."
+  ],
+  "caption": "Did your doctor treat you differently after?",
+  "meta": "video, list title rewrite",
+  "flag": "Headline rewritten as a list title, with the person and their words moved inside the rules. Through HIP: 1 HIP pick, 2 runner-ups, 2 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-W22",
+  "lane": "rules_list_video",
+  "hook": "Lose the weight and you find out your kids kept count of everything you sat out.",
+  "slides": [
+   "1. \"Mom's actually getting in,\" my son yelled to everyone in the pool.",
+   "2. Strangers don't care. Not one person at the pool looked up.",
+   "3. My husband was on the lounge chair and just gave me a thumbs up. That was enough.",
+   "I'm 44. I did a cannonball this summer. My son gave it a 9."
+  ],
+  "caption": "What did your kids notice you sitting out?",
+  "meta": "video, list title rewrite",
+  "flag": "Headline rewritten as a list title, with the person and their words moved inside the rules. Through HIP: 0 HIP picks, 1 runner-up, 4 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-W23",
+  "lane": "rules_list_video",
+  "hook": "The compliments get weirder after you lose the weight.",
+  "slides": [
+   "1. The new girlfriend of my ex said my sundress was \"so brave\" during my son's graduation.",
+   "2. \"Brave\" isn't a compliment when it's about a sundress. My ex stood next to her smiling.",
+   "3. Well, I still wear the sundress.",
+   "I'm 47. I wore it again to my son's first game, and she asked me where I got it."
+  ],
+  "caption": "What's the worst so brave comment you have ever received?",
+  "meta": "video, list title rewrite",
+  "flag": "Headline rewritten as a list title, with the person and their words moved inside the rules. Through HIP: 2 HIP picks, 1 runner-up, 2 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ }
+]
