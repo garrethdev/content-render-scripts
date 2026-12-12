@@ -28,10 +28,17 @@ setTimeout(async () => {
   await new Promise(r => setTimeout(r, 30));
   ok(writes.at(-1)[1].status === null, 'second click clears the decision');
   // note
-  const ta = d.querySelector('.card[data-id="RUL-226793-1"] textarea');
+  const ta = d.querySelector('.card[data-id="RL-N01"] textarea');
   ta.value = 'swap rule 2'; ta.dispatchEvent(new w.Event('change', { bubbles: true }));
   await new Promise(r => setTimeout(r, 30));
-  ok(writes.some(([p, v]) => p === 'reviews/RUL-226793-1' && v.note === 'swap rule 2'), 'note saves');
+  ok(writes.some(([p, v]) => p === 'reviews/RL-N01' && v.note === 'swap rule 2'), 'note saves');
+  // rules list swap
+  d.querySelector('.lane[data-l="rules_list_video"]').click();
+  ok(d.querySelectorAll('.card').length === 23, 'Rules List filter shows 23');
+  ok(!d.body.innerHTML.includes('RUL-2267'), 'old repeat decks are gone');
+  ok(d.querySelector('.card[data-id="RL-N23"]') && d.querySelector('.card[data-id="RL-N23"]').textContent.includes('Swimsuit'), 'new Rules List card shows its hook');
+  d.querySelector('.lane[data-l="rules_list_video"]').click();
+  ok((d.querySelector('.card[data-id="TS-N05"]')||{}).textContent.includes('bedroom'), 'Thursday card names its backdrop');
   // filters
   d.querySelector('.lane[data-l="trend_format_video"]').click();
   ok(d.querySelectorAll('.card').length === 23, 'Trend Format filter shows 23');

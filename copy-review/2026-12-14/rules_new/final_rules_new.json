@@ -1,0 +1,324 @@
+[
+ {
+  "id": "RL-N01",
+  "lane": "rules_list_video",
+  "hook": "Nobody tells you how weird clothes shopping gets after you lose weight.",
+  "slides": [
+   "1. I still grab my old size without thinking. Then I'm standing in the fitting room in pants that could fit two of me.",
+   "2. Every store has their own definition of medium. I've been three sizes in an afternoon.",
+   "3. I've been buying black all this time because it's safe, now I don't even know what colors I like.",
+   "I'm 44, learning to shop like I was 16."
+  ],
+  "caption": "Did anyone else have no idea what size they were for a while? I'm still guessing every time.",
+  "meta": "video, new hook",
+  "flag": "New hook, never used before. Through HIP: 2 HIP picks, 1 runner-up, 1 with a small fix, 1 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-N02",
+  "lane": "rules_list_video",
+  "hook": "Nobody warns you about the first family photo where you actually look like you.",
+  "slides": [
+   "1. I was in the back row for years. For Thanksgiving this year, my sister convinced me to stand in the front and I couldn't move.",
+   "2. I've been taking the photos for 10 years now. My kids have almost no pictures of me with them.",
+   "3. Then my mom looked at it and zoomed in and she asked, \"Who's that?\" She was joking, but she was also serious.",
+   "I'm 46 and finally in the pictures. I had no idea I had missed so much."
+  ],
+  "caption": "How many family pictures are you actually in? I went back and counted them for the last 10 years and it wasn't pretty.",
+  "meta": "video, new hook",
+  "flag": "New hook, never used before. Through HIP: 1 HIP pick, 4 runner-ups. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-N03",
+  "lane": "rules_list_video",
+  "hook": "Things I stopped doing at the doctor's office after I lost the weight.",
+  "slides": [
+   "1. No longer afraid of the scale in the hall. I used to take off my shoes, earrings, and watch.",
+   "2. I stopped bracing for the lecture. The lecture was at every appointment I had over the last ten years.",
+   "3. I stopped being silent about symptoms. I was so worried that everything would be blamed on my weight, so I didn't bring it up.",
+   "I'm 48. I wish I'd been allowed to ask questions back then."
+  ],
+  "caption": "Did anyone else have the same fear that I did about seeing the doctor?",
+  "meta": "video, new hook",
+  "flag": "New hook, never used before. Through HIP: 2 HIP picks, 1 runner-up, 2 with a small fix. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-N04",
+  "lane": "rules_list_video",
+  "hook": "My kids noticed I'd lost weight before I did.",
+  "slides": [
+   "1. My son asked me why I was sitting on the floor and playing with him. I didn't realize that I hadn't been doing that.",
+   "2. My daughter told me that I laugh more. I thought of that for a week.",
+   "3. They started asking me to come in the pool. I've always had an excuse to stay in the chair, for years.",
+   "I am a divorced 43-year-old with two kids. They're the ones that told me I was different."
+  ],
+  "caption": "Kids see things. What did your kids say?",
+  "meta": "video, new hook",
+  "flag": "New hook, never used before. Through HIP: 3 HIP picks, 2 runner-ups. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-N05",
+  "lane": "rules_list_video",
+  "hook": "Dating after divorce and weight loss is a whole different thing nobody explains.",
+  "slides": [
+   "1. I'm waiting for them to find the catch. I still have my old self inside of me and I'm waiting for someone to notice her.",
+   "2. I don't believe compliments yet. A guy said he thought my arms were nice and I almost got into an argument with him.",
+   "3. I'm pickier now, and it's not because I look different. It's just that I feel like I'm finally allowed.",
+   "I'm 47 and dating for the first time in nineteen years. Pray for me."
+  ],
+  "caption": "Anyone else dating again after a big change? The nerves are real.",
+  "meta": "video, new hook",
+  "flag": "New hook, never used before. Through HIP: 1 HIP pick, 2 runner-ups, 2 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-N06",
+  "lane": "rules_list_video",
+  "hook": "Things that cost me money after I lost weight that nobody budgets for.",
+  "slides": [
+   "1. All of my jeans stopped fitting at once. I had to wear leggings to work for three weeks.",
+   "2. My wedding ring kept spinning so much, I had to have it resized, and I kept wondering why I was still wearing it.",
+   "3. My bras. My coat. My work shoes. I didn't know your feet changed size.",
+   "45. Worth every cent, but my credit card wants a chat."
+  ],
+  "caption": "Has anyone noticed their feet size changing too? Or is it just me?",
+  "meta": "video, new hook",
+  "flag": "New hook, never used before. Through HIP: 3 HIP picks, 1 runner-up, 1 with a small fix. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-N07",
+  "lane": "rules_list_video",
+  "hook": "The mirror is the last thing to catch up after you lose weight.",
+  "slides": [
+   "1. It's a 20-year-old habit, to look sideways and see my stomach first.",
+   "2. I was staring at me in the store window, and at first I couldn't tell it was me, until I took a second look.",
+   "3. I was convinced by photos before the mirror. My mind is using the old photo.",
+   "I'm 49, still getting to know myself in a mirror."
+  ],
+  "caption": "How long did it take for the mirror to feel 'right' to you?",
+  "meta": "video, new hook",
+  "flag": "New hook, never used before. Through HIP: 3 HIP picks, 2 runner-ups. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-N08",
+  "lane": "rules_list_video",
+  "hook": "Food habits I didn't realize I had until I lost the weight.",
+  "slides": [
+   "1. I ate everything because my mom told us to do it. I'm 46 and I still can hear her when I leave a bite.",
+   "2. I ate standing up at the counter, so it wouldn't count. It turns out it did count.",
+   "3. I ate my kids' leftovers while I cleared the table. It was like a whole second dinner each night.",
+   "I'm 46. No one had ever told me about the 'counter' thing."
+  ],
+  "caption": "What was your secret habit? Mine definitely was the kids' leftover food.",
+  "meta": "video, new hook",
+  "flag": "New hook, never used before. Through HIP: 3 HIP picks, 1 runner-up, 1 with a small fix. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-N09",
+  "lane": "rules_list_video",
+  "hook": "Holidays feel completely different the first year after losing the weight.",
+  "slides": [
+   "1. I usually wear something to hide myself. I wore a dress I picked out this year because I liked it.",
+   "2. My aunt asked what my secret was in front of everyone at the table. I said walking and passed the potatoes.",
+   "3. I was sitting on the floor with my nieces and got up without making a noise. Just a tiny thing but it was HUGE to me.",
+   "44 years old. It's the first Christmas where I wanted to stay later."
+  ],
+  "caption": "Who has the aunt who talks about your plate no matter what?",
+  "meta": "video, new hook",
+  "flag": "New hook, never used before. Through HIP: 2 HIP picks, 2 runner-ups, 1 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-N10",
+  "lane": "rules_list_video",
+  "hook": "Things I can do now that I didn't know I'd stopped doing.",
+  "slides": [
+   "1. Crossing my legs. I was sitting like that at a meeting last week and I was about to say something aloud.",
+   "2. While tying my shoes, I didn't hold my breath. I didn't know this wasn't normal.",
+   "3. Going up the stairs to work instead of waiting for the elevator. No one cares, except for me.",
+   "I'm 48 and the thing that makes me want to cry is the boring stuff."
+  ],
+  "caption": "What's the small thing for you? Tell me about it.",
+  "meta": "video, new hook",
+  "flag": "New hook, never used before. Through HIP: 1 HIP pick, 4 runner-ups. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-N11",
+  "lane": "rules_list_video",
+  "hook": "After 40 nobody tells you losing weight feels different than it did at 25.",
+  "slides": [
+   "1. When I was 25, I could skip dinner for a week and see it. But by the time I hit 45, my body laughed at me.",
+   "2. My sleep mattered more than anything I ate. A bad week of sleep and nothing moved.",
+   "3. I had to stop treating it like a race to a wedding. I didn't have a deadline this time around.",
+   "I'm 47. This was the first time it stuck, and I think it's because I stopped rushing."
+  ],
+  "caption": "Anyone else think it's completely different after 40?",
+  "meta": "video, new hook",
+  "flag": "New hook, never used before. Through HIP: 2 HIP picks, 1 runner-up, 2 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-N12",
+  "lane": "rules_list_video",
+  "hook": "My ex saw me for the first time since the divorce and I learned a lot from his face.",
+  "slides": [
+   "1. He did a double take. Then he looked at the children like they'd kept a secret from him.",
+   "2. Then he asked, \"So, are you seeing anyone?\" like that was the only reason I'd do this.",
+   "3. He said I looked good like it was a favor. I said thank you and got in my car.",
+   "I'm 45, divorced 2 years ago. Didn't do it for him, and that is the best part."
+  ],
+  "caption": "Have you ever encountered an ex after a big change? What happened?",
+  "meta": "video, new hook",
+  "flag": "New hook, never used before. Through HIP: 1 HIP pick, 3 runner-ups, 1 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-N13",
+  "lane": "rules_list_video",
+  "hook": "Restaurant things that changed for me after I lost the weight.",
+  "slides": [
+   "1. In the past, I would always ask for a table, not a booth. Now I just slide in to the booth.",
+   "2. I stopped ordering a salad in public and eating real food in the car after. That was years of my life.",
+   "3. When I ask for dessert, I don't bother apologizing to the waiter. He was never upset anyway.",
+   "I am 46 years old. I eat what I want to eat in front of people now, and somehow I eat less."
+  ],
+  "caption": "Did anyone else do the salad in public thing? Let me know I'm not the only one.",
+  "meta": "video, new hook",
+  "flag": "New hook, never used before. Through HIP: 0 HIP picks, 4 runner-ups, 1 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-N14",
+  "lane": "rules_list_video",
+  "hook": "Compliments after weight loss are harder to take than I expected.",
+  "slides": [
+   "1. Someone tells you that you look amazing and you wonder how bad you looked before.",
+   "2. They keep congratulating me like I just won something. I just wanted to feel better in my body.",
+   "3. The worst ones are from people who never spoke to me before. That says more about them.",
+   "I'm 44. I know how to just say thank you and get on with it."
+  ],
+  "caption": "What's the best way to answer the \"you look amazing now\" comment? I still don't know.",
+  "meta": "video, new hook",
+  "flag": "New hook, never used before. Through HIP: 2 HIP picks, 1 runner-up, 1 with a small fix, 1 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-N15",
+  "lane": "rules_list_video",
+  "hook": "Nobody tells you how much your energy changes after you lose weight.",
+  "slides": [
+   "1. I used to need a nap after grocery shopping. Last week I did groceries, laundry, and the school pickup.",
+   "2. My kids can no longer wear me out at the park. My kids are begging me to go home.",
+   "3. I stopped canceling plans because I was tired. Turns out I wasn't lazy, I was exhausted.",
+   "I'm 47, a single mother of two and never realized I had been running on empty for years."
+  ],
+  "caption": "Anyone else realize how tired they'd been only after it changed?",
+  "meta": "video, new hook",
+  "flag": "New hook, never used before. Through HIP: 1 HIP pick, 1 runner-up, 1 with a small fix, 2 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-N16",
+  "lane": "rules_list_video",
+  "hook": "Things I wish I'd known before I started losing weight at 45.",
+  "slides": [
+   "1. The scale can stop for weeks and then drop all at once. I almost quit three times in those weeks.",
+   "2. First my face changes. My sister noticed it in my cheeks before I even saw anything.",
+   "3. The part that is difficult is with the people not the food. Everyone has an opinion on what you are doing.",
+   "I'm 47 now. I'd tell her to stop weighing herself every morning."
+  ],
+  "caption": "What would you say to yourself on day 1?",
+  "meta": "video, new hook",
+  "flag": "New hook, never used before. Through HIP: 0 HIP picks, 3 runner-ups, 1 with a small fix, 1 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-N17",
+  "lane": "rules_list_video",
+  "hook": "Losing weight changed my marriage in ways I didn't plan for.",
+  "slides": [
+   "1. He started coming to the gym with me. I didn't ask, he just showed up one morning.",
+   "2. We take walks after dinner. We really talk then.",
+   "3. He told me he was proud of me in front of his brother. Twenty two years and I'd never heard that.",
+   "I'm 49 and married for 22 years. Some things got better than I thought."
+  ],
+  "caption": "Did your partner change too? Mine surprised me.",
+  "meta": "video, new hook",
+  "flag": "New hook, never used before. Through HIP: 0 HIP picks, 2 runner-ups, 3 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-N18",
+  "lane": "rules_list_video",
+  "hook": "The bra situation after weight loss is something nobody prepares you for.",
+  "slides": [
+   "1. There's nothing in my drawer anymore that fits. Everything keeps sliding up and the straps always fall down.",
+   "2. First time I'd been measured in 10 years, and the woman told me I'd been wrong for years.",
+   "3. I bought 1 nice rather than 5 cheap ones. Best money spent this year.",
+   "I'm 46, so get measured. There's the whole post."
+  ],
+  "caption": "When was the last time you got measured? Be honest.",
+  "meta": "video, new hook",
+  "flag": "New hook, never used before. Through HIP: 1 HIP pick, 2 runner-ups, 1 with a small fix, 1 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-N19",
+  "lane": "rules_list_video",
+  "hook": "Things that hurt more than I expected after I lost the weight.",
+  "slides": [
+   "1. Seeing all my old clothes in the back of the closet. I saved them in case but hate that I did.",
+   "2. So I'm looking at old vacation pictures where I'm hiding behind my children. I remembered exactly what I was thinking.",
+   "3. Realizing how much I'd said no to. Concerts, beach days, my best friend's fortieth.",
+   "I'm 45, I'm saying yes to stuff and not tallying up what I missed out on."
+  ],
+  "caption": "Did you toss your old clothes out or keep them? I still haven't decided!",
+  "meta": "video, new hook",
+  "flag": "New hook, never used before. Through HIP: 3 HIP picks, 1 runner-up, 1 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-N20",
+  "lane": "rules_list_video",
+  "hook": "My mom's comments about my body changed after I lost weight but they didn't stop.",
+  "slides": [
+   "1. She used to make my plate at her house. Now she watches me make it and says nothing, and somehow that's louder.",
+   "2. She tells everyone at church about my weight like it's her news. I never said she could.",
+   "3. She asked me \"what are you doing?\" so that she can tell my aunt. Not to help me. To report back.",
+   "I am 47, and I just want my mom to say that I look happy."
+  ],
+  "caption": "Moms and their comments. Do other people get them both ways too?",
+  "meta": "video, new hook",
+  "flag": "New hook, never used before. Through HIP: 1 HIP pick, 2 runner-ups, 1 with a small fix, 1 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-N21",
+  "lane": "rules_list_video",
+  "hook": "Things I stopped hiding after I lost the weight.",
+  "slides": [
+   "1. My arms. I put a cardigan on for every barbecue in the summer for 10 years.",
+   "2. My plate. I used to make it small at parties and eat a sandwich in the kitchen before I left.",
+   "3. So my age. I'm 48 and I'm just gonna say it rather than joke about it first.",
+   "I'm 48. I'm done apologizing for taking up space (whatever size)."
+  ],
+  "caption": "What did you used to hide? I want to know I'm not the only cardigan girl.",
+  "meta": "video, new hook",
+  "flag": "New hook, never used before. Through HIP: 1 HIP pick, 2 runner-ups, 2 kept as written. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-N22",
+  "lane": "rules_list_video",
+  "hook": "The gym after 40 is nothing like I thought it would be.",
+  "slides": [
+   "1. I was terrified that everyone would be looking. No one ever looked up from their phones.",
+   "2. The women in my age group in the morning class are my favorites now. We text now about more than workouts.",
+   "3. I thought I needed to run. I don't like running. Walking up hills every morning was good enough for me.",
+   "46. Wish I'd gone earlier, rather than being scared of people that weren't looking."
+  ],
+  "caption": "Am I the only one who is scared of the gym for no reason?",
+  "meta": "video, new hook",
+  "flag": "New hook, never used before. Through HIP: 3 HIP picks, 2 runner-ups. Where HIP changed the meaning I used the runner-up or my draft."
+ },
+ {
+  "id": "RL-N23",
+  "lane": "rules_list_video",
+  "hook": "Swimsuit shopping after losing weight was not what I pictured.",
+  "slides": [
+   "1. I went to the part that has skirts and long tops. My daughter walked me out of the store.",
+   "2. I tried on a regular one piece and stayed in the fitting room for ten minutes just looking.",
+   "3. The first time I went I wore a cover up to the pool. The second time I purposely forgot it in the car.",
+   "I am 45 years old, have two children, one divorce and my first swimsuit in years that I didn't hide."
+  ],
+  "caption": "Should I be covered or uncovered this summer? Trying to be brave.",
+  "meta": "video, new hook",
+  "flag": "New hook, never used before. Through HIP: 0 HIP picks, 4 runner-ups, 1 with a small fix. Where HIP changed the meaning I used the runner-up or my draft."
+ }
+]

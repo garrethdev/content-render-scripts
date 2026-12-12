@@ -69,7 +69,7 @@ a{color:var(--teal)}
 :focus-visible{outline:3px solid var(--yel);outline-offset:2px}
 </style></head><body><main>
 <h1>Next week's copy, ready for your review</h1>
-<p class="sub">Thursday Story and Trend Format went through the HIP humanizer. Approve, reject or leave a note; it saves as you go. Story Wall is not here because it is already loaded: 49 of the 50 new ones are rendered and passed the safety and quality checks.</p>
+<p class="sub">All 56 pieces are new copy that went through the HIP humanizer. Rules List has 23 new hooks, replacing today's 23 decks that repeated posted hooks. Approve, reject or leave a note; it saves as you go. Story Wall is not here because it is already loaded: 49 of the 50 new ones are rendered and passed the safety and quality checks.</p>
 <div id="warn" class="warn"></div>
 <div class="lanes" id="lanes"></div>
 <details class="ins"><summary>What last week showed (Dec 5 to 11)</summary><div id="ins"></div></details>
