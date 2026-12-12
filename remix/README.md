@@ -25,3 +25,9 @@ Runs Saturday 9am ET over the 7 days before (Instagram posts, IG plus FB views).
 ## Where it lives
 - Supabase: remix_candidates(week_end), remix_sources(week_end), table remix_queue.
 - n8n: [Content] Weekly Remix Drafts (review only).
+
+## Loading and rendering a week
+
+`remix/2026-12-12/` holds the first week: `final.json` (the 12 approved remixes), `gen_load.py` and the SQL it wrote. New pieces go into their lanes with batch `rmx-<date>`, unrendered and not ready. Retries copy the live video with a new caption and stay on Hold until they are placed on a different account, because the scheduler can't avoid the original one.
+
+Render a batch on the Mac with `python3 renderers/weekly_remix/render_remix.py --batch rmx-<date> --thursday-renderer <path to render_thursday_story.py>`. The usual gatekeep pass then approves each piece, and the scheduler trigger marks it ready.
