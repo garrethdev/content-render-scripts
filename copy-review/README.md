@@ -22,3 +22,6 @@ Garreth found the first Rules List hooks flat. `2026-12-14/rules_rewrite/` holds
 
 ## Dec 12 update 3: 12 Rules List fixes
 Garreth flagged hooks that aren't clearly about her weight (the pool one). All 23 were checked against three tests: a reader sees at once it's about her weight, the list follows from the moment, and it fits the lane brief (what happens with people after a woman over 40 loses weight, from the Rules List writer's system prompt). 12 failed and were rewritten (`fixes_drafts.json`, HIP execution 226857, `assemble_fixes.py`). The other 11 were approved by Garreth.
+
+## Dec 12 update 4: list-title headlines
+Garreth found story headlines bridged into the list ("What I learned:", "Rules since:") forced. All 23 Rules List pieces now have headlines that read as the title of the list, like the lane's posted decks, with the person and quote moved inside the rules. `2026-12-14/rules_list_titles/` (HIP execution 226867). All 23 wait on his approval.

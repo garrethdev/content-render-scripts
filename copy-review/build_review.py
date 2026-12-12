@@ -69,7 +69,7 @@ a{color:var(--teal)}
 :focus-visible{outline:3px solid var(--yel);outline-offset:2px}
 </style></head><body><main>
 <h1>Next week's copy, ready for your review</h1>
-<p class="sub">You approved Thursday Story, Trend Format and 11 of the Rules List pieces. The 12 Rules List pieces still to review were rewritten after your note on the pool hook. Everything went through the HIP humanizer. Approve, reject or leave a note; it saves as you go. Story Wall is not here because it is already loaded: 49 of the 50 new ones are rendered and passed the safety and quality checks.</p>
+<p class="sub">You approved Thursday Story and Trend Format. All 23 Rules List pieces now have list-title headlines and wait on you. Everything went through the HIP humanizer. Approve, reject or leave a note; it saves as you go. Story Wall is not here because it is already loaded: 49 of the 50 new ones are rendered and passed the safety and quality checks.</p>
 <div id="warn" class="warn"></div>
 <div class="lanes" id="lanes"></div>
 <details class="ins"><summary>What last week showed (Dec 5 to 11)</summary><div id="ins"></div></details>
