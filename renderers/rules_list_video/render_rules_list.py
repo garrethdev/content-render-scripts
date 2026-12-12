@@ -189,9 +189,12 @@ def render_slideshow(deck, k, out, photos, used):
     lines = []
     for p in files:
         lines += [f"file '{p}'", f"duration {SECS}"]
+    # the concat demuxer drops the last duration unless the last file is listed again, which left the
+    # after photo on screen for one frame and the deck at 12 s instead of 15 s
+    lines.append(f"file '{files[-1]}'")
     open(f"{out}/list.txt", "w").write("\n".join(lines))
     subprocess.run([SW.ffmpeg_bin(), "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", f"{out}/list.txt",
-                    "-vf", "fps=30,format=yuv420p", "-c:v", "libx264", "-crf", "18", "-movflags", "+faststart",
+                    "-vf", "fps=30,format=yuv420p", "-t", str(SECS * n), "-c:v", "libx264", "-crf", "18", "-movflags", "+faststart",
                     f"{out}/deck.mp4"], check=True)
     return {"photos": picks, "weights": wts}
 

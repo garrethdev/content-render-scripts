@@ -1,0 +1,186 @@
+[
+ {
+  "id": "TF-N01",
+  "shape": "saw_video",
+  "case": "lowercase",
+  "hook": "i saw a video saying that when a woman loses weight, her ex suddenly remembers her birthday.",
+  "text": "i saw a video saying that when a woman loses weight, her ex suddenly remembers her birthday. eleven years married and he forgot it four times. this year, two years after the divorce and about forty pounds lighter, he sent a card. an actual card, in the mail, with a stamp. my daughter found it on the counter and asked if somebody died. i put it in the drawer with the takeout menus.",
+  "caption": "the card said thinking of you in his handwriting. i have not been thought of since 2014 lol"
+ },
+ {
+  "id": "TF-N02",
+  "shape": "saw_video",
+  "case": "normal",
+  "hook": "I saw a video saying that when a woman loses weight, the first thing she throws out is the shapewear.",
+  "text": "I saw a video saying that when a woman loses weight, the first thing she throws out is the shapewear. Not me. I kept one. The beige one I wore to my cousin's wedding, the one I had to lie on the bed to get into. Last weekend I wore a dress to dinner with my sister with nothing under it but regular underwear. I kept checking my reflection in the restaurant window like I forgot something.",
+  "caption": "my sister noticed before i did. she just kept saying you look comfortable \ud83d\ude2d"
+ },
+ {
+  "id": "TF-N03",
+  "shape": "saw_video",
+  "case": "lowercase",
+  "hook": "i saw a video saying that when a woman loses weight, people start telling her family how proud they must be.",
+  "text": "i saw a video saying that when a woman loses weight, people start telling her family how proud they must be. i don't have a husband anymore so they tell my kids. my son is fifteen and it kills him. at his game last week one of the moms said your mom looks amazing and he said yeah she rides a bike now and walked off. i've been laughing about it for days.",
+  "caption": "he did tell me later he likes the bike. that's as close to proud as fifteen gets"
+ },
+ {
+  "id": "TF-N04",
+  "shape": "saw_video",
+  "case": "normal",
+  "hook": "I saw a video saying that when a woman loses weight, she stops volunteering to take the picture.",
+  "text": "I saw a video saying that when a woman loses weight, she stops volunteering to take the picture. I was the family photographer for twenty years. There are maybe six photos of me from my whole marriage. At Thanksgiving my brother in law grabbed my phone and said get in there. I stood in the middle. I didn't even think about where to put my arms.",
+  "caption": "it's my lock screen now. my mom asked for a copy and she never asks for anything"
+ },
+ {
+  "id": "TF-N05",
+  "shape": "can_confirm",
+  "case": "lowercase",
+  "hook": "ok i can confirm the \"your rings will spin\" thing is real.",
+  "text": "ok i can confirm the \"your rings will spin\" thing is real. i wear my grandmother's ring on my right hand. it used to leave a dent. now it spins every time i wash my hands and i keep catching it with my thumb before it slides off. took it to the jeweler saturday to get it sized down and the guy asked if it was a gift. i said kind of.",
+  "caption": "he said it's the third one he's sized down this month. apparently it's a whole thing"
+ },
+ {
+  "id": "TF-N06",
+  "shape": "can_confirm",
+  "case": "normal",
+  "hook": "Ok, I can confirm the \"you'll have to move your car seat\" thing is real.",
+  "text": "Ok, I can confirm the \"you'll have to move your car seat\" thing is real. I moved mine forward. Not because my legs got longer, obviously. The steering wheel used to sit right against me and I never noticed because it had always been that way. Now there's a gap. I sat in the Target parking lot for a minute just putting my hand in it.",
+  "caption": "i didn't even go in. i just drove home \ud83e\udd23"
+ },
+ {
+  "id": "TF-N07",
+  "shape": "can_confirm",
+  "case": "lowercase",
+  "hook": "ok i can confirm the \"you'll be cold all the time\" thing is real.",
+  "text": "ok i can confirm the \"you'll be cold all the time\" thing is real. i'm the woman in a cardigan in july now. my ex used to fight me about the thermostat every night and i never cared either way. now i live alone, it's on 73, and i'm still wearing socks to bed. my daughter calls the house the sauna.",
+  "caption": "she brought me fuzzy socks for my birthday as a joke. i wear them every night"
+ },
+ {
+  "id": "TF-N08",
+  "shape": "can_confirm",
+  "case": "normal",
+  "hook": "Ok, I can confirm the \"you'll sit cross legged again\" thing is real.",
+  "text": "Ok, I can confirm the \"you'll sit cross legged again\" thing is real. I didn't even notice I was doing it. I was on the floor of my daughter's room helping her wrap presents and she looked at me and said Mom, your legs. I was sitting the way I did in college. I hadn't sat like that since before she was born.",
+  "caption": "she made me stay like that while she took a picture to send to her brother"
+ },
+ {
+  "id": "TF-N09",
+  "shape": "anybody_else",
+  "case": "normal",
+  "hook": "Does anybody else still pick the chair without arms at a restaurant?",
+  "text": "Does anybody else still pick the chair without arms at a restaurant? I do it without thinking. Last week at brunch the only seat left had arms and I froze for a second. My friend was already talking and didn't notice. I sat down. There was room on both sides. I ordered the eggs benedict and didn't say a word about it to anyone until now.",
+  "caption": "twenty years of scanning every room for the right chair. it's a hard habit to break"
+ },
+ {
+  "id": "TF-N10",
+  "shape": "anybody_else",
+  "case": "lowercase",
+  "hook": "does anybody else still grab the mat spot in the back row of yoga?",
+  "text": "does anybody else still grab the mat spot in the back row of yoga? i've been going for a year. same studio, same tuesday class. this week the back was full and the teacher put me right up front and i wanted to die for the first ten minutes. by the end i forgot about it. i'm still getting there early next week for the back corner though.",
+  "caption": "baby steps. very flexible baby steps"
+ },
+ {
+  "id": "TF-N11",
+  "shape": "anybody_else",
+  "case": "normal",
+  "hook": "Does anybody else still order the medium just in case?",
+  "text": "Does anybody else still order the medium just in case? I ordered a cycling jacket online in a medium because I didn't trust myself. It came and it was huge on me. I had to send it back for the small. The woman at the post office asked if everything was okay with the order and I said it was too big and laughed at nothing.",
+  "caption": "the small came yesterday. it fits. i'm still a little suspicious of it"
+ },
+ {
+  "id": "TF-N12",
+  "shape": "anybody_else",
+  "case": "lowercase",
+  "hook": "does anybody else still look at the booth before the hostess even grabs the menus?",
+  "text": "does anybody else still look at the booth before the hostess even grabs the menus? we went out for my son's birthday, six of us, and she walked us straight to a booth by the window. old me would have asked for a table. i just slid in next to my mom. my sister kept looking at me across the table and finally mouthed booth and i almost spit out my water.",
+  "caption": "she has known me 44 years. she notices everything \ud83d\ude02"
+ },
+ {
+  "id": "TF-N13",
+  "shape": "confession",
+  "case": "normal",
+  "hook": "I cried in a Kohl's fitting room on a Tuesday.",
+  "text": "I cried in a Kohl's fitting room on a Tuesday. I went in for socks. I tried on a pair of jeans because they were on a table by the register. Size 10. I was a 16 two years ago. I sat on the little bench in my coat and cried while some teenager in the next stall was on FaceTime. Bought the jeans. Forgot the socks.",
+  "caption": "wore the jeans out of the store. the socks were a bonus"
+ },
+ {
+  "id": "TF-N14",
+  "shape": "confession",
+  "case": "lowercase",
+  "hook": "i kept my wedding dress and tried it on last night.",
+  "text": "i kept my wedding dress and tried it on last night. i don't even know why i kept it. the divorce has been final for two years. i was bored, the kids were at their dad's, and i pulled the bag out of the closet. it zipped. easier than it did on the actual day, when my mom and my aunt had to do it together. i took it off, hung it back up and ate a yogurt.",
+  "caption": "i'm donating it this week. i just wanted to know"
+ },
+ {
+  "id": "TF-N15",
+  "shape": "confession",
+  "case": "normal",
+  "hook": "I went to my 25th reunion just to see who would recognize me.",
+  "text": "I went to my 25th reunion just to see who would recognize me. Three people didn't. One of them was my old lab partner. He introduced himself to me at the bar like we'd never met. When I told him who I was he said no, twice. I stayed until they turned the lights on, which I have never done at anything.",
+  "caption": "we sat next to each other for a whole year of chemistry. he still owes me a pencil"
+ },
+ {
+  "id": "TF-N16",
+  "shape": "confession",
+  "case": "lowercase",
+  "hook": "i bought a bike i can't really afford.",
+  "text": "i bought a bike i can't really afford. i'm 46. i've been riding my daughter's old one for a year and the guy at the shop let me test a real one and i just kept riding laps around the parking lot. my best friend said i should sleep on it. i did not sleep on it. it's in my dining room right now because i don't trust the garage.",
+  "caption": "my son asked if the bike is joining us for dinner. yes. yes it is"
+ },
+ {
+  "id": "TF-N17",
+  "shape": "those_who",
+  "case": "lowercase",
+  "hook": "those who finally stopped wearing a cardigan over everything.",
+  "text": "those who finally stopped wearing a cardigan over everything. i wore one to the pool. to the pool. this summer i went to my nephew's party in just a sundress and kept reaching for a sweater that wasn't there. my sister handed me her drink so i'd have something to hold. she knows me.",
+  "caption": "i owned eleven cardigans. i counted when i moved"
+ },
+ {
+  "id": "TF-N18",
+  "shape": "those_who",
+  "case": "normal",
+  "hook": "Those who lost weight after 40 and had to learn how to shop again.",
+  "text": "Those who lost weight after 40 and had to learn how to shop again. I walked into a store last month and didn't know where to go. For years I went straight to the back wall. I stood in the middle like a tourist until a girl who couldn't have been 20 asked if I needed help. I said I don't know my size. She said that's okay, nobody does.",
+  "caption": "she found me three pairs of pants in ten minutes. i tipped her in compliments"
+ },
+ {
+  "id": "TF-N19",
+  "shape": "those_who",
+  "case": "lowercase",
+  "hook": "those who finally said something back to the relative who always comments on your plate.",
+  "text": "those who finally said something back to the relative who always comments on your plate. my ex sister in law did it every holiday for fifteen years. this thanksgiving she said oh, just salad? and i said no, i'm going back for stuffing, want some? she didn't know what to do with that. i went back for the stuffing. it was good stuffing.",
+  "caption": "she brought a pie to my mom's for christmas and didn't say a word about anybody's plate"
+ },
+ {
+  "id": "TF-N20",
+  "shape": "wish_knew",
+  "case": "normal",
+  "hook": "I wish I knew sooner that my knees would stop complaining.",
+  "text": "I wish I knew sooner that my knees would stop complaining. I thought it was just age. I'm 45, my mom had bad knees, everybody has bad knees. The stairs at my house used to sound like a bowl of cereal. Last week I ran up them to get my phone, didn't touch the rail, and didn't notice until I was already at the top.",
+  "caption": "i went back down and did it again just to check. still quiet"
+ },
+ {
+  "id": "TF-N21",
+  "shape": "wish_knew",
+  "case": "lowercase",
+  "hook": "i wish i knew sooner that my kids were listening to how i talked about myself.",
+  "text": "i wish i knew sooner that my kids were listening to how i talked about myself. my daughter is twelve. last month she tried on a dress for a school dance and said i look fat in this, in the exact voice i used to use in my mirror. i heard it and felt sick. we went for a walk after dinner and she held my hand the whole way, which she hasn't done since she was eight.",
+  "caption": "she wore the dress. she looked like my mom in it, which i told her, and she rolled her eyes"
+ },
+ {
+  "id": "TF-N22",
+  "shape": "wish_knew",
+  "case": "normal",
+  "hook": "I wish I knew sooner that one sports bra could be enough.",
+  "text": "I wish I knew sooner that one sports bra could be enough. I wore two at once for years. Two. Under a big t shirt. I started spin in January in a single one I bought for $14 and kept waiting for something to go wrong. Nothing went wrong. The instructor called me out for pedaling too fast.",
+  "caption": "the big t shirt is a pajama shirt now. it's been demoted"
+ },
+ {
+  "id": "TF-N23",
+  "shape": "wish_knew",
+  "case": "lowercase",
+  "hook": "i wish i knew sooner how good it feels to get out of the car without a sound.",
+  "text": "i wish i knew sooner how good it feels to get out of the car without a sound. no grunt, no hand on the door frame. i never even heard myself doing it until i stopped. my son was in the passenger seat and said you got out like a ninja and i didn't know what he meant until i thought about it on the walk into the grocery store.",
+  "caption": "he's been calling me ninja mom for a week. i am choosing to keep it"
+ }
+]
