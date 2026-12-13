@@ -296,6 +296,25 @@ def thursday_entry(row, tmpl, sid, n, overrides):
     return e
 
 
+def tool_env(work):
+    """PATH for the Thursday renderer, which calls bare `ffmpeg`. Hand it the same ffmpeg the other
+    lanes use (FFMPEG, PATH, or imageio_ffmpeg's copy), plus the usual install folders."""
+    shim = os.path.join(work, "bin")
+    os.makedirs(shim, exist_ok=True)
+    ff = SW.ffmpeg_bin()
+    for name, src in (("ffmpeg", ff), ("ffprobe", os.path.join(os.path.dirname(ff), "ffprobe"))):
+        link = os.path.join(shim, name)
+        if os.path.lexists(link):
+            os.remove(link)
+        if os.path.exists(src):
+            os.symlink(src, link)
+    extra = [shim, "/opt/homebrew/bin", "/usr/local/bin", "/opt/local/bin"]
+    env_ = dict(os.environ)
+    env_["PATH"] = os.pathsep.join(extra + [env_.get("PATH", "")])
+    print("Thursday renderer gets ffmpeg from:", ff, flush=True)
+    return env_
+
+
 def run_thursday(a, out, log):
     rows = rows_for("thursday", a)
     if not rows:
@@ -332,7 +351,8 @@ def run_thursday(a, out, log):
     if copied:
         print("Editor fields copied from a passing template story:", copied, flush=True)
     render_out = os.path.join(work, "renders")
-    p = subprocess.run([sys.executable, script, "--stories", stories, "--out", render_out], cwd=ROOT)
+    p = subprocess.run([sys.executable, script, "--stories", stories, "--out", render_out], cwd=ROOT,
+                       env=tool_env(work))
     if p.returncode != 0:
         print(f"Thursday renderer exited with {p.returncode}; checking what it made", file=sys.stderr)
     files = [f for f in glob.glob(os.path.join(render_out, "**", "*.mp4"), recursive=True)]
