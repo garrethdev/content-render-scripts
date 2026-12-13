@@ -34,6 +34,7 @@ def main():
     ap.add_argument("--env-file", default=os.path.expanduser("~/pm-dashboard/.env.local"))
     ap.add_argument("--thursday-renderer", help="path to render_thursday_story.py on this Mac")
     ap.add_argument("--dry-run", action="store_true", help="render only, no upload, no row changes")
+    ap.add_argument("--fixtures", help="offline test of the Thursday lane (see renderers/dec14_batch)")
     a = ap.parse_args()
     lanes = a.lane or ["story_wall", "divorce_recovery", "thursday"]
     py = sys.executable
@@ -66,6 +67,8 @@ def main():
             cmd += ["--thursday-renderer", os.path.expanduser(a.thursday_renderer)]
         if a.dry_run:
             cmd.append("--dry-run")
+        if a.fixtures:
+            cmd += ["--fixtures", a.fixtures]
         if run(cmd):
             bad.append("thursday")
 
