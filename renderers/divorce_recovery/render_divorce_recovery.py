@@ -344,8 +344,16 @@ def font(path, size):
     return ImageFont.truetype(path, round(size))
 
 
+SF_DIRS = (SF_DIR, os.path.expanduser("~/Library/Fonts"), "/Library/Fonts", "/System/Library/Fonts")
+
+
 def sf(name, size):
-    return font(os.path.join(SF_DIR, name), size)
+    """SF Pro from DR_SF_DIR, else the Mac's own font folders (a user install lands in ~/Library/Fonts)."""
+    for d in SF_DIRS:
+        if os.path.exists(os.path.join(d, name)):
+            return font(os.path.join(d, name), size)
+    raise RuntimeError(f"font {name} not found in {', '.join(dict.fromkeys(SF_DIRS))}; install SF Pro from "
+                       "developer.apple.com/fonts or set DR_SF_DIR to the folder that has it")
 
 
 def text_font():
