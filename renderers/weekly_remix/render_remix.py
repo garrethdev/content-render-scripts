@@ -19,6 +19,8 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RENDERERS = os.path.dirname(HERE)
+sys.path.insert(0, os.path.dirname(RENDERERS))
+from common import env  # noqa: E402
 
 
 def run(cmd):
@@ -38,6 +40,9 @@ def main():
     a = ap.parse_args()
     lanes = a.lane or ["story_wall", "divorce_recovery", "thursday"]
     py = sys.executable
+    # Run from a worktree, the repo's own git-ignored .env is not here, so hand every lane the
+    # --env-file and the .env of the folder this was started from (the main checkout).
+    env.load_env(os.path.expanduser(a.env_file), os.path.join(os.getcwd(), ".env"))
     env_args = ["--env-file", a.env_file] if os.path.exists(os.path.expanduser(a.env_file)) else []
     bad = []
 
