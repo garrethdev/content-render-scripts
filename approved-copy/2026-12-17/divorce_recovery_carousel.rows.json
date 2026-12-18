@@ -1,0 +1,1560 @@
+[
+ {
+  "deck": {
+   "deck_index": 1,
+   "carousel_id": null,
+   "story_id": 10177,
+   "use_id": 507,
+   "woman": {
+    "years_married": "not given in her post",
+    "kids": "our teenage daughter"
+   },
+   "story": "By the time we divorced, I'd put on weight and stopped bothering with myself, and I kept thinking he'd have stayed if I'd looked better. Getting dressed could make me cry, which felt like another thing I couldn't get right.\n\nEven after starting a peptide, I still expected to hate whatever I put on. That took a while to change. Eventually I could get dressed without getting upset, and later I'd catch myself looking in the mirror instead of getting away from it. I wasn't suddenly thrilled with everything, but I wasn't finding something wrong every single time either.\n\nThen our teenage daughter needed an emergency appendectomy, and even though we were divorced, I texted him to let him know. Four hours later, he replied, “thx for letting me know”.\n\nHe never asked about any details or the outcome. Four hours for five words, and he'd even saved himself the trouble of spelling out thanks.\n\nI'd spent so much time thinking my body explained why he left, and there he was, not even asking how our daughter was doing. He still got the update without having to ask a single question.\n\nI didn't answer him. I wasn't going to sit there blaming my body for that too.",
+   "plan": {
+    "story": "By the time we divorced, I'd put on weight and stopped bothering with myself, and I kept thinking he'd have stayed if I'd looked better. Getting dressed could make me cry, which felt like another thing I couldn't get right.\n\nEven after starting a peptide, I still expected to hate whatever I put on. That took a while to change. Eventually I could get dressed without getting upset, and later I'd catch myself looking in the mirror instead of getting away from it. I wasn't suddenly thrilled with everything, but I wasn't finding something wrong every single time either.\n\nThen our teenage daughter needed an emergency appendectomy, and even though we were divorced, I texted him to let him know. Four hours later, he replied, “thx for letting me know”.\n\nHe never asked about any details or the outcome. Four hours for five words, and he'd even saved himself the trouble of spelling out thanks.\n\nI'd spent so much time thinking my body explained why he left, and there he was, not even asking how our daughter was doing. He still got the update without having to ask a single question.\n\nI didn't answer him. I wasn't going to sit there blaming my body for that too.",
+    "his_ask": "He doesn't make an explicit request. He accepts being kept informed about their teenage daughter's emergency surgery without asking about her condition or the outcome.",
+    "reveal": "His reply arrives four hours later, and he never asks about any details or the outcome.",
+    "what_she_does": "She doesn't answer him, and she stops treating his lack of care as evidence that something is wrong with her body.",
+    "same_thing_before": "",
+    "same_thing_after": "",
+    "stakes": "Whether she keeps blaming her appearance for his behavior, even when that behavior concerns their daughter's emergency surgery.",
+    "open_question": "Did he ever ask how their daughter was doing?",
+    "loop": "His text must pay off with the fact that he never asked about the surgery's details or outcome.",
+    "his_text_draft": "thx for letting me know",
+    "his_name": "",
+    "partner_name": "",
+    "years_married": "",
+    "children": "our teenage daughter"
+   },
+   "caption": "He shortened thanks to thx. Did your ex ask?",
+   "send_line": "send this to the friend whose ex expects updates without asking",
+   "outfit": "everyday",
+   "slide_count": 9,
+   "slides": [
+    {
+     "n": 1,
+     "role": "hook",
+     "text": "Emergency surgery for our daughter didn't get much from my ex",
+     "loop": "His text must pay off with the fact that he never asked about the surgery's details or outcome.",
+     "alternates": [
+      "My ex knew our daughter needed emergency surgery and still waited",
+      "Even emergency surgery for our daughter didn't hurry my ex along"
+     ],
+     "picture": "Crop close in the hospital waiting area under overhead light, with her hands wrapped around her phone and her eyes lowered toward the screen, her mouth unsmiling."
+    },
+    {
+     "n": 2,
+     "role": "his_text",
+     "sender_name": "Andrew",
+     "time": "11:48 PM",
+     "his_text": "thx for letting me know",
+     "her_line": "It took him four hours to send that.",
+     "picture": "iPhone lock screen over a scenery wallpaper (a sky, a beach, a garden path), one Messages notification from Andrew with his contact photo for each line of his text (one or two), each shown in full, her line in white boxes below them"
+    },
+    {
+     "n": 3,
+     "role": "story",
+     "text": "Before the divorce, I'd gained weight & thought that was why he left... Honestly, I bought that crap 🙄",
+     "photo": "before",
+     "shot": "her_low_day",
+     "picture": "her as she was on a low day, flat tired face, alone at home or in the car"
+    },
+    {
+     "n": 4,
+     "role": "story",
+     "text": "getting dressed could make me cry, then i'd feel stupid for crying over clothes too 😔",
+     "photo": "before",
+     "shot": "her_getting_dressed",
+     "picture": "her as she was, in the bedroom getting dressed, at the mirror or the wardrobe"
+    },
+    {
+     "n": 5,
+     "role": "story",
+     "text": "even w/ a peptide, i STILL expected to hate whatev i put on, which sucked lol",
+     "photo": "before",
+     "shot": "her_on_sofa",
+     "picture": "her as she was, on the sofa at home in the evening"
+    },
+    {
+     "n": 6,
+     "role": "story",
+     "text": "My reflection bothered me less over time, and I wasn't criticizing EVERY outfit anymore lol",
+     "photo": "before",
+     "shot": "her_at_mirror",
+     "picture": "her as she was, in front of a mirror"
+    },
+    {
+     "n": 7,
+     "role": "story",
+     "text": "Then our teenage daughter needed an emergency appendectomy, so yeah, I texted my ex to let him know.",
+     "photo": "before",
+     "shot": "her_unimpressed",
+     "picture": "her as she was, one eyebrow raised and unimpressed, for a line about something he did or said",
+     "wanted": "her message about their daughter's emergency appendectomy"
+    },
+    {
+     "n": 8,
+     "role": "story",
+     "text": "now im looking at his text, and damn, he never even asked how she did.",
+     "photo": "after",
+     "shot": "her_now",
+     "picture": "her as she is now, phone in hand, in ordinary clothes"
+    },
+    {
+     "n": 9,
+     "role": "story",
+     "text": "And I'm not answering, because honestly my body doesn't explain why he couldn't ask about our daughter",
+     "photo": "after",
+     "shot": "her_now_full",
+     "picture": "her as she is now at full length, in ordinary clothes",
+     "caption": "He shortened thanks to thx. Did your ex ask?"
+    }
+   ],
+   "hook_scores": {
+    "i": 0,
+    "spoken": 2,
+    "emotion": 1,
+    "gap": 0,
+    "stakes": 1,
+    "clear": 2,
+    "detail": 1,
+    "take": 0
+   },
+   "hook_options": [],
+   "hook_attempts": 2,
+   "first_pass_problems": [
+    "Slide 6: opens with a scene and a comma (\"Eventually I could get dressed without crying,\"); start with who did it, the way she would say it",
+    "Slide 6: \"Eventually\" is a writer's word; say it plainly",
+    "Story slides: casual talk on only 5 of 8 slides counting the hook; she talks like this on almost every slide (honestly, literally, like, kinda, apparently, damn, idk, lol); at least 6",
+    "Slide 3: \"thought looking better would've\" is already in a recent deck; say it your own way"
+   ],
+   "final_check_problems": [
+    "Slide 3: opens with a scene and a comma (\"Before the divorce,\"); start with who did it, the way she would say it",
+    "Slide 5: \"which\" is a writer's word; say it plainly"
+   ],
+   "repaired": true,
+   "editor_notes_before_repair": [],
+   "models": [
+    "openai/gpt-6.1-sol",
+    "deepseek/deepseek-v4-pro",
+    "qwen/qwen3.7-plus"
+   ],
+   "clean_slides": [
+    {
+     "n": 1,
+     "text": "Emergency surgery for our daughter didn't get much from my ex"
+    },
+    {
+     "n": 2
+    },
+    {
+     "n": 3,
+     "text": "Before the divorce, I'd gained weight and thought that was why he left... honestly, I bought that crap 🙄"
+    },
+    {
+     "n": 4,
+     "text": "Getting dressed could make me cry, then I'd feel stupid for crying over clothes too 😔"
+    },
+    {
+     "n": 5,
+     "text": "Even with a peptide, I STILL expected to hate whatever I put on, which sucked lol."
+    },
+    {
+     "n": 6,
+     "text": "My reflection bothered me less over time, and I wasn't criticizing EVERY outfit anymore lol."
+    },
+    {
+     "n": 7,
+     "text": "Then our teenage daughter needed an emergency appendectomy, so yeah, I texted my ex to let him know."
+    },
+    {
+     "n": 8,
+     "text": "Now I'm looking at his text, and damn, he never even asked how she did."
+    },
+    {
+     "n": 9,
+     "text": "And I'm not answering, because honestly, my body doesn't explain why he couldn't ask about our daughter."
+    }
+   ],
+   "clean_caption": "he shortened thanks to thx. did your ex ask?",
+   "typing": {
+    "word_quirks": 5,
+    "target": 5,
+    "changes": [
+     "slide 5: no end period",
+     "slide 6: no end period",
+     "slide 9: no end period",
+     "slide 5: misspelling (whatever > whatev)",
+     "slide 8: no apostrophe (I'm > Im)",
+     "slide 3: & for and (and > &)",
+     "slide 5: w/ for with (with > w/)",
+     "slide 9: dropped comma (honestly, > honestly)"
+    ]
+   },
+   "needs_review": true,
+   "problems": [
+    {
+     "slide": 0,
+     "field": "text",
+     "issue": "hook below bar: take 0 or the quote formula"
+    },
+    {
+     "slide": 3,
+     "field": "text",
+     "issue": "Slide 3: opens with a scene and a comma (\"Before the divorce,\"); start with who did it, the way she would say it"
+    },
+    {
+     "slide": 5,
+     "field": "text",
+     "issue": "Slide 5: \"which\" is a writer's word; say it plainly"
+    }
+   ],
+   "repeats_same_run": [],
+   "repeats_recent": [],
+   "peptide_opener": "even with a"
+  },
+  "hook_text": "Emergency surgery for our daughter didn't get much from my ex",
+  "slide_1": "Emergency surgery for our daughter didn't get much from my ex",
+  "slide_2": "It took him four hours to send that.",
+  "slide_3": "Before the divorce, I'd gained weight & thought that was why he left... Honestly, I bought that crap 🙄",
+  "slide_4": "getting dressed could make me cry, then i'd feel stupid for crying over clothes too 😔",
+  "slide_5": "even w/ a peptide, i STILL expected to hate whatev i put on, which sucked lol",
+  "slide_6": "My reflection bothered me less over time, and I wasn't criticizing EVERY outfit anymore lol",
+  "slide_7": "Then our teenage daughter needed an emergency appendectomy, so yeah, I texted my ex to let him know.",
+  "slide_8": "now im looking at his text, and damn, he never even asked how she did.",
+  "slide_9": "And I'm not answering, because honestly my body doesn't explain why he couldn't ask about our daughter",
+  "slide_count": 9,
+  "sender_name": "Andrew",
+  "message_time": "11:48 PM",
+  "his_text": "thx for letting me know",
+  "caption": null,
+  "writer_problems": [
+   {
+    "slide": 0,
+    "field": "text",
+    "issue": "hook below bar: take 0 or the quote formula"
+   },
+   {
+    "slide": 3,
+    "field": "text",
+    "issue": "Slide 3: opens with a scene and a comma (\"Before the divorce,\"); start with who did it, the way she would say it"
+   },
+   {
+    "slide": 5,
+    "field": "text",
+    "issue": "Slide 5: \"which\" is a writer's word; say it plainly"
+   }
+  ],
+  "render_status": "review",
+  "status": "scripted",
+  "batch": "dr-202612172154",
+  "posting_status": "Hold"
+ },
+ {
+  "deck": {
+   "deck_index": 2,
+   "carousel_id": null,
+   "story_id": 57114,
+   "use_id": 506,
+   "woman": {
+    "years_married": "not given in her post",
+    "kids": "none in her post"
+   },
+   "story": "By the time my marriage ended, I'd put on weight and stopped bothering with myself, and I figured that explained why he didn't want me anymore. Getting dressed could make me cry, which felt ridiculous until I had to do it again the next morning.\n\nI had a job. I'd been his wife. Somehow I still thought being smaller would've made the difference.\n\nEven after starting a peptide, I kept pulling at my clothes like somebody was about to tell me what was wrong with them. It took a while before I left a shirt alone once I'd put it on. Later, I caught myself looking in the mirror without immediately checking the bits I hated. Eventually I could get dressed and just leave, instead of changing until I was upset.\n\nThen my ex sent his list of everything he'd supposedly given up in our marriage, followed by, “you read it yet”.\n\nHe'd included being faithful and watching TV I liked. I'd been blaming my body, and he was asking for credit for not cheating. The list went to seventeen, though several points were barely different from the others.\n\nHe still wanted me to agree he'd done so much for me. I didn't answer. For once, I wasn't standing there trying to work out what else I needed to fix about myself.",
+   "plan": {
+    "story": "By the time my marriage ended, I'd put on weight and stopped bothering with myself, and I figured that explained why he didn't want me anymore. Getting dressed could make me cry, which felt ridiculous until I had to do it again the next morning.\n\nI had a job. I'd been his wife. Somehow I still thought being smaller would've made the difference.\n\nEven after starting a peptide, I kept pulling at my clothes like somebody was about to tell me what was wrong with them. It took a while before I left a shirt alone once I'd put it on. Later, I caught myself looking in the mirror without immediately checking the bits I hated. Eventually I could get dressed and just leave, instead of changing until I was upset.\n\nThen my ex sent his list of everything he'd supposedly given up in our marriage, followed by, “you read it yet”.\n\nHe'd included being faithful and watching TV I liked. I'd been blaming my body, and he was asking for credit for not cheating. The list went to seventeen, though several points were barely different from the others.\n\nHe still wanted me to agree he'd done so much for me. I didn't answer. For once, I wasn't standing there trying to work out what else I needed to fix about myself.",
+    "his_ask": "He wants acknowledgment and credit for the ordinary acts of partnership he listed as sacrifices during their marriage.",
+    "reveal": "Being faithful and watching TV she liked were among his supposed sacrifices, on a list stretched to seventeen points.",
+    "what_she_does": "She doesn't answer or take on the job of proving she was a good enough wife.",
+    "same_thing_before": "",
+    "same_thing_after": "",
+    "stakes": "Whether she goes back to treating her body and herself as the explanation for everything that went wrong in the marriage.",
+    "open_question": "What was on his list that made her stop blaming herself?",
+    "loop": "His text must pay off with the ordinary marriage behavior he wanted credit for and her decision not to answer.",
+    "his_text_draft": "you read it yet",
+    "his_name": "",
+    "partner_name": "",
+    "years_married": "",
+    "children": ""
+   },
+   "caption": "he listed being faithful as a sacrifice. did other exes do this?",
+   "send_line": "send this to the friend whose ex expects credit for not cheating",
+   "outfit": "everyday",
+   "slide_count": 9,
+   "slides": [
+    {
+     "n": 1,
+     "role": "hook",
+     "text": "Was being married to me that hard for my ex?",
+     "loop": "His text must pay off with the ordinary marriage behavior he wanted credit for and her decision not to answer.",
+     "alternates": [
+      "After our marriage ended, my ex counted seventeen sacrifices",
+      "Our whole marriage left my ex with seventeen complaints"
+     ],
+     "picture": "Crop close to her face and upper body at her bedroom mirror in morning light, with one hand pulling at her shirt and her eyes fixed on the fabric."
+    },
+    {
+     "n": 2,
+     "role": "his_text",
+     "sender_name": "Daniel",
+     "time": "10:43 PM",
+     "his_text": "you read it yet",
+     "her_line": "his list included being faithful.",
+     "picture": "iPhone lock screen over a scenery wallpaper (a sky, a beach, a garden path), one Messages notification from Daniel with his contact photo for each line of his text (one or two), each shown in full, her line in white boxes below them"
+    },
+    {
+     "n": 3,
+     "role": "story",
+     "text": "I'd cry trying to get dressed... Honestly, I thought he didn't want me because I'd gotten BIGGER. I'm embarassed I believed that.",
+     "photo": "before",
+     "shot": "her_getting_dressed",
+     "picture": "her as she was, in the bedroom getting dressed, at the mirror or the wardrobe"
+    },
+    {
+     "n": 4,
+     "role": "story",
+     "text": "Even while I was on a peptide, I was STILL tugging at my clothes, not upset exactly, ok I was upset.",
+     "photo": "before",
+     "shot": "her_at_mirror",
+     "picture": "her as she was, in front of a mirror"
+    },
+    {
+     "n": 5,
+     "role": "story",
+     "text": "my shirt finally stayed where i'd put it, which honestly took a while.",
+     "photo": "before",
+     "shot": "her_low_day",
+     "picture": "her as she was on a low day, flat tired face, alone at home or in the car"
+    },
+    {
+     "n": 6,
+     "role": "story",
+     "text": "then he sent his list: “i was faithful” and “i watched TV that you liked with you.” he wanted CREDIT for that lol",
+     "photo": "before",
+     "shot": "her_on_sofa",
+     "picture": "her as she was, on the sofa at home in the evening",
+     "wanted": "his list"
+    },
+    {
+     "n": 7,
+     "role": "story",
+     "text": "The list reached SEVENTEEN points, and I mean, some were the same damn thing twice lol.",
+     "photo": "before",
+     "shot": "her_unimpressed",
+     "picture": "her as she was, one eyebrow raised and unimpressed, for a line about something he did or said"
+    },
+    {
+     "n": 8,
+     "role": "story",
+     "text": "These days, I can get dressed and just leave, which still feels kinda strange.",
+     "photo": "after",
+     "shot": "her_now",
+     "picture": "her as she is now, phone in hand, in ordinary clothes"
+    },
+    {
+     "n": 9,
+     "role": "story",
+     "text": "And honestly, he isnt getting an answer.I'm not gonna prove I was a good enough wife AGAIN.",
+     "photo": "after",
+     "shot": "her_now_full",
+     "picture": "her as she is now at full length, in ordinary clothes",
+     "caption": "he listed being faithful as a sacrifice. did other exes do this?"
+    }
+   ],
+   "hook_scores": null,
+   "hook_options": [],
+   "hook_attempts": 2,
+   "first_pass_problems": [
+    "Slide 5: opens with a scene and a comma (\"After a while,\"); start with who did it, the way she would say it",
+    "Story slides: casual talk on only 5 of 8 slides counting the hook; she talks like this on almost every slide (honestly, literally, like, kinda, apparently, damn, idk, lol); at least 6",
+    "Slide 3: \"getting dressed made me\" is already in a recent deck; say it your own way",
+    "Slide 9: \"not answering his text\" is already in a recent deck; say it your own way"
+   ],
+   "final_check_problems": [
+    "Slide 4: \"while\" is a writer's word; say it plainly",
+    "Slide 5: \"which\" is a writer's word; say it plainly",
+    "Slide 8: \"which\" is a writer's word; say it plainly",
+    "Slide 9: \"he isn't getting an\" is already in a recent deck; say it your own way"
+   ],
+   "repaired": true,
+   "editor_notes_before_repair": [],
+   "models": [
+    "openai/gpt-6.1-sol",
+    "deepseek/deepseek-v4-pro"
+   ],
+   "clean_slides": [
+    {
+     "n": 1,
+     "text": "Was being married to me that hard for my ex?"
+    },
+    {
+     "n": 2
+    },
+    {
+     "n": 3,
+     "text": "I'd cry trying to get dressed... honestly, I thought he didn't want me because I'd gotten BIGGER. I'm embarrassed I believed that."
+    },
+    {
+     "n": 4,
+     "text": "Even while I was on a peptide, I was STILL tugging at my clothes, not upset exactly, okay, I was upset."
+    },
+    {
+     "n": 5,
+     "text": "My shirt finally stayed where I'd put it, which honestly took a while."
+    },
+    {
+     "n": 6,
+     "text": "Then he sent his list: “I was faithful” and “I watched TV that you liked with you.” He wanted CREDIT for that lol."
+    },
+    {
+     "n": 7,
+     "text": "The list reached SEVENTEEN points, and I mean, some were the same damn thing twice lol."
+    },
+    {
+     "n": 8,
+     "text": "These days, I can get dressed and just leave, which still feels kinda strange."
+    },
+    {
+     "n": 9,
+     "text": "And honestly, he isn't getting an answer. I'm not gonna prove I was a good enough wife AGAIN."
+    }
+   ],
+   "clean_caption": "he listed being faithful as a sacrifice. did other exes do this?",
+   "typing": {
+    "word_quirks": 5,
+    "target": 5,
+    "changes": [
+     "slide 6: no end period",
+     "slide 9: no space after period",
+     "slide 9: no apostrophe (isn't > isnt)",
+     "slide 4: dropped comma (okay, > okay)",
+     "slide 4: misspelling (okay > ok)",
+     "slide 3: misspelling (embarrassed > embarassed)"
+    ]
+   },
+   "needs_review": true,
+   "problems": [
+    {
+     "slide": 0,
+     "field": "text",
+     "issue": "hook below bar: no hook passed the check after a retry"
+    },
+    {
+     "slide": 4,
+     "field": "text",
+     "issue": "Slide 4: \"while\" is a writer's word; say it plainly"
+    },
+    {
+     "slide": 5,
+     "field": "text",
+     "issue": "Slide 5: \"which\" is a writer's word; say it plainly"
+    },
+    {
+     "slide": 8,
+     "field": "text",
+     "issue": "Slide 8: \"which\" is a writer's word; say it plainly"
+    },
+    {
+     "slide": 9,
+     "field": "text",
+     "issue": "Slide 9: \"he isn't getting an\" is already in a recent deck; say it your own way"
+    }
+   ],
+   "repeats_same_run": [],
+   "repeats_recent": [
+    {
+     "slide": 9,
+     "phrase": "he isn't getting an"
+    }
+   ],
+   "peptide_opener": "even while i"
+  },
+  "hook_text": "Was being married to me that hard for my ex?",
+  "slide_1": "Was being married to me that hard for my ex?",
+  "slide_2": "his list included being faithful.",
+  "slide_3": "I'd cry trying to get dressed... Honestly, I thought he didn't want me because I'd gotten BIGGER. I'm embarassed I believed that.",
+  "slide_4": "Even while I was on a peptide, I was STILL tugging at my clothes, not upset exactly, ok I was upset.",
+  "slide_5": "my shirt finally stayed where i'd put it, which honestly took a while.",
+  "slide_6": "then he sent his list: “i was faithful” and “i watched TV that you liked with you.” he wanted CREDIT for that lol",
+  "slide_7": "The list reached SEVENTEEN points, and I mean, some were the same damn thing twice lol.",
+  "slide_8": "These days, I can get dressed and just leave, which still feels kinda strange.",
+  "slide_9": "And honestly, he isnt getting an answer.I'm not gonna prove I was a good enough wife AGAIN.",
+  "slide_count": 9,
+  "sender_name": "Daniel",
+  "message_time": "10:43 PM",
+  "his_text": "you read it yet",
+  "caption": null,
+  "writer_problems": [
+   {
+    "slide": 0,
+    "field": "text",
+    "issue": "hook below bar: no hook passed the check after a retry"
+   },
+   {
+    "slide": 4,
+    "field": "text",
+    "issue": "Slide 4: \"while\" is a writer's word; say it plainly"
+   },
+   {
+    "slide": 5,
+    "field": "text",
+    "issue": "Slide 5: \"which\" is a writer's word; say it plainly"
+   },
+   {
+    "slide": 8,
+    "field": "text",
+    "issue": "Slide 8: \"which\" is a writer's word; say it plainly"
+   },
+   {
+    "slide": 9,
+    "field": "text",
+    "issue": "Slide 9: \"he isn't getting an\" is already in a recent deck; say it your own way"
+   }
+  ],
+  "render_status": "review",
+  "status": "scripted",
+  "batch": "dr-202612172154",
+  "posting_status": "Hold"
+ },
+ {
+  "deck": {
+   "deck_index": 3,
+   "carousel_id": null,
+   "story_id": 63276,
+   "use_id": 505,
+   "woman": {
+    "years_married": "not given in her post",
+    "kids": "none in her post"
+   },
+   "story": "A few months before our traditional wedding, my ex called it off because he'd found someone else. I'd put on weight and stopped bothering with myself, so when he kept bragging about Vicky, I thought my body explained it. Once wasn't enough, either. He kept telling me how great she was while I was still hoping he'd come back.\n\nI cried and asked everyone around me for help, then carried on talking to him anyway. I still wanted him, which is the part I hate admitting.\n\nIt took me two years to mourn him. Somewhere in there, I stopped pulling my clothes away from my stomach every time I sat down. I'm on a peptide now, which I've been less embarrassed about than admitting how long I waited for him. Getting dressed stopped being such an ordeal, and eventually I could look in the mirror without thinking about Vicky.\n\nAfter two years, his message came: “can we talk”. My heart didn't even skip. He wanted to try again and get married, and said he was more serious now, as though our actual wedding hadn't been serious.\n\nI asked about Vicky. “Marry Vicky you told me she was better, marry her.”\n\nHe kept asking me to marry him for three years before I blocked him. I'd spent so long thinking my body needed to be different for him, and by then I didn't want him looking at it.",
+   "plan": {
+    "story": "A few months before our traditional wedding, my ex called it off because he'd found someone else. I'd put on weight and stopped bothering with myself, so when he kept bragging about Vicky, I thought my body explained it. Once wasn't enough, either. He kept telling me how great she was while I was still hoping he'd come back.\n\nI cried and asked everyone around me for help, then carried on talking to him anyway. I still wanted him, which is the part I hate admitting.\n\nIt took me two years to mourn him. Somewhere in there, I stopped pulling my clothes away from my stomach every time I sat down. I'm on a peptide now, which I've been less embarrassed about than admitting how long I waited for him. Getting dressed stopped being such an ordeal, and eventually I could look in the mirror without thinking about Vicky.\n\nAfter two years, his message came: “can we talk”. My heart didn't even skip. He wanted to try again and get married, and said he was more serious now, as though our actual wedding hadn't been serious.\n\nI asked about Vicky. “Marry Vicky you told me she was better, marry her.”\n\nHe kept asking me to marry him for three years before I blocked him. I'd spent so long thinking my body needed to be different for him, and by then I didn't want him looking at it.",
+    "his_ask": "He wants to get back together and marry her, two years after calling off their traditional wedding.",
+    "reveal": "He says he's more serious now, although he'd already called off their wedding.",
+    "what_she_does": "She tells him to marry Vicky, then eventually blocks him after he keeps asking her to marry him for three years.",
+    "same_thing_before": "She keeps talking to him after the breakup because she hopes he'll come back.",
+    "same_thing_after": "His message arrives and her heart doesn't skip.",
+    "stakes": "Whether she still sees her body as the reason he left and his interest as proof that she's worth wanting.",
+    "open_question": "What did he want after two years, and did I still want him?",
+    "loop": "His text must lead to his request to get back together and marry me, and my refusal.",
+    "his_text_draft": "can we talk",
+    "his_name": "",
+    "partner_name": "Vicky",
+    "years_married": "",
+    "children": ""
+   },
+   "caption": "He bragged about vicky to me over and over.",
+   "send_line": "send this to the friend whose ex still expects marriage",
+   "outfit": "everyday",
+   "slide_count": 9,
+   "slides": [
+    {
+     "n": 1,
+     "role": "hook",
+     "text": "My ex called off our wedding, & I STILL wanted him",
+     "loop": "His text must lead to his request to get back together and marry me, and my refusal.",
+     "alternates": [
+      "My ex called off our wedding and came back two years later",
+      "After canceling our wedding, my ex came back sounding very sure"
+     ],
+     "picture": "Crop close on her face as she sits crying at home in daylight, her hand against her cheek and her eyes looking down, without a smile."
+    },
+    {
+     "n": 2,
+     "role": "his_text",
+     "sender_name": "Tom",
+     "time": "11:48 PM",
+     "his_text": "can we talk",
+     "her_line": "i'd needed two years to get over him.",
+     "picture": "iPhone lock screen over a scenery wallpaper (a sky, a beach, a garden path), one Messages notification from Tom with his contact photo for each line of his text (one or two), each shown in full, her line in white boxes below them"
+    },
+    {
+     "n": 3,
+     "role": "story",
+     "text": "He kept bragging about Vicky, and I cried and asked everyone around me for help, like seriously 🙄.",
+     "photo": "before",
+     "shot": "her_unimpressed",
+     "picture": "her as she was, one eyebrow raised and unimpressed, for a line about something he did or said"
+    },
+    {
+     "n": 4,
+     "role": "story",
+     "text": "We kept talking bc I thought he'd come back, and honestly... Im embarrassed I waited",
+     "photo": "before",
+     "shot": "her_on_sofa",
+     "picture": "her as she was, on the sofa at home in the evening"
+    },
+    {
+     "n": 5,
+     "role": "story",
+     "text": "Back then I'd gained weight, and I kept looking at my stomach thinking, okay that explains Vicky",
+     "photo": "before",
+     "shot": "her_getting_dressed",
+     "picture": "her as she was, in the bedroom getting dressed, at the mirror or the wardrobe"
+    },
+    {
+     "n": 6,
+     "role": "story",
+     "text": "Admitting I was on a peptide got easier than admitting how long I'd waited for him lol",
+     "photo": "before",
+     "shot": "her_low_day",
+     "picture": "her as she was on a low day, flat tired face, alone at home or in the car"
+    },
+    {
+     "n": 7,
+     "role": "story",
+     "text": "Getting dressed got easier, and I could actuallyy look in the mirror without thinking about Vicky.",
+     "photo": "before",
+     "shot": "her_at_mirror",
+     "picture": "her as she was, in front of a mirror"
+    },
+    {
+     "n": 8,
+     "role": "story",
+     "text": "now he wanted to get married and said he was “more serious now,” but honestly my heart did NOTHING.",
+     "photo": "after",
+     "shot": "her_now",
+     "picture": "her as she is now, phone in hand, in ordinary clothes"
+    },
+    {
+     "n": 9,
+     "role": "story",
+     "text": "and i said, “marry vicky you told me she was better, marry her.” he kept asking for three years before i blocked him lol.",
+     "photo": "after",
+     "shot": "her_now_full",
+     "picture": "her as she is now at full length, in ordinary clothes",
+     "caption": "He bragged about vicky to me over and over."
+    }
+   ],
+   "hook_scores": {
+    "i": 0,
+    "spoken": 2,
+    "emotion": 0,
+    "gap": 2,
+    "stakes": 2,
+    "clear": 2,
+    "detail": 0,
+    "take": 0
+   },
+   "hook_options": [],
+   "hook_attempts": 2,
+   "first_pass_problems": [
+    "Slide 3: \"while\" is a writer's word; say it plainly",
+    "Slide 4: \"which\" is a writer's word; say it plainly",
+    "Slide 7: opens with a scene and a comma (\"Eventually,\"); start with who did it, the way she would say it",
+    "Slide 7: \"Eventually\" is a writer's word; say it plainly",
+    "Slide 8: opens with a scene and a comma (\"After two years,\"); start with who did it, the way she would say it",
+    "Slide 5: \"body was the problem\" is already in a recent deck; say it your own way"
+   ],
+   "final_check_problems": [],
+   "repaired": true,
+   "editor_notes_before_repair": [],
+   "models": [
+    "openai/gpt-6.1-sol",
+    "deepseek/deepseek-v4-pro"
+   ],
+   "clean_slides": [
+    {
+     "n": 1,
+     "text": "My ex called off our wedding, and I STILL wanted him"
+    },
+    {
+     "n": 2
+    },
+    {
+     "n": 3,
+     "text": "He kept bragging about Vicky, and I cried and asked everyone around me for help, like seriously 🙄."
+    },
+    {
+     "n": 4,
+     "text": "We kept talking because I thought he'd come back, and honestly... I'm embarrassed I waited."
+    },
+    {
+     "n": 5,
+     "text": "Back then I'd gained weight, and I kept looking at my stomach thinking, okay, that explains Vicky."
+    },
+    {
+     "n": 6,
+     "text": "Admitting I was on a peptide got easier than admitting how long I'd waited for him lol."
+    },
+    {
+     "n": 7,
+     "text": "Getting dressed got easier, and I could actually look in the mirror without thinking about Vicky."
+    },
+    {
+     "n": 8,
+     "text": "Now he wanted to get married and said he was “more serious now,” but honestly my heart did NOTHING."
+    },
+    {
+     "n": 9,
+     "text": "And I said, “Marry Vicky you told me she was better, marry her.” He kept asking for three years before I blocked him lol."
+    }
+   ],
+   "clean_caption": "he bragged about vicky to me over and over.",
+   "typing": {
+    "word_quirks": 5,
+    "target": 5,
+    "changes": [
+     "slide 4: no end period",
+     "slide 5: no end period",
+     "slide 6: no end period",
+     "slide 7: doubled letter (actually > actuallyy)",
+     "slide 1: & for and (and > &)",
+     "slide 5: dropped comma (okay, > okay)",
+     "slide 4: misspelling (because > bc)",
+     "slide 4: no apostrophe (I'm > Im)"
+    ]
+   },
+   "needs_review": true,
+   "problems": [
+    {
+     "slide": 0,
+     "field": "text",
+     "issue": "hook below bar: no hook passed the check after a retry"
+    },
+    {
+     "slide": 5,
+     "field": "text",
+     "issue": "repeats \"i'd gained weight and\" from deck 1 in this run"
+    }
+   ],
+   "repeats_same_run": [
+    {
+     "slide": 5,
+     "phrase": "i'd gained weight and",
+     "deck": 1
+    }
+   ],
+   "repeats_recent": [],
+   "peptide_opener": "admitting i was"
+  },
+  "hook_text": "My ex called off our wedding, & I STILL wanted him",
+  "slide_1": "My ex called off our wedding, & I STILL wanted him",
+  "slide_2": "i'd needed two years to get over him.",
+  "slide_3": "He kept bragging about Vicky, and I cried and asked everyone around me for help, like seriously 🙄.",
+  "slide_4": "We kept talking bc I thought he'd come back, and honestly... Im embarrassed I waited",
+  "slide_5": "Back then I'd gained weight, and I kept looking at my stomach thinking, okay that explains Vicky",
+  "slide_6": "Admitting I was on a peptide got easier than admitting how long I'd waited for him lol",
+  "slide_7": "Getting dressed got easier, and I could actuallyy look in the mirror without thinking about Vicky.",
+  "slide_8": "now he wanted to get married and said he was “more serious now,” but honestly my heart did NOTHING.",
+  "slide_9": "and i said, “marry vicky you told me she was better, marry her.” he kept asking for three years before i blocked him lol.",
+  "slide_count": 9,
+  "sender_name": "Tom",
+  "message_time": "11:48 PM",
+  "his_text": "can we talk",
+  "caption": null,
+  "writer_problems": [
+   {
+    "slide": 0,
+    "field": "text",
+    "issue": "hook below bar: no hook passed the check after a retry"
+   },
+   {
+    "slide": 5,
+    "field": "text",
+    "issue": "repeats \"i'd gained weight and\" from deck 1 in this run"
+   }
+  ],
+  "render_status": "review",
+  "status": "scripted",
+  "batch": "dr-202612172154",
+  "posting_status": "Hold"
+ },
+ {
+  "deck": {
+   "deck_index": 4,
+   "carousel_id": null,
+   "story_id": 80908,
+   "use_id": 509,
+   "woman": {
+    "years_married": "29 years",
+    "kids": "none in her post"
+   },
+   "story": "I paid for his schooling and cashed in my investments for our house, and after 29 years married, he divorced me because I got cancer. I’m in my mid fifties. He called me an albatross on his neck, which was quite something from a man whose schooling I’d paid for.\n\nI’d put on weight and stopped bothering with myself long before he left. Even knowing why he was leaving, I kept thinking maybe being more attractive would’ve counted for something. I’d loved him enough to die for him, and he was telling me to “get a job” to pay for treatment. Cancer had left me disabled, so I couldn’t.\n\nGetting dressed hasn’t suddenly become fun, but somewhere along the way, while taking a peptide, I stopped treating every outfit like evidence against me. At first I just left something on instead of changing again. Later, I caught myself checking how my clothes looked instead of picking apart what was underneath. That took time. I still have days when I start doing it again.\n\nThen his text came: “did you sort that out”\n\nHe meant my medical bills. He made over six figures, and his income was why I didn’t qualify for disability, but paying them was my problem.\n\nI didn’t answer. For once, I didn’t turn his opinion of what I cost into an opinion of what I was worth.",
+   "plan": {
+    "story": "I paid for his schooling and cashed in my investments for our house, and after 29 years married, he divorced me because I got cancer. I’m in my mid fifties. He called me an albatross on his neck, which was quite something from a man whose schooling I’d paid for.\n\nI’d put on weight and stopped bothering with myself long before he left. Even knowing why he was leaving, I kept thinking maybe being more attractive would’ve counted for something. I’d loved him enough to die for him, and he was telling me to “get a job” to pay for treatment. Cancer had left me disabled, so I couldn’t.\n\nGetting dressed hasn’t suddenly become fun, but somewhere along the way, while taking a peptide, I stopped treating every outfit like evidence against me. At first I just left something on instead of changing again. Later, I caught myself checking how my clothes looked instead of picking apart what was underneath. That took time. I still have days when I start doing it again.\n\nThen his text came: “did you sort that out”\n\nHe meant my medical bills. He made over six figures, and his income was why I didn’t qualify for disability, but paying them was my problem.\n\nI didn’t answer. For once, I didn’t turn his opinion of what I cost into an opinion of what I was worth.",
+    "his_ask": "He wants her to sort out paying her own medical bills without his financial help.",
+    "reveal": "He makes over six figures, and she says his income keeps her from qualifying for disability even though cancer has left her unable to work.",
+    "what_she_does": "She doesn't answer his text.",
+    "same_thing_before": "",
+    "same_thing_after": "",
+    "stakes": "Whether she keeps treating his refusal to support her as proof that her body makes her worth less.",
+    "open_question": "What does he expect her to sort out herself after 29 years of marriage?",
+    "loop": "His text must pay off with the fact that he expects her to pay her medical bills despite being unable to work.",
+    "his_text_draft": "did you sort that out",
+    "his_name": "",
+    "partner_name": "",
+    "years_married": "29 years",
+    "children": ""
+   },
+   "caption": "He called me an albatross after I paid for his schooling.",
+   "send_line": "send this to the friend whose ex expects treatment bills handled",
+   "outfit": "everyday",
+   "slide_count": 9,
+   "slides": [
+    {
+     "n": 1,
+     "role": "hook",
+     "text": "I'd have died for my ex, but cancer's my problem alone",
+     "loop": "His text must pay off with the fact that he expects her to pay her medical bills despite being unable to work.",
+     "alternates": [
+      "My ex calls me an albatross after I paid for his schooling",
+      "I paid for my ex's schooling, but I'm the albatross now"
+     ],
+     "picture": "Crop close from her chest up as she's getting dressed in her bedroom, with daylight from the window, her hands caught at her sleeve and her eyes lowered, without a smile."
+    },
+    {
+     "n": 2,
+     "role": "his_text",
+     "sender_name": "Adam",
+     "time": "11:48 PM",
+     "his_text": "did you sort that out",
+     "her_line": "he meant paying my medical bills without his help.",
+     "picture": "iPhone lock screen over a scenery wallpaper (a sky, a beach, a garden path), one Messages notification from Adam with his contact photo for each line of his text (one or two), each shown in full, her line in white boxes below them"
+    },
+    {
+     "n": 3,
+     "role": "story",
+     "text": "His text had me thinking about being an “albatross on his neck” when I'd paid for his schooling.I mean, seriously 🙄.",
+     "photo": "before",
+     "shot": "her_unimpressed",
+     "picture": "her as she was, one eyebrow raised and unimpressed, for a line about something he did or said"
+    },
+    {
+     "n": 4,
+     "role": "story",
+     "text": "He'd said “get a job.” I couldn't work, but his six figure income kept me from disability, sooo yeah, I'm pissed.",
+     "photo": "before",
+     "shot": "her_low_day",
+     "picture": "her as she was on a low day, flat tired face, alone at home or in the car"
+    },
+    {
+     "n": 5,
+     "role": "story",
+     "text": "Honestly, I'd gained weight and thought looking better might've mattered... I'm embarassed I even thought that.",
+     "photo": "before",
+     "shot": "her_getting_dressed",
+     "picture": "her as she was, in the bedroom getting dressed, at the mirror or the wardrobe"
+    },
+    {
+     "n": 6,
+     "role": "story",
+     "text": "The mirror was still pretty damn hard on days I was taking a peptide, too.",
+     "photo": "before",
+     "shot": "her_at_mirror",
+     "picture": "her as she was, in front of a mirror"
+    },
+    {
+     "n": 7,
+     "role": "story",
+     "text": "some outfits stayed on instead of getting changed AGAIN, & yess, that took practice lol",
+     "photo": "before",
+     "shot": "clothes_on_bed",
+     "picture": "tried-on clothes heaped on her unmade bed"
+    },
+    {
+     "n": 8,
+     "role": "story",
+     "text": "now im mostly checking my clothes instead of picking myself apart (i still catch myself 😒).",
+     "photo": "after",
+     "shot": "her_now",
+     "picture": "her as she is now, phone in hand, in ordinary clothes"
+    },
+    {
+     "n": 9,
+     "role": "story",
+     "text": "And no, I haven't answered him. Those bills are still mine, but I'm done thinking I'M the problem.",
+     "photo": "after",
+     "shot": "her_now_full",
+     "picture": "her as she is now at full length, in ordinary clothes",
+     "caption": "He called me an albatross after I paid for his schooling."
+    }
+   ],
+   "hook_scores": null,
+   "hook_options": [],
+   "hook_attempts": 2,
+   "first_pass_problems": [
+    "Slide 4: \"which\" is a writer's word; say it plainly",
+    "Slide 6: \"while\" is a writer's word; say it plainly",
+    "Slide 7: opens with a scene and a comma (\"Eventually,\"); start with who did it, the way she would say it",
+    "Slide 7: \"Eventually\" is a writer's word; say it plainly",
+    "Story slides: casual talk on only 5 of 8 slides counting the hook; she talks like this on almost every slide (honestly, literally, like, kinda, apparently, damn, idk, lol); at least 6",
+    "Story slides: 1 word(s) in CAPS counting the hook; at least 2, on what she would shout",
+    "Slide 5: \"i hate admitting that\" is already in a recent deck; say it your own way"
+   ],
+   "final_check_problems": [
+    "Story slides: 1 word(s) in CAPS counting the hook; at least 2, on what she would shout"
+   ],
+   "repaired": true,
+   "editor_notes_before_repair": [],
+   "models": [
+    "openai/gpt-6.1-sol",
+    "deepseek/deepseek-v4-pro"
+   ],
+   "clean_slides": [
+    {
+     "n": 1,
+     "text": "I'd have died for my ex, but cancer's my problem alone"
+    },
+    {
+     "n": 2
+    },
+    {
+     "n": 3,
+     "text": "His text had me thinking about being an “albatross on his neck” when I'd paid for his schooling. I mean, seriously 🙄."
+    },
+    {
+     "n": 4,
+     "text": "He'd said “get a job.” I couldn't work, but his six figure income kept me from disability, so yeah, I'm pissed."
+    },
+    {
+     "n": 5,
+     "text": "Honestly, I'd gained weight and thought looking better might've mattered... I'm embarrassed I even thought that."
+    },
+    {
+     "n": 6,
+     "text": "The mirror was still pretty damn hard on days I was taking a peptide, too."
+    },
+    {
+     "n": 7,
+     "text": "Some outfits stayed on instead of getting changed AGAIN, and yes, that took practice lol."
+    },
+    {
+     "n": 8,
+     "text": "Now I'm mostly checking my clothes instead of picking myself apart (I still catch myself 😒)."
+    },
+    {
+     "n": 9,
+     "text": "And no, I haven't answered him. Those bills are still mine, but I'm done thinking I'M the problem."
+    }
+   ],
+   "clean_caption": "he called me an albatross after i paid for his schooling.",
+   "typing": {
+    "word_quirks": 6,
+    "target": 6,
+    "changes": [
+     "slide 7: no end period",
+     "slide 7: & for and (and > &)",
+     "slide 8: no apostrophe (I'm > Im)",
+     "slide 4: stretched word (so > sooo)",
+     "slide 5: misspelling (embarrassed > embarassed)",
+     "slide 3: no space after period",
+     "slide 7: doubled letter (yes > yess)"
+    ]
+   },
+   "needs_review": true,
+   "problems": [
+    {
+     "slide": 0,
+     "field": "text",
+     "issue": "hook below bar: no hook passed the check after a retry"
+    },
+    {
+     "slide": 0,
+     "field": "text",
+     "issue": "Story slides: 1 word(s) in CAPS counting the hook; at least 2, on what she would shout"
+    },
+    {
+     "slide": 5,
+     "field": "text",
+     "issue": "repeats \"i'd gained weight and\" from deck 1 in this run"
+    }
+   ],
+   "repeats_same_run": [
+    {
+     "slide": 5,
+     "phrase": "i'd gained weight and",
+     "deck": 1
+    }
+   ],
+   "repeats_recent": [],
+   "peptide_opener": "the mirror was"
+  },
+  "hook_text": "I'd have died for my ex, but cancer's my problem alone",
+  "slide_1": "I'd have died for my ex, but cancer's my problem alone",
+  "slide_2": "he meant paying my medical bills without his help.",
+  "slide_3": "His text had me thinking about being an “albatross on his neck” when I'd paid for his schooling.I mean, seriously 🙄.",
+  "slide_4": "He'd said “get a job.” I couldn't work, but his six figure income kept me from disability, sooo yeah, I'm pissed.",
+  "slide_5": "Honestly, I'd gained weight and thought looking better might've mattered... I'm embarassed I even thought that.",
+  "slide_6": "The mirror was still pretty damn hard on days I was taking a peptide, too.",
+  "slide_7": "some outfits stayed on instead of getting changed AGAIN, & yess, that took practice lol",
+  "slide_8": "now im mostly checking my clothes instead of picking myself apart (i still catch myself 😒).",
+  "slide_9": "And no, I haven't answered him. Those bills are still mine, but I'm done thinking I'M the problem.",
+  "slide_count": 9,
+  "sender_name": "Adam",
+  "message_time": "11:48 PM",
+  "his_text": "did you sort that out",
+  "caption": null,
+  "writer_problems": [
+   {
+    "slide": 0,
+    "field": "text",
+    "issue": "hook below bar: no hook passed the check after a retry"
+   },
+   {
+    "slide": 0,
+    "field": "text",
+    "issue": "Story slides: 1 word(s) in CAPS counting the hook; at least 2, on what she would shout"
+   },
+   {
+    "slide": 5,
+    "field": "text",
+    "issue": "repeats \"i'd gained weight and\" from deck 1 in this run"
+   }
+  ],
+  "render_status": "review",
+  "status": "scripted",
+  "batch": "dr-202612172154",
+  "posting_status": "Hold"
+ },
+ {
+  "deck": {
+   "deck_index": 5,
+   "carousel_id": null,
+   "story_id": 44934,
+   "use_id": 508,
+   "woman": {
+    "years_married": "not given in her post",
+    "kids": "my daughter"
+   },
+   "story": "Before the divorce, I'd put on weight and stopped bothering with how I looked, then blamed my body whenever I felt unwanted. Getting dressed could make me cry, which felt ridiculous because I wasn't exactly dressing for anything exciting.\n\nWhen I was in the hospital, my ex came to visit with my daughter. He hadn't said he missed me, so I asked, \"did you guys miss me\" in a cute voice, because I wanted him to say something nice without having to beg for it.\n\nHe said, \"we miss eating\".\n\nI'd been worrying about whether he still found me attractive, and he was missing the cooking. I left him when I left the hospital.\n\nAfter the divorce, I was on a peptide, and I still kept pulling my clothes away from my stomach out of habit. That didn't disappear overnight. Eventually I wore something without spending ages adjusting it. Later, I caught myself in the mirror and didn't immediately start finding things wrong.\n\nThen his text came: \"you busy\".\n\nHe still wanted me cooking, and he still hadn't said he missed me. Not even after a divorce, which is quite a commitment to avoiding four words.\n\nI didn't answer. I liked what I was wearing that day, and for once I hadn't wondered whether he would.",
+   "plan": {
+    "story": "Before the divorce, I'd put on weight and stopped bothering with how I looked, then blamed my body whenever I felt unwanted. Getting dressed could make me cry, which felt ridiculous because I wasn't exactly dressing for anything exciting.\n\nWhen I was in the hospital, my ex came to visit with my daughter. He hadn't said he missed me, so I asked, \"did you guys miss me\" in a cute voice, because I wanted him to say something nice without having to beg for it.\n\nHe said, \"we miss eating\".\n\nI'd been worrying about whether he still found me attractive, and he was missing the cooking. I left him when I left the hospital.\n\nAfter the divorce, I was on a peptide, and I still kept pulling my clothes away from my stomach out of habit. That didn't disappear overnight. Eventually I wore something without spending ages adjusting it. Later, I caught myself in the mirror and didn't immediately start finding things wrong.\n\nThen his text came: \"you busy\".\n\nHe still wanted me cooking, and he still hadn't said he missed me. Not even after a divorce, which is quite a commitment to avoiding four words.\n\nI didn't answer. I liked what I was wearing that day, and for once I hadn't wondered whether he would.",
+    "his_ask": "He still wants her cooking and looking after him.",
+    "reveal": "He still hasn't said he misses her, even after the divorce.",
+    "what_she_does": "She doesn't answer his text.",
+    "same_thing_before": "Getting dressed could make her cry because of how she saw her body.",
+    "same_thing_after": "She likes what she's wearing without wondering whether he'd like it.",
+    "stakes": "Whether she'll let being useful to him decide how she feels about herself again.",
+    "open_question": "What does he still expect from her after she left him?",
+    "loop": "His text must pay off with her realizing he still wants her cooking, not with him finally saying he misses her.",
+    "his_text_draft": "you busy",
+    "his_name": "",
+    "partner_name": "",
+    "years_married": "",
+    "children": "my daughter"
+   },
+   "caption": "He said \"we miss eating\" when I asked if he missed me.",
+   "send_line": "send this to the friend whose ex still expects her cooking",
+   "outfit": "everyday",
+   "slide_count": 9,
+   "slides": [
+    {
+     "n": 1,
+     "role": "hook",
+     "text": "In the hospital, I still wasnt who my ex missed",
+     "loop": "His text must pay off with her realizing he still wants her cooking, not with him finally saying he misses her.",
+     "alternates": [
+      "My ex made me regret asking if he'd missed me",
+      "I asked my ex if he missed me in hospital"
+     ],
+     "picture": "Crop close around her face and shoulders in the hospital bed under flat window light, with her hands resting together on the blanket and her eyes looking past the phone, without a smile."
+    },
+    {
+     "n": 2,
+     "role": "his_text",
+     "sender_name": "Mike",
+     "time": "11:48 PM",
+     "his_text": "you busy",
+     "her_line": "He'd brought my daughter to visit.",
+     "picture": "iPhone lock screen over a scenery wallpaper (a sky, a beach, a garden path), one Messages notification from Mike with his contact photo for each line of his text (one or two), each shown in full, her line in white boxes below them"
+    },
+    {
+     "n": 3,
+     "role": "story",
+     "text": "getting dressed made me cry, & honestly i was embarassed that i STILL wanted him to want me lol",
+     "photo": "before",
+     "shot": "her_getting_dressed",
+     "picture": "her as she was, in the bedroom getting dressed, at the mirror or the wardrobe"
+    },
+    {
+     "n": 4,
+     "role": "story",
+     "text": "He brought my daughter after I'd been hospitalized over a week. I asked, \"did you guys miss me\" in a cute voice... Yeah, I did.",
+     "photo": "before",
+     "shot": "her_low_day",
+     "picture": "her as she was on a low day, flat tired face, alone at home or in the car",
+     "wanted": "her in the hospital"
+    },
+    {
+     "n": 5,
+     "role": "story",
+     "text": "his answer was \"we miss eating\", and damn, i'd been worrying about whether he found me attractive 🙄.",
+     "photo": "before",
+     "shot": "her_unimpressed",
+     "picture": "her as she was, one eyebrow raised and unimpressed, for a line about something he did or said",
+     "wanted": "her reacting in the hospital"
+    },
+    {
+     "n": 6,
+     "role": "story",
+     "text": "Leaving the hospital meant leaving him too, bc I was DONE.",
+     "photo": "before",
+     "shot": "her_outdoors",
+     "picture": "her as she was, outside on a walk, sometimes with the dog",
+     "wanted": "her leaving the hospital"
+    },
+    {
+     "n": 7,
+     "role": "story",
+     "text": "the divorce was over and i was on a peptide, but i still tugged my clothes over my stomach lol.",
+     "photo": "before",
+     "shot": "her_at_mirror",
+     "picture": "her as she was, in front of a mirror"
+    },
+    {
+     "n": 8,
+     "role": "story",
+     "text": "my clothes slowly stopped needing constant adjusting, and now i actuallyy like my reflection, which still feels kinda strange",
+     "photo": "after",
+     "shot": "her_now",
+     "picture": "her as she is now, phone in hand, in ordinary clothes"
+    },
+    {
+     "n": 9,
+     "role": "story",
+     "text": "And he can want my cooking, but I'm NOT answering. I like what I'm wearing without wondering whether he does lol.",
+     "photo": "after",
+     "shot": "her_now_full",
+     "picture": "her as she is now at full length, in ordinary clothes",
+     "caption": "He said \"we miss eating\" when I asked if he missed me."
+    }
+   ],
+   "hook_scores": {
+    "i": 4,
+    "spoken": 2,
+    "emotion": 2,
+    "gap": 1,
+    "stakes": 2,
+    "clear": 2,
+    "detail": 1,
+    "take": 2
+   },
+   "hook_options": [
+    {
+     "text": "Even in the hospital, my ex needed something from me",
+     "scores": {
+      "i": 1,
+      "spoken": 2,
+      "emotion": 2,
+      "gap": 2,
+      "stakes": 2,
+      "clear": 2,
+      "detail": 1,
+      "take": 1
+     }
+    },
+    {
+     "text": "My ex visited the hospital and still made it about him",
+     "scores": {
+      "i": 0,
+      "spoken": 2,
+      "emotion": 2,
+      "gap": 1,
+      "stakes": 1,
+      "clear": 1,
+      "detail": 1,
+      "take": 1
+     }
+    }
+   ],
+   "hook_attempts": 2,
+   "first_pass_problems": [
+    "Slide 3: opens with a scene and a comma (\"Before we split,\"); start with who did it, the way she would say it",
+    "Slide 4: opens with a scene and a comma (\"Over a week into my hospital stay,\"); start with who did it, the way she would say it",
+    "Slide 7: opens with a scene and a comma (\"After the divorce,\"); start with who did it, the way she would say it",
+    "Slide 7: \"while\" is a writer's word; say it plainly",
+    "Slide 8: opens with a scene and a comma (\"Eventually I stopped adjusting everything,\"); start with who did it, the way she would say it",
+    "Slide 8: \"Eventually\" is a writer's word; say it plainly",
+    "Slide 9: \"isn't getting an answer\" is already in a recent deck; say it your own way"
+   ],
+   "final_check_problems": [
+    "Slide 8: \"which\" is a writer's word; say it plainly",
+    "Slide 3: \"getting dressed made me\" is already in a recent deck; say it your own way"
+   ],
+   "repaired": true,
+   "editor_notes_before_repair": [],
+   "models": [
+    "openai/gpt-6.1-sol",
+    "deepseek/deepseek-v4-pro"
+   ],
+   "clean_slides": [
+    {
+     "n": 1,
+     "text": "In the hospital, I still wasn't who my ex missed"
+    },
+    {
+     "n": 2
+    },
+    {
+     "n": 3,
+     "text": "Getting dressed made me cry, and honestly I was embarrassed that I STILL wanted him to want me lol."
+    },
+    {
+     "n": 4,
+     "text": "He brought my daughter after I'd been hospitalized over a week. I asked, \"did you guys miss me\" in a cute voice... yeah, I did."
+    },
+    {
+     "n": 5,
+     "text": "His answer was \"we miss eating\", and damn, I'd been worrying about whether he found me attractive 🙄."
+    },
+    {
+     "n": 6,
+     "text": "Leaving the hospital meant leaving him too, because I was DONE."
+    },
+    {
+     "n": 7,
+     "text": "The divorce was over and I was on a peptide, but I still tugged my clothes over my stomach lol."
+    },
+    {
+     "n": 8,
+     "text": "My clothes slowly stopped needing constant adjusting, and now I actually like my reflection, which still feels kinda strange."
+    },
+    {
+     "n": 9,
+     "text": "And he can want my cooking, but I'm NOT answering. I like what I'm wearing without wondering whether he does lol."
+    }
+   ],
+   "clean_caption": "he said \"we miss eating\" when i asked if he missed me.",
+   "typing": {
+    "word_quirks": 5,
+    "target": 5,
+    "changes": [
+     "slide 3: no end period",
+     "slide 8: no end period",
+     "slide 6: misspelling (because > bc)",
+     "slide 3: & for and (and > &)",
+     "slide 3: misspelling (embarrassed > embarassed)",
+     "slide 1: no apostrophe (wasn't > wasnt)",
+     "slide 8: doubled letter (actually > actuallyy)"
+    ]
+   },
+   "needs_review": true,
+   "problems": [
+    {
+     "slide": 8,
+     "field": "text",
+     "issue": "Slide 8: \"which\" is a writer's word; say it plainly"
+    },
+    {
+     "slide": 3,
+     "field": "text",
+     "issue": "Slide 3: \"getting dressed made me\" is already in a recent deck; say it your own way"
+    },
+    {
+     "slide": 8,
+     "field": "text",
+     "issue": "repeats \"which still feels kinda\" from deck 2 in this run"
+    }
+   ],
+   "repeats_same_run": [
+    {
+     "slide": 8,
+     "phrase": "which still feels kinda",
+     "deck": 2
+    }
+   ],
+   "repeats_recent": [
+    {
+     "slide": 3,
+     "phrase": "getting dressed made me"
+    }
+   ],
+   "peptide_opener": "the divorce was"
+  },
+  "hook_text": "In the hospital, I still wasnt who my ex missed",
+  "slide_1": "In the hospital, I still wasnt who my ex missed",
+  "slide_2": "He'd brought my daughter to visit.",
+  "slide_3": "getting dressed made me cry, & honestly i was embarassed that i STILL wanted him to want me lol",
+  "slide_4": "He brought my daughter after I'd been hospitalized over a week. I asked, \"did you guys miss me\" in a cute voice... Yeah, I did.",
+  "slide_5": "his answer was \"we miss eating\", and damn, i'd been worrying about whether he found me attractive 🙄.",
+  "slide_6": "Leaving the hospital meant leaving him too, bc I was DONE.",
+  "slide_7": "the divorce was over and i was on a peptide, but i still tugged my clothes over my stomach lol.",
+  "slide_8": "my clothes slowly stopped needing constant adjusting, and now i actuallyy like my reflection, which still feels kinda strange",
+  "slide_9": "And he can want my cooking, but I'm NOT answering. I like what I'm wearing without wondering whether he does lol.",
+  "slide_count": 9,
+  "sender_name": "Mike",
+  "message_time": "11:48 PM",
+  "his_text": "you busy",
+  "caption": null,
+  "writer_problems": [
+   {
+    "slide": 8,
+    "field": "text",
+    "issue": "Slide 8: \"which\" is a writer's word; say it plainly"
+   },
+   {
+    "slide": 3,
+    "field": "text",
+    "issue": "Slide 3: \"getting dressed made me\" is already in a recent deck; say it your own way"
+   },
+   {
+    "slide": 8,
+    "field": "text",
+    "issue": "repeats \"which still feels kinda\" from deck 2 in this run"
+   }
+  ],
+  "render_status": "review",
+  "status": "scripted",
+  "batch": "dr-202612172154",
+  "posting_status": "Hold"
+ },
+ {
+  "deck": {
+   "deck_index": 7,
+   "carousel_id": null,
+   "story_id": 60319,
+   "use_id": 504,
+   "woman": {
+    "years_married": "not given in her post",
+    "kids": "none in her post"
+   },
+   "story": "I'd put on weight and stopped bothering with myself before my marriage ended, so I figured my body was why he left. His family had been the first family I'd ever felt loved by, and I thought I'd lost them too by not being enough.\n\nAfter a huge fight, he stayed at his parents' house. His sister, my maid of honor, told him that she has friends that are lawyers if he wanted to file for divorce. She hadn't even heard what happened.\n\nWhile we were trying to work things out, he said his mom and I never got along. I'd spent time with her one on one because I liked her. Finding out she didn't feel the same hurt more than the divorce.\n\nGetting dressed meant finding something that fit without looking in the mirror. Later, while I was on a peptide, I noticed I wasn't rushing to cover myself up. It took longer before I could try clothes on without getting upset. Eventually, I could look in the mirror without wondering whether he'd have stayed.\n\nTwo years after the divorce, his text came: “you still talk to my mom?”\n\nI took that as him checking whether I'd still be friendly. His sister had offered divorce lawyers before knowing what happened, but somehow his mom and I were the problem.\n\nI didn't answer. I still miss feeling loved by his family, but I don't stand in front of the mirror blaming my body for losing them anymore.",
+   "plan": {
+    "story": "I'd put on weight and stopped bothering with myself before my marriage ended, so I figured my body was why he left. His family had been the first family I'd ever felt loved by, and I thought I'd lost them too by not being enough.\n\nAfter a huge fight, he stayed at his parents' house. His sister, my maid of honor, told him that she has friends that are lawyers if he wanted to file for divorce. She hadn't even heard what happened.\n\nWhile we were trying to work things out, he said his mom and I never got along. I'd spent time with her one on one because I liked her. Finding out she didn't feel the same hurt more than the divorce.\n\nGetting dressed meant finding something that fit without looking in the mirror. Later, while I was on a peptide, I noticed I wasn't rushing to cover myself up. It took longer before I could try clothes on without getting upset. Eventually, I could look in the mirror without wondering whether he'd have stayed.\n\nTwo years after the divorce, his text came: “you still talk to my mom?”\n\nI took that as him checking whether I'd still be friendly. His sister had offered divorce lawyers before knowing what happened, but somehow his mom and I were the problem.\n\nI didn't answer. I still miss feeling loved by his family, but I don't stand in front of the mirror blaming my body for losing them anymore.",
+    "his_ask": "She takes his message as checking whether she'll still be friendly with his mom.",
+    "reveal": "The sister who immediately offered him access to divorce lawyers had been her maid of honor.",
+    "what_she_does": "She doesn't answer his text.",
+    "same_thing_before": "She avoided looking in the mirror while getting dressed.",
+    "same_thing_after": "She can look in the mirror without blaming her body for the divorce or losing his family.",
+    "stakes": "Whether losing the first family she felt loved by means she has to keep treating her body as the reason she wasn't enough.",
+    "open_question": "Would she still be friendly with his mom after finding out how his family had treated her?",
+    "loop": "His text must lead to her recognizing that she doesn't owe his family friendliness or owe them a different body.",
+    "his_text_draft": "you still talk to my mom?",
+    "his_name": "",
+    "partner_name": "",
+    "years_married": "",
+    "children": ""
+   },
+   "caption": "He said his mom and I never got along. Divorced women, miss your in laws?",
+   "send_line": "send this to the friend whose ex expects friendliness toward his mom",
+   "outfit": "everyday",
+   "slide_count": 9,
+   "slides": [
+    {
+     "n": 1,
+     "role": "hook",
+     "text": "my ex texted about family, which i'd mistaken for mine",
+     "loop": "His text must lead to her recognizing that she doesn't owe his family friendliness or owe them a different body.",
+     "alternates": [
+      "My ex texted like his family hadn't already rejected me",
+      "Two years divorced, and my ex texts about his family"
+     ],
+     "picture": "Crop close in the bedroom mirror as she's getting dressed in pale window light, with her hands pulling her shirt down and her eyes turned away from her reflection."
+    },
+    {
+     "n": 2,
+     "role": "his_text",
+     "sender_name": "Lee",
+     "time": "10:43 PM",
+     "his_text": "you still talk to my mom?",
+     "her_line": "We've been divorced for two years.",
+     "picture": "iPhone lock screen over a scenery wallpaper (a sky, a beach, a garden path), one Messages notification from Lee with his contact photo for each line of his text (one or two), each shown in full, her line in white boxes below them"
+    },
+    {
+     "n": 3,
+     "role": "story",
+     "text": "i'd gained weight and blamed THAT for him leaving... honestly i'm embarassed i couldn't even look in the mirror getting dressed",
+     "photo": "before",
+     "shot": "her_at_mirror",
+     "picture": "her as she was, in front of a mirror"
+    },
+    {
+     "n": 4,
+     "role": "story",
+     "text": "He stayed at his parents' after our fight, and his sister offered divorce lawyers without EVEN knowing what happened. She'd been my maid of honor 🙃",
+     "photo": "before",
+     "shot": "her_unimpressed",
+     "picture": "her as she was, one eyebrow raised and unimpressed, for a line about something he did or said"
+    },
+    {
+     "n": 5,
+     "role": "story",
+     "text": "Then he said his mom and I never got along. I liked seeing her one on one, so honestly that hurt MORE than the divorce",
+     "photo": "before",
+     "shot": "her_low_day",
+     "picture": "her as she was on a low day, flat tired face, alone at home or in the car"
+    },
+    {
+     "n": 6,
+     "role": "story",
+     "text": "getting dressed, i noticed i wasn't rushing to cover up anymore, tho i was on a peptide by then lol",
+     "photo": "before",
+     "shot": "her_getting_dressed",
+     "picture": "her as she was, in the bedroom getting dressed, at the mirror or the wardrobe"
+    },
+    {
+     "n": 7,
+     "role": "story",
+     "text": "Trying clothes on without getting upset took longer, & I was sooo damn frustrated 🙄",
+     "photo": "before",
+     "shot": "clothes_on_bed",
+     "picture": "tried-on clothes heaped on her unmade bed"
+    },
+    {
+     "n": 8,
+     "role": "story",
+     "text": "these days i can look in the mirror without blaming my body for losing them, but damn, i STILL miss them 😕",
+     "photo": "after",
+     "shot": "her_now",
+     "picture": "her as she is now, phone in hand, in ordinary clothes"
+    },
+    {
+     "n": 9,
+     "role": "story",
+     "text": "and his text feels like checking whether i'll still be friendly with his mom, but i'm NOT answering.",
+     "photo": "after",
+     "shot": "her_now_full",
+     "picture": "her as she is now at full length, in ordinary clothes",
+     "caption": "He said his mom and I never got along. Divorced women, miss your in laws?"
+    }
+   ],
+   "hook_scores": {
+    "i": 0,
+    "spoken": 1,
+    "emotion": 1,
+    "gap": 1,
+    "stakes": 2,
+    "clear": 2,
+    "detail": 0,
+    "take": 2
+   },
+   "hook_options": [],
+   "hook_attempts": 2,
+   "first_pass_problems": [
+    "Slide 3: opens with a scene and a comma (\"Before we split,\"); start with who did it, the way she would say it",
+    "Slide 4: opens with a scene and a comma (\"After our fight,\"); start with who did it, the way she would say it",
+    "Slide 5: \"While\" is a writer's word; say it plainly",
+    "Slide 7: \"which\" is a writer's word; say it plainly",
+    "Slide 3: \"body was the problem\" is already in a recent deck; say it your own way"
+   ],
+   "final_check_problems": [],
+   "repaired": true,
+   "editor_notes_before_repair": [],
+   "models": [
+    "openai/gpt-6.1-sol",
+    "deepseek/deepseek-v4-pro"
+   ],
+   "clean_slides": [
+    {
+     "n": 1,
+     "text": "My ex texted about family, which I'd mistaken for mine"
+    },
+    {
+     "n": 2
+    },
+    {
+     "n": 3,
+     "text": "I'd gained weight and blamed THAT for him leaving... honestly, I'm embarrassed I couldn't even look in the mirror getting dressed."
+    },
+    {
+     "n": 4,
+     "text": "He stayed at his parents' after our fight, and his sister offered divorce lawyers without EVEN knowing what happened. She'd been my maid of honor 🙃"
+    },
+    {
+     "n": 5,
+     "text": "Then he said his mom and I never got along. I liked seeing her one on one, so honestly that hurt MORE than the divorce."
+    },
+    {
+     "n": 6,
+     "text": "Getting dressed, I noticed I wasn't rushing to cover up anymore, though I was on a peptide by then lol."
+    },
+    {
+     "n": 7,
+     "text": "Trying clothes on without getting upset took longer, and I was so damn frustrated 🙄"
+    },
+    {
+     "n": 8,
+     "text": "These days I can look in the mirror without blaming my body for losing them, but damn, I STILL miss them 😕"
+    },
+    {
+     "n": 9,
+     "text": "And his text feels like checking whether I'll still be friendly with his mom, but I'm NOT answering."
+    }
+   ],
+   "clean_caption": "he said his mom and i never got along. divorced women, miss your in laws?",
+   "typing": {
+    "word_quirks": 5,
+    "target": 5,
+    "changes": [
+     "slide 3: no end period",
+     "slide 5: no end period",
+     "slide 6: no end period",
+     "slide 7: & for and (and > &)",
+     "slide 7: stretched word (so > sooo)",
+     "slide 3: dropped comma (honestly, > honestly)",
+     "slide 3: misspelling (embarrassed > embarassed)",
+     "slide 6: tho for though (though > tho)"
+    ]
+   },
+   "needs_review": true,
+   "problems": [
+    {
+     "slide": 0,
+     "field": "text",
+     "issue": "hook below bar: no hook passed the check after a retry"
+    },
+    {
+     "slide": 3,
+     "field": "text",
+     "issue": "repeats \"i'd gained weight and\" from deck 1 in this run"
+    },
+    {
+     "slide": 8,
+     "field": "text",
+     "issue": "repeats \"look in the mirror\" from deck 3 in this run"
+    }
+   ],
+   "repeats_same_run": [
+    {
+     "slide": 3,
+     "phrase": "i'd gained weight and",
+     "deck": 1
+    },
+    {
+     "slide": 8,
+     "phrase": "look in the mirror",
+     "deck": 3
+    }
+   ],
+   "repeats_recent": [],
+   "peptide_opener": "getting dressed i"
+  },
+  "hook_text": "my ex texted about family, which i'd mistaken for mine",
+  "slide_1": "my ex texted about family, which i'd mistaken for mine",
+  "slide_2": "We've been divorced for two years.",
+  "slide_3": "i'd gained weight and blamed THAT for him leaving... honestly i'm embarassed i couldn't even look in the mirror getting dressed",
+  "slide_4": "He stayed at his parents' after our fight, and his sister offered divorce lawyers without EVEN knowing what happened. She'd been my maid of honor 🙃",
+  "slide_5": "Then he said his mom and I never got along. I liked seeing her one on one, so honestly that hurt MORE than the divorce",
+  "slide_6": "getting dressed, i noticed i wasn't rushing to cover up anymore, tho i was on a peptide by then lol",
+  "slide_7": "Trying clothes on without getting upset took longer, & I was sooo damn frustrated 🙄",
+  "slide_8": "these days i can look in the mirror without blaming my body for losing them, but damn, i STILL miss them 😕",
+  "slide_9": "and his text feels like checking whether i'll still be friendly with his mom, but i'm NOT answering.",
+  "slide_count": 9,
+  "sender_name": "Lee",
+  "message_time": "10:43 PM",
+  "his_text": "you still talk to my mom?",
+  "caption": null,
+  "writer_problems": [
+   {
+    "slide": 0,
+    "field": "text",
+    "issue": "hook below bar: no hook passed the check after a retry"
+   },
+   {
+    "slide": 3,
+    "field": "text",
+    "issue": "repeats \"i'd gained weight and\" from deck 1 in this run"
+   },
+   {
+    "slide": 8,
+    "field": "text",
+    "issue": "repeats \"look in the mirror\" from deck 3 in this run"
+   }
+  ],
+  "render_status": "review",
+  "status": "scripted",
+  "batch": "dr-202612172154",
+  "posting_status": "Hold"
+ }
+]
