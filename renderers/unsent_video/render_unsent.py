@@ -228,6 +228,14 @@ def frame(p, t):
 
 
 def piece_from_row(row):
+    p = _piece(row)
+    for k in ("now", "draft", "incoming", "sent", "last_incoming"):
+        if p[k]:
+            p[k] = p[k][0].upper() + p[k][1:]
+    return p
+
+
+def _piece(row):
     return {k: tidy(row.get(src)) for k, src in [
         ("title", "title"), ("incoming", "incoming"), ("context", "context"), ("draft", "draft"),
         ("sent", "sent"), ("now", "now_line"), ("last_incoming", "last_incoming")]}
