@@ -55,8 +55,14 @@ TOP_LIMIT, BOTTOM_LIMIT = 230, H - 430
 BUCKET = "kitchen-character"
 PREFIX = "unsent-video"
 CLIP_CACHE = os.path.join(HERE, "cache", "clips")
-# Kitchen scenes only. 39 (garden hose), 41 and 42 (yoga) are not kitchen; 14 to 27 are 5 s, too short.
-NOT_KITCHEN = {39, 41, 42}
+# Kitchen scenes only. 39 (garden hose), 40 (green beans outdoors), 41 and 42 (yoga) are not kitchen;
+# 14 to 27 are 5 s, too short.
+NOT_KITCHEN = {39, 40, 41, 42}
+# The two clips of one video must show the same outfit, or her shirt changes at the cut.
+# White T-shirt: 1 to 13 and 36. Blue T-shirt: 28 to 33. 34, 35, 37, 38 and 43 are one-off outfits,
+# so they have no partner and are not used here.
+# 2 and 29 (honey yogurt) and 11 (smelling basil) bring her face down to where the title sits, so they are left out.
+OUTFIT = {**{n: "white" for n in [1, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 36]}, **{n: "blue" for n in [28, 30, 31, 32, 33]}}
 
 FONT_FILE = os.path.join(ROOT, "common", "fonts", "Inter.ttf")
 
@@ -358,12 +364,18 @@ def kitchen_clips():
 
 def dish(clip):
     """Same dish filmed twice (the blue shirt takes, t1/t2) counts as one scene."""
-    name = re.sub(r"^\d+_|\.mp4$|_blue_raw|_t\d$", "", clip["filename"])
-    return name
+    # The blue shirt takes (01_blue_raw.mp4 ...) reuse the number of the dish they re-film.
+    name = re.sub(r"\.mp4$", "", clip["filename"])
+    if "_blue_raw" in name:
+        return name.split("_")[0]
+    num, rest = name.split("_", 1)
+    rest = re.sub(r"_t\d$|_blue_raw$", "", rest)
+    return num if int(num) <= 13 else rest
 
 
 def assign_clips(rows, clips, used_counts):
     """Two different scenes per video, the least used first, spread by the content id."""
+    clips = [c for c in clips if c["clip_no"] in OUTFIT]
     first = [c for c in clips if float(c["duration_s"]) >= CUT + 0.3]
     second = [c for c in clips if float(c["duration_s"]) >= LENGTH - CUT + 0.3]
     for row in rows:
@@ -373,7 +385,7 @@ def assign_clips(rows, clips, used_counts):
         order = lambda pool, salt: sorted(pool, key=lambda c: (used_counts.get(c["clip_no"], 0),  # noqa: E731
                                                                (h >> salt) % 97 * 1000 + c["clip_no"]))
         a = order(first, 0)[0]
-        b = next(c for c in order(second, 8) if dish(c) != dish(a))
+        b = next(c for c in order(second, 8) if dish(c) != dish(a) and OUTFIT[c["clip_no"]] == OUTFIT[a["clip_no"]])
         row["clip_no"], row["clip_no_2"] = a["clip_no"], b["clip_no"]
         used_counts[a["clip_no"]] = used_counts.get(a["clip_no"], 0) + 1
         used_counts[b["clip_no"]] = used_counts.get(b["clip_no"], 0) + 1

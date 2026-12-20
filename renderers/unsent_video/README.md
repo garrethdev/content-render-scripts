@@ -20,7 +20,7 @@ Needs `SUPABASE_URL` and `SUPABASE_SERVICE_KEY` (through `common/env`, or `--env
 ## Where things come from and go
 
 - Rows: `unsent_video`, written by the n8n workflow "Unsent Writer" (saves ready pieces on Hold).
-- Clips: `quote_video_clips`, kitchen scenes only (39, 41, 42 are not kitchen). Two different
+- Clips: `quote_video_clips`, kitchen scenes in one outfit per video (white T-shirt 1 to 13 and 36, blue T-shirt 28 to 33; 2, 11 and 29 put her face under the title and 39 to 42 are not kitchen, so those are left out). Two different
   scenes per video: the first runs until she sends (9 s, needs 9.3 s or more), the second to the end
   (5.5 s). The same dish filmed twice counts as one scene. Least used clips go first.
   Clips with no sound get a silent track; music is added at posting.
