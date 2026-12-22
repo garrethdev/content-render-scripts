@@ -15,6 +15,7 @@ with three swaps (`shim.py`):
 | Age Statement | `run_age.py` | 37 |
 | Trend Format | `run_trend.py` | 14 |
 | Story Wall v3 | `run_sw.py` (rows built from approved-copy/2026-12-19, then inserted) | 52 |
+| Divorce Recovery | `run_dr.py` (rows from approved-copy/2026-12-17 inserted first, DRC-0238 to DRC-0243) | 6 |
 | Thursday Story | `renderers/thursday_story_video/render_thursday_story.py` directly | 17 |
 
 Notes from the run:
@@ -23,4 +24,4 @@ Notes from the run:
 - Age Statement: humanized habits run longer; 11 decks needed 34 or 36 px (floor was 38). The
   driver set the floor to 34 for this run; the blueprint is unchanged.
 - Arial Rounded Bold (Age Statement) and the keycap PNGs are Mac-only and not committed.
-- Divorce Recovery was not rendered: SF Pro is not on Garreth's Mac either.
+- Divorce Recovery: SF Pro installed on Garreth's Mac 2026-12-22 and copied for the run, not committed. Run all decks in one call so least-used photo picks see each other.
