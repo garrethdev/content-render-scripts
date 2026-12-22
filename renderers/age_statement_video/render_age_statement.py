@@ -355,7 +355,7 @@ def run_rows(a):
     if not rows:
         print("nothing to render")
         return 0
-    clips = get(CLIPS, is_active="eq.true", select="id,clip_key,filename,storage_path,duration_s,usage_count,last_used_at,updated_at")
+    clips = get(CLIPS, is_active="eq.true", stage="eq.after", select="id,clip_key,filename,storage_path,duration_s,usage_count,last_used_at,updated_at")
     if not clips:
         raise SystemExit(f"no active clips in {CLIPS}")
     # The song is a name added at posting, as on Story Wall (Garreth, 2026-11-25: only the last 10
