@@ -35,6 +35,7 @@ and photos come from that folder, nothing is uploaded.
 import argparse
 import datetime as dt
 import glob
+import collections
 import json
 import os
 import re
@@ -258,7 +259,16 @@ def thursday_template(path):
     items = data.get("stories") if isinstance(data, dict) else data
     if not isinstance(items, list) or not items or not isinstance(items[0], dict):
         raise RuntimeError(f"{path} is not a list of stories")
-    return data, items[0]
+    ref = items[0]
+    status_key = next((k for k in ref if "editor" in k.lower() or "verdict" in k.lower()), None)
+    if status_key:  # copy editor fields from a story the editor passed (the most common verdict)
+        common = collections.Counter(json.dumps(i.get(status_key), sort_keys=True) for i in items).most_common(1)[0][0]
+        ref = next(i for i in items if json.dumps(i.get(status_key), sort_keys=True) == common)
+    return data, ref
+
+
+# fields that only carry the old editor's verdict: copy the passing value from the template
+EDITOR_WORDS = ("editor", "verdict", "review", "reason", "flag", "score", "status", "note", "pass", "reject")
 
 
 def thursday_entry(row, tmpl, sid, n, overrides):
@@ -278,9 +288,31 @@ def thursday_entry(row, tmpl, sid, n, overrides):
                     e[k] = row.get(col)
                     break
             else:
+                if any(w in kl for w in EDITOR_WORDS):
+                    e[k] = v
+                    continue
                 raise RuntimeError(f"the Thursday stories file has a field '{k}' this script cannot fill; "
                                    f"pass --thursday-field {k}=<column or value>")
     return e
+
+
+def tool_env(work):
+    """PATH for the Thursday renderer, which calls bare `ffmpeg`. Hand it the same ffmpeg the other
+    lanes use (FFMPEG, PATH, or imageio_ffmpeg's copy), plus the usual install folders."""
+    shim = os.path.join(work, "bin")
+    os.makedirs(shim, exist_ok=True)
+    ff = SW.ffmpeg_bin()
+    for name, src in (("ffmpeg", ff), ("ffprobe", os.path.join(os.path.dirname(ff), "ffprobe"))):
+        link = os.path.join(shim, name)
+        if os.path.lexists(link):
+            os.remove(link)
+        if os.path.exists(src):
+            os.symlink(src, link)
+    extra = [shim, "/opt/homebrew/bin", "/usr/local/bin", "/opt/local/bin"]
+    env_ = dict(os.environ)
+    env_["PATH"] = os.pathsep.join(extra + [env_.get("PATH", "")])
+    print("Thursday renderer gets ffmpeg from:", ff, flush=True)
+    return env_
 
 
 def run_thursday(a, out, log):
@@ -314,8 +346,13 @@ def run_thursday(a, out, log):
     stories = os.path.join(work, "stories_dec14.json")
     json.dump({**data, "stories": entries} if isinstance(data, dict) else entries, open(stories, "w"), indent=1)
     print("Thursday stories file:", os.path.relpath(stories, ROOT), "fields:", list(entries[0].keys()), flush=True)
+    copied = {k: v for k, v in entries[0].items() if k in tmpl and any(w in k.lower() for w in EDITOR_WORDS)
+              and k not in overrides}
+    if copied:
+        print("Editor fields copied from a passing template story:", copied, flush=True)
     render_out = os.path.join(work, "renders")
-    p = subprocess.run([sys.executable, script, "--stories", stories, "--out", render_out], cwd=ROOT)
+    p = subprocess.run([sys.executable, script, "--stories", stories, "--out", render_out], cwd=ROOT,
+                       env=tool_env(work))
     if p.returncode != 0:
         print(f"Thursday renderer exited with {p.returncode}; checking what it made", file=sys.stderr)
     files = [f for f in glob.glob(os.path.join(render_out, "**", "*.mp4"), recursive=True)]
