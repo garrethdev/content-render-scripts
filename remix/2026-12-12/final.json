@@ -1,0 +1,321 @@
+[
+ {
+  "id": "RMX-A1",
+  "rtype": "a",
+  "source": "SW-061",
+  "lane": "story_wall_video",
+  "story_bank_id": 10630,
+  "fields": {
+   "hook_text": "Took my first flight in two years yesterday.",
+   "story_text": "Took my first flight in two years yesterday. When we left, I placed my seatbelt extender in my luggage, like I always do, because I knew I would need it. I have lost 50 pounds since January, but it never felt like anything had changed. Once we got to our row, my husband told me to try the seat belt without it. I was like, no, but it clicked, and I had the extender still in my bag the entire flight.",
+   "caption": "my husband just squeezed my hand and didn't say anything, which was exactly right",
+   "story_body": "When we left, I placed my seatbelt extender in my luggage, like I always do, because I knew I would need it. I have lost 50 pounds since January, but it never felt like anything had changed. Once we got to our row, my husband told me to try the seat belt without it. I was like, no, but it clicked, and I had the extender still in my bag the entire flight."
+  },
+  "hip": [
+   "story_body",
+   "caption"
+  ],
+  "copy_source": {
+   "caption": {
+    "source": "my draft (HIP output not used)",
+    "note": "HIP wrapped half the line in quote marks"
+   },
+   "story_body": {
+    "source": "HIP pick",
+    "note": ""
+   }
+  }
+ },
+ {
+  "id": "RMX-A3",
+  "rtype": "a",
+  "source": "DRC-0214",
+  "lane": "divorce_recovery",
+  "story_bank_id": 73874,
+  "fields": {
+   "hook_text": "two years divorced, and my ex still brings up his dream job like i should clap",
+   "slide_1": "two years divorced, and my ex still brings up his dream job like i should clap",
+   "slide_2": "he told me he got the offer and asked for a divorce in the same breath.",
+   "slide_3": "i had put on weight that year. i think if i had been smaller he may have wanted to stay. that is embarrassing to admit 😕",
+   "slide_4": "moved two states away and left me the mortgage, 3 dogs, 3 cats and my 17 year old son (whom he had raised as his own).",
+   "slide_5": "he said he'd send money. he said a lot of things lol.",
+   "slide_6": "after he left i started walking the dogs every night, and yeah, i'm on a peptide now too. getting dressed still felt weird for a while 🙃",
+   "slide_7": "last month, my son asked me if i was ok. i said yes, and to be honest, i wasn't lying.",
+   "sender_name": "Dave",
+   "his_text": "did you see i got promoted",
+   "caption": "he asked for a divorce the same day he got his dream job."
+  },
+  "hip": [
+   "slide_2",
+   "slide_3",
+   "slide_4",
+   "slide_6",
+   "slide_7"
+  ],
+  "copy_source": {
+   "slide_2": {
+    "source": "my draft (HIP output not used)",
+    "note": "HIP dropped \"in the same breath\", which is the point of the slide"
+   },
+   "slide_3": {
+    "source": "HIP pick",
+    "note": "fixed HIP misspelling of embarrassing"
+   },
+   "slide_4": {
+    "source": "HIP pick",
+    "note": ""
+   },
+   "slide_6": {
+    "source": "original (HIP kept it)",
+    "note": "every HIP try flipped who left"
+   },
+   "slide_7": {
+    "source": "HIP pick",
+    "note": ""
+   }
+  }
+ },
+ {
+  "id": "RMX-A4",
+  "rtype": "a",
+  "source": "DRC-0211",
+  "lane": "divorce_recovery",
+  "story_bank_id": 4438,
+  "fields": {
+   "hook_text": "Greg wanted me to shrink the body he married me w/",
+   "slide_1": "Greg wanted me to shrink the body he married me w/",
+   "slide_2": "at a family dinner, his mother pulled him aside and called me \"fat\".",
+   "slide_3": "he comes back to the table and says \"she just worries about you,\" honestly i was embarrassed, i was like maybe she was right 😔",
+   "slide_4": "i'd just lost my job, she'd had a few glasses of wine, and he never once told her to stop.",
+   "slide_5": "two weeks later he gave me a gym membership \"from both of us\" lol.",
+   "slide_6": "we got divorced the next spring, i went out walking after work and yeah, i'm on a peptide now, it feels weird getting dressed 🙃",
+   "slide_7": "she said to me during our son's birthday party that i looked healthy. i said \"thanks\" and then i cut the cake.",
+   "sender_name": "Greg",
+   "his_text": "mom says you look good",
+   "caption": "his mom called me fat at dinner, and he bought me a gym membership."
+  },
+  "hip": [
+   "slide_2",
+   "slide_3",
+   "slide_4",
+   "slide_6",
+   "slide_7"
+  ],
+  "copy_source": {
+   "slide_2": {
+    "source": "HIP pick",
+    "note": ""
+   },
+   "slide_3": {
+    "source": "HIP runner-up",
+    "note": "HIP pick added \"hahaha\", wrong tone"
+   },
+   "slide_4": {
+    "source": "original (HIP kept it)",
+    "note": "every HIP try changed who lost the job"
+   },
+   "slide_6": {
+    "source": "HIP pick",
+    "note": ""
+   },
+   "slide_7": {
+    "source": "HIP runner-up",
+    "note": "runner-up keeps \"our son\""
+   }
+  }
+ },
+ {
+  "id": "RMX-B1",
+  "rtype": "b",
+  "source": "SW-048",
+  "lane": "thursday_story_video",
+  "fields": {
+   "on_screen_text": "i'm telling my best friend about the day my mother-in-law called me a whale. our son was one month old. she said it at her kitchen table, right in front of my husband, then told me to leave the baby with her and go to the gym. my husband kept eating. i picked up the baby and went and sat in the car.",
+   "end_card": "(end of story pinned)",
+   "pinned_comment": "it took 20 minutes for him to come out. he asked me, \"why are you so sensitive?\" we got a divorce when our son was 4 years old. that word haunted me for years. i walked him to school every morning, and continued after he entered. it took me two years to lose the weight. she was two rows down at his basketball game last month. she looked at me and didn't say a word.",
+   "caption": "part 2 is pinned"
+  },
+  "hip": [
+   "on_screen_text",
+   "pinned_comment"
+  ],
+  "copy_source": {
+   "on_screen_text": {
+    "source": "my draft (HIP output not used)",
+    "note": "both HIP tries garbled the baby (one said \"we had just bought our first son\")"
+   },
+   "pinned_comment": {
+    "source": "HIP pick (earlier run)",
+    "note": "from the earlier HIP run; the newer one said she walked him \"even when he was in school\""
+   }
+  }
+ },
+ {
+  "id": "RMX-B2",
+  "rtype": "b",
+  "source": "SW-054",
+  "lane": "thursday_story_video",
+  "fields": {
+   "on_screen_text": "i'm telling my best friend that my ex texted me at 11:40 last night. my ex joked about my weight almost every day for the last 9 years. i started walking after the divorce. when he saw me at our daughter's recital he commented on how good looking i had gotten. last night's text said \"you up?\"",
+   "end_card": "(rest of story below)",
+   "pinned_comment": "i read it twice, and then set my phone face down on the nightstand. i went for my three miles as usual, every day since february. i am down 50 pounds. he used to tell me i was lazy because i sat down after work. when i got home, i texted back \"no\", and then made breakfast.",
+   "caption": "what i said back is pinned"
+  },
+  "hip": [
+   "on_screen_text",
+   "pinned_comment"
+  ],
+  "copy_source": {
+   "on_screen_text": {
+    "source": "HIP pick (earlier run)",
+    "note": "the newer run dropped that he said it out loud"
+   },
+   "pinned_comment": {
+    "source": "HIP pick (earlier run)",
+    "note": "removed \"to eat\", which HIP added, and put the quote marks back on \"no\"; the newer run invented a second text"
+   }
+  }
+ },
+ {
+  "id": "RMX-B4",
+  "rtype": "b",
+  "source": "DRC-0217",
+  "lane": "story_wall_video",
+  "fields": {
+   "hook_text": "My husband filed for divorce while I was in the hospital.",
+   "story_text": "My husband filed for divorce while I was in the hospital. I'd put on a few pounds, and I really believed that if I'd been a pretty girl he would have stuck around. The year after that, he got hitched to a 20 year old girl. My invitation was the only one that read \"let bygones be bygones\". I've been on 🌶️tides for 2 years, and I finally stopped tugging on my clothes in the mirror. Last week he messaged me asking if I wanted to get dinner and I did not text back.",
+   "caption": "six years later and he wanted dinner",
+   "story_body": "I'd put on a few pounds, and I really believed that if I'd been a pretty girl he would have stuck around. The year after that, he got hitched to a 20 year old girl. My invitation was the only one that read \"let bygones be bygones\". I've been on 🌶️tides for 2 years, and I finally stopped tugging on my clothes in the mirror. Last week he messaged me asking if I wanted to get dinner and I did not text back."
+  },
+  "hip": [
+   "story_body"
+  ],
+  "copy_source": {
+   "story_body": {
+    "source": "HIP runner-up",
+    "note": "HIP pick said \"he'd be there\" in place of \"stayed\" and repeated \"invite\" three times"
+   }
+  }
+ },
+ {
+  "id": "RMX-B5",
+  "rtype": "b",
+  "source": "DRC-0228",
+  "lane": "thursday_story_video",
+  "fields": {
+   "on_screen_text": "i'm telling my best friend my ex texted \"can you just sign it already\" at 6am. he needs the divorce done so he can marry her. she's pregnant. two years ago we found out i couldn't have kids. i'm a doctor and he made over $400,000, and i still thought losing weight would have kept him. i read his text in the hospital parking lot before my shift.",
+   "end_card": "(rest of story below)",
+   "pinned_comment": "i didn't sign that day. i went in and worked twelve hours. that night i ordered takeout, the thing he always grumbled about, and ate it on the couch. i'd started walking before work in the spring, and by then i was down 35 pounds. i signed the papers the next week at my lawyer's office, in a dress i hadn't worn since residency.",
+   "caption": "the rest is pinned below"
+  },
+  "hip": [
+   "on_screen_text",
+   "pinned_comment"
+  ],
+  "copy_source": {
+   "on_screen_text": {
+    "source": "my draft (HIP output not used)",
+    "note": "HIP said he texted her in the parking lot, and dropped the $ sign"
+   },
+   "pinned_comment": {
+    "source": "my draft (HIP output not used)",
+    "note": "HIP turned \"grumbled\" into \"yelled\""
+   }
+  }
+ },
+ {
+  "id": "RMX-C1",
+  "rtype": "c",
+  "source": "SW-067",
+  "lane": "story_wall_video",
+  "retry_of": "SW-067",
+  "fields": {
+   "caption": "same brain, same desk, same work. only the jeans size changed"
+  },
+  "hip": [
+   "caption"
+  ],
+  "copy_source": {
+   "caption": {
+    "source": "HIP pick (earlier run)",
+    "note": ""
+   }
+  }
+ },
+ {
+  "id": "RMX-C2",
+  "rtype": "c",
+  "source": "AS-222507-2",
+  "lane": "age_statement_video",
+  "retry_of": "AS-222507-2",
+  "fields": {
+   "caption": "My aunt has been telling me this stuff for years and I finally listened."
+  },
+  "hip": [],
+  "copy_source": {}
+ },
+ {
+  "id": "RMX-C3",
+  "rtype": "c",
+  "source": "DRC-0225",
+  "lane": "divorce_recovery",
+  "retry_of": "DRC-0225",
+  "fields": {
+   "caption": "He accused me of putting hair remover in his conditioner."
+  },
+  "hip": [],
+  "copy_source": {}
+ },
+ {
+  "id": "RMX-D1",
+  "rtype": "d",
+  "source": "SW-070",
+  "lane": "story_wall_video",
+  "fields": {
+   "hook_text": "My mom still had my prom dress in her closet.",
+   "story_text": "My mom still had my prom dress in her closet. I was always bigger than all the other girls and on that night I was wearing all the shapewear I had so much, I couldn't even sit down. I loved that dress anyway. I've lost weight this year so I pulled the dress out today and tried it on over my pajama top. I could zip the dress all the way up. No shapewear and just a bra. My mom cried when I came down the stairs.",
+   "caption": "she kept it in a garment bag the whole time, and didn't tell me",
+   "story_body": "I was always bigger than all the other girls and on that night I was wearing all the shapewear I had so much, I couldn't even sit down. I loved that dress anyway. I've lost weight this year so I pulled the dress out today and tried it on over my pajama top. I could zip the dress all the way up. No shapewear and just a bra. My mom cried when I came down the stairs."
+  },
+  "hip": [
+   "story_body",
+   "caption"
+  ],
+  "copy_source": {
+   "caption": {
+    "source": "HIP runner-up",
+    "note": ""
+   },
+   "story_body": {
+    "source": "HIP runner-up (earlier run)",
+    "note": "the HIP picks invented \"every night\" and \"the only day\""
+   }
+  }
+ },
+ {
+  "id": "RMX-D2",
+  "rtype": "d",
+  "source": "SW-037.01",
+  "lane": "story_wall_video",
+  "fields": {
+   "hook_text": "I ended a 20 year marriage last year.",
+   "story_text": "I ended a 20 year marriage last year. Last month I ran into him in a parking lot, after I'd lost the weight. He looked me up and down and said, \"Where was this motivation when we were together?\" I was too tired from carrying our whole marriage to take care of myself. I told him that, got in my car, and drove home.",
+   "caption": "Whenever I drive by, I can't help but think about that parking lot",
+   "story_body": "Last month I ran into him in a parking lot, after I'd lost the weight. He looked me up and down and said, \"Where was this motivation when we were together?\" I was too tired from carrying our whole marriage to take care of myself. I told him that, got in my car, and drove home."
+  },
+  "hip": [
+   "story_body",
+   "caption"
+  ],
+  "copy_source": {
+   "caption": {
+    "source": "HIP pick",
+    "note": ""
+   },
+   "story_body": {
+    "source": "my draft (HIP output not used)",
+    "note": "HIP pick opened with \"The following article is based on an incident\"; runner-up dropped \"looked me up and down\""
+   }
+  }
+ }
+]
