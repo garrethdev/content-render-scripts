@@ -143,12 +143,17 @@ def wrap(draw, text, fnt, width):
     """Greedy wrap by measured width (emoji included)."""
     lines, cur = [], ""
     for word in str(text).split():
-        t = f"{cur} {word}".strip()
-        if cur and measure(draw, t, fnt) > width:
-            lines.append(cur)
-            cur = word
-        else:
-            cur = t
+        # a hyphenated word wider than the column may break after its hyphens
+        pieces = [word]
+        if "-" in word and measure(draw, word, fnt) > width:
+            pieces = [p for p in re.split(r"(?<=-)", word) if p]
+        for k, piece in enumerate(pieces):
+            t = (cur + piece) if k else f"{cur} {piece}".strip()
+            if cur and measure(draw, t, fnt) > width:
+                lines.append(cur)
+                cur = piece
+            else:
+                cur = t
     return lines + ([cur] if cur else [])
 
 
