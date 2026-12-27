@@ -5,9 +5,20 @@ Two slides, 1080 x 1920.
   1  a plain photo with one line in quotation marks: a thing people keep saying to her
   2  a screenshot of her app (My doses) with her one to three word answer on it
 
-The app screen is drawn here in the app's own colours (royal purple, periwinkle, sky), so
-the numbers on it can change per post. It is a stand-in for real screen exports: when the
-designer exports the real "My doses" screen, swap draw_app() for those files.
+Slide 2 comes as a picture for every piece, and for some pieces also as a short video
+(a phone screen recording look): the app's first screens slide past, then her doses screen,
+then the answer lands. A piece gets the video when its screen is "onboarding", when it has
+"video": true, or by the --video-share chance. Each video piece gets three files:
+  slide_02.jpg   the last frame, so the plain two picture post always exists
+  slide_02.mp4   the app video alone (Instagram can mix pictures and video in one post)
+  full.mp4       the remark photo held, then the app video, as one clip (TikTok picture
+                 posts cannot hold a video, so TikTok gets this one)
+
+SWAPPING IN REAL SCREENS. The app screens are drawn here in the app's own colours so the
+numbers can change per post. They are stand-ins. To use real exports, pass --screens with a
+JSON file: {"welcome": "url or path", "word": "...", "options": "...", "my_doses": "..."}.
+Any screen named there is used as it is (1080 x 1920); the rest are still drawn. With a real
+my_doses picture the numbers on it are fixed, so set "answer_y": {"doses": 1300, ...} too.
 
 Which part of the screen the answer points at:
   doses     the list of logged doses and the week count
@@ -30,6 +41,8 @@ Nothing here holds a key.
 """
 import argparse
 import datetime as dt
+import shutil
+import subprocess
 import hashlib
 import io
 import json
@@ -219,15 +232,156 @@ def draw_app(screen, value, today, cid):
     return img, where
 
 
-def slide_app(piece, today):
-    img, y = draw_app(piece.get("screen"), str(piece.get("value") or ""), today, piece["content_id"])
+def status_bar(d):
+    d.text((64, 44), "9:41", font=ST.font("SemiBold", 36), fill=INK)
+    for i in range(4):
+        d.rounded_rectangle((880 + i * 16, 74 - 8 - i * 6, 890 + i * 16, 74), radius=3, fill=INK)
+    rr(d, (960, 48, 1016, 76), 8, None, INK, 3)
+    d.rectangle((966, 54, 1002, 70), fill=INK)
+
+
+def button(d, y, label):
+    rr(d, (64, y, 1016, y + 132), 66, PURPLE)
+    f = ST.font("SemiBold", 44)
+    d.text((540 - d.textlength(label, font=f) / 2, y + 38), label, font=f, fill=WHITE)
+
+
+def draw_welcome():
+    img = Image.new("RGB", (W, H), SKY)
     d = ImageDraw.Draw(img)
-    text, size = piece["answer"].strip(), ANSWER_PX
+    status_bar(d)
+    d.text((64, 170), "Welcome", font=ST.font("Medium", 38), fill=MUTED)
+    rr(d, (48, 260, 1032, 1180), 56, PERI)
+    y = 360
+    for line, col in (("You\u2019ve tried", INK), ("the diets.", PURPLE), ("The shakes.", PURPLE), ("The apps.", PURPLE)):
+        d.text((104, y), line, font=ST.font("Bold", 112), fill=col)
+        y += 150
+    y = 1250
+    for line in ("This time, start with what fits you.", "A few short questions, then up to", "3 options with real monthly prices."):
+        d.text((64, y), line, font=ST.font("Regular", 44), fill=INK)
+        y += 62
+    button(d, 1560, "Find my options")
+    return img
+
+
+WORDS = ("Strong", "Calm", "Confident", "Myself", "Free", "Joy", "Energy", "Proud", "Glow", "Rested",
+         "Peace", "Steady", "Hope", "Brave", "Light", "Active", "Ready", "Ease", "Alive", "Happy")
+
+
+def draw_word(picked):
+    img = Image.new("RGB", (W, H), SKY)
+    d = ImageDraw.Draw(img)
+    status_bar(d)
+    d.text((64, 150), "Back", font=ST.font("Medium", 38), fill=PURPLE)
+    d.text((64, 270), "What does losing", font=ST.font("Bold", 84), fill=INK)
+    d.text((64, 370), "weight mean to you?", font=ST.font("Bold", 84), fill=INK)
+    x, y, f = 64, 560, ST.font("SemiBold", 46)
+    for wd in WORDS:
+        w = d.textlength(wd, font=f) + 96
+        if x + w > 1016:
+            x, y = 64, y + 136
+        on = wd == picked
+        rr(d, (x, y, x + w, y + 104), 52, PURPLE if on else WHITE)
+        d.text((x + 48, y + 24), wd, font=f, fill=WHITE if on else INK)
+        x += w + 24
+    button(d, 1560, "Next")
+    return img
+
+
+def draw_options():
+    img = Image.new("RGB", (W, H), SKY)
+    d = ImageDraw.Draw(img)
+    status_bar(d)
+    d.text((64, 150), "Results", font=ST.font("Medium", 38), fill=MUTED)
+    d.text((64, 250), "3 options that fit", font=ST.font("Bold", 84), fill=INK)
+    d.text((64, 350), "your answers", font=ST.font("Bold", 84), fill=INK)
+    d.text((64, 480), "A doctor makes the final call.", font=ST.font("Regular", 40), fill=MUTED)
+    y = 590
+    for i, (name, kind) in enumerate((("Weekly shot", "Lowest first-year cost"), ("Weekly shot", "More that fit"), ("Daily pill", "Once a day"))):
+        top = i == 0
+        rr(d, (48, y, 1032, y + 300), 44, PURPLE if top else WHITE)
+        d.text((96, y + 44), kind, font=ST.font("Medium", 34), fill=PERI if top else MUTED)
+        d.text((96, y + 100), name, font=ST.font("Bold", 64), fill=WHITE if top else INK)
+        d.text((96, y + 196), "See monthly price", font=ST.font("Regular", 38), fill=PERI if top else MUTED)
+        rr(d, (792, y + 180, 984, y + 250), 35, WHITE if top else PURPLE)
+        d.text((838, y + 192), "Open", font=ST.font("SemiBold", 36), fill=PURPLE if top else WHITE)
+        y += 332
+    return img
+
+
+def real_screen(screens, name):
+    """A real export for this screen when --screens names one, else None."""
+    src = (screens or {}).get(name)
+    if not src:
+        return None
+    im = load(src) if str(src).startswith("http") else ImageOps.exif_transpose(Image.open(src)).convert("RGB")
+    return ImageOps.fit(im, (W, H), Image.LANCZOS)
+
+
+def put_answer(img, text, y):
+    img = img.copy()
+    d = ImageDraw.Draw(img)
+    size = ANSWER_PX
     while size > 56 and ST.measure(d, text, ST.font("Bold", size)) > 940:   # keep it on one line, inside its band
         size -= 4
-    f = ST.font("Bold", size)
-    ST.draw_lines(img, [text], f, y + (ANSWER_PX - size) // 2, size)
+    ST.draw_lines(img, [text], ST.font("Bold", size), y + (ANSWER_PX - size) // 2, size)
     return img
+
+
+def app_frames(piece, today, screens=None):
+    """(the doses screen without the answer, the same with it, the onboarding screens before it)."""
+    cid, screen = piece["content_id"], piece.get("screen")
+    zone = "doses" if screen == "onboarding" else screen
+    real = real_screen(screens, "my_doses")
+    if real is not None:
+        base, y = real, int(((screens or {}).get("answer_y") or {}).get(zone, 1300))
+    else:
+        base, y = draw_app(zone, str(piece.get("value") or ""), today, cid)
+    final = put_answer(base, piece["answer"].strip(), y)
+    lead = []
+    if screen == "onboarding":
+        word = seeded(cid + "word").choice(("Free", "Calm", "Myself", "Ready", "Steady", "Proud"))
+        lead = [real_screen(screens, "welcome") or draw_welcome(),
+                real_screen(screens, "word") or draw_word(word),
+                real_screen(screens, "options") or draw_options()]
+    return base, final, lead
+
+
+def ffmpeg(args):
+    subprocess.run([shutil.which("ffmpeg") or "ffmpeg", "-v", "error", "-y"] + args, check=True)
+
+
+def make_video(stills, dst, tmp):
+    """stills: [(image, seconds, how it arrives)], how = "cut" | "slide" | "pop". One 30 fps clip, silent track."""
+    os.makedirs(tmp, exist_ok=True)
+    ins, T = [], 0.3
+    for i, (im, secs, _) in enumerate(stills):
+        f = os.path.join(tmp, f"s{i}.png")
+        im.save(f)
+        ins += ["-loop", "1", "-t", f"{secs + T:.2f}", "-i", f]
+    parts = [f"[{i}:v]fps=30,format=yuv420p,setsar=1[v{i}]" for i in range(len(stills))]
+    cur, at = "v0", stills[0][1]
+    for i in range(1, len(stills)):
+        how = stills[i][2]
+        tr, d = {"slide": ("slideleft", T), "pop": ("fade", 0.12), "cut": ("fade", 0.05)}[how]
+        parts.append(f"[{cur}][v{i}]xfade=transition={tr}:duration={d}:offset={at - d:.2f}[x{i}]")
+        cur, at = f"x{i}", at + stills[i][1]
+    n = len(stills)
+    ffmpeg(ins + ["-f", "lavfi", "-t", f"{at:.2f}", "-i", "anullsrc=r=44100:cl=stereo",
+                  "-filter_complex", ";".join(parts), "-map", f"[{cur}]", "-map", f"{n}:a", "-t", f"{at:.2f}",
+                  "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-r", "30",
+                  "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", dst])
+    return at
+
+
+def wants_video(piece, share):
+    if piece.get("screen") == "onboarding" or piece.get("video"):
+        return True
+    return seeded(piece["content_id"] + "video").random() < share
+
+
+def slide_app(piece, today, screens=None):
+    return app_frames(piece, today, screens)[1]
 
 
 # ---------------------------------------------------------------- run
@@ -239,6 +393,8 @@ def main():
     ap.add_argument("--out", default="out")
     ap.add_argument("--upload", action="store_true")
     ap.add_argument("--date", help="YYYY-MM-DD shown in the app; default today")
+    ap.add_argument("--screens", help="JSON file naming real app screen exports to use instead of the drawn ones")
+    ap.add_argument("--video-share", type=float, default=0.25, help="chance a non onboarding piece also gets the app video")
     ap.add_argument("ids", nargs="*")
     a = ap.parse_args()
     pieces = json.load(open(a.pieces))
@@ -249,19 +405,34 @@ def main():
     os.makedirs(a.out, exist_ok=True)
     if a.upload:
         import up
+    screens = json.load(open(a.screens)) if a.screens else None
     used, result = set(), []
     for p in pieces:
         cid = p["content_id"]
         photo = pick_photo(cid, pools, used)
-        slides = [slide_remark(photo, p["remark"], cid), slide_app(p, today)]
-        urls = []
-        for i, im in enumerate(slides, 1):
-            local = os.path.join(a.out, f"{cid}_slide_{i:02d}.jpg")
-            im.save(local, quality=92)
-            if a.upload:
-                urls.append(up.upload(local, BUCKET, f"{UPLOAD_PREFIX}/{cid}/slide_{i:02d}.jpg"))
-        result.append(dict(content_id=cid, photo=photo, slides=urls))
-        print("rendered", cid, p.get("screen"), "|", p["remark"], "->", p["answer"], flush=True)
+        first = slide_remark(photo, p["remark"], cid)
+        base, final, lead = app_frames(p, today, screens)
+        files = {"slide_01.jpg": first, "slide_02.jpg": final}
+        local = {}
+        for name, im in files.items():
+            local[name] = os.path.join(a.out, f"{cid}_{name}")
+            im.save(local[name], quality=92)
+        if wants_video(p, a.video_share):
+            tmp = os.path.join(a.out, "_tmp", cid)
+            app = [(im, 1.5, "slide" if i else "cut") for i, im in enumerate(lead)]
+            app += [(base, 1.1, "slide" if lead else "cut"), (final, 3.2, "pop")]
+            local["slide_02.mp4"] = os.path.join(a.out, f"{cid}_slide_02.mp4")
+            make_video(app, local["slide_02.mp4"], tmp)
+            local["full.mp4"] = os.path.join(a.out, f"{cid}_full.mp4")
+            app[0] = (app[0][0], app[0][1], "cut")
+            make_video([(first, 2.6, "cut")] + app, local["full.mp4"], tmp)
+            shutil.rmtree(tmp, ignore_errors=True)
+        urls = {}
+        if a.upload:
+            for name, path in local.items():
+                urls[name] = up.upload(path, BUCKET, f"{UPLOAD_PREFIX}/{cid}/{name}")
+        result.append(dict(content_id=cid, photo=photo, files=sorted(local), urls=urls))
+        print("rendered", cid, p.get("screen"), "video" if "full.mp4" in local else "pictures", "|", p["remark"], "->", p["answer"], flush=True)
     json.dump(result, open(os.path.join(a.out, "result.json"), "w"), indent=1)
 
 
