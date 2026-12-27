@@ -6,6 +6,9 @@ single long paragraph (a wall of text). The text is on for the first 7 seconds a
 for the last second, so the video ends on just her and the viewer has to watch it again
 to finish reading.
 
+A row with top_label set (Week Diary: "Month 5 after the divorce") gets that as one smaller
+line above the story, so the story itself can open on the remark.
+
 A light dark shade sits behind the text (22 to 38%, a different strength per video, seeded by
 the content id) and goes with the text.
 
@@ -91,9 +94,14 @@ def story_paragraph(row):
     return text
 
 
-def fit(text):
+LABEL_SCALE, LABEL_GAP = 0.72, 0.9   # top label: this much of the story's size, this many label heights above it
+
+
+def fit(text, label=None):
     d = ImageDraw.Draw(Image.new("RGB", (W, H)))
     band = H - TOP - BOTTOM
+    if label:   # leave room for the label line above the story
+        band -= round(SIZES[0] * LABEL_SCALE * (1 + LABEL_GAP))
     for size in SIZES:
         f = ST.font(WEIGHT, size)
         lines = ST.wrap(d, text, f, COL)
@@ -115,21 +123,28 @@ def shade_strength(key):
     return round(SHADE_RANGE[0] + h * (SHADE_RANGE[1] - SHADE_RANGE[0]), 2)
 
 
-def overlay(text, path, key):
+def overlay(text, path, key, label=None):
     """Shade, then the text. The shade is a soft dark shape just bigger than the text block,
-    gone together with the text in the last second."""
-    f, lines, step, height = fit(text)
-    top = TOP + (H - TOP - BOTTOM - height) / 2
+    gone together with the text in the last second. A label (top_label on the row, e.g.
+    "Month 5 after the divorce") is one smaller line above the story, inside the same shade."""
+    f, lines, step, height = fit(text, label)
+    lf = ST.font(WEIGHT, round(f.size * LABEL_SCALE)) if label else None
+    lab_h = round(lf.size * (1 + LABEL_GAP)) if label else 0
+    top = TOP + (H - TOP - BOTTOM - height - lab_h) / 2 + lab_h
     d = ImageDraw.Draw(Image.new("RGB", (W, H)))
     width = max(ST.measure(d, ln, f) for ln in lines)
+    if label:
+        width = max(width, ST.measure(d, label, lf))
     strength = shade_strength(key)
     mask = Image.new("L", (W, H), 0)
     ImageDraw.Draw(mask).rounded_rectangle(
-        [(W - width) / 2 - SHADE_PAD, top - SHADE_PAD, (W + width) / 2 + SHADE_PAD, top + height + SHADE_PAD],
+        [(W - width) / 2 - SHADE_PAD, top - lab_h - SHADE_PAD, (W + width) / 2 + SHADE_PAD, top + height + SHADE_PAD],
         radius=SHADE_PAD, fill=int(255 * strength))
     mask = mask.filter(ImageFilter.GaussianBlur(SHADE_BLUR))
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     img.putalpha(mask)
+    if label:
+        ST.draw_lines(img, [label], lf, top - lab_h, round(lf.size * LINE))
     ST.draw_lines(img, lines, f, top, step)
     img.save(path)
     return dict(size=f.size, lines=len(lines), words=len(text.split()), shade=strength)
@@ -157,10 +172,10 @@ def fetch_clip(clip):
     return local
 
 
-def render(clip_file, text, dst, key):
+def render(clip_file, text, dst, key, label=None):
     ff = ffmpeg_bin()
     ovp = dst[:-4] + "_overlay.png"
-    info = overlay(text, ovp, key)
+    info = overlay(text, ovp, key, label)
     vf = (f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},"
           f"setsar=1,fps={FPS}[b];[b][1:v]overlay=0:0:enable='lt(t,{TEXT_OFF})',format=yuv420p[v]")
     cmd = [ff, "-v", "error", "-y", "-i", clip_file, "-loop", "1", "-t", str(LENGTH), "-i", ovp,
@@ -214,7 +229,7 @@ def patch(row_id, body):
 
 
 def run_rows(a):
-    params = dict(select="id,content_id,batch,story_text,clip_no,render_status", order="content_id")
+    params = dict(select="id,content_id,batch,story_text,top_label,clip_no,render_status", order="content_id")
     if a.ids:
         params["content_id"] = "in.(" + ",".join(f'"{i}"' for i in a.ids) + ")"
     else:
@@ -241,7 +256,7 @@ def run_rows(a):
             if float(clip["duration_s"]) < LENGTH:
                 raise RuntimeError(f"clip {clip['clip_no']} is {clip['duration_s']} s, shorter than {LENGTH} s")
             dst = os.path.join(out, f"{cid}.mp4")
-            info = render(fetch_clip(clip), row["story_text"], dst, cid)
+            info = render(fetch_clip(clip), row["story_text"], dst, cid, (row.get("top_label") or "").strip() or None)
             w, h, secs = probe(dst)
             if (w, h) != (W, H) or abs(secs - LENGTH) > 0.25:
                 raise RuntimeError(f"output is {w}x{h}, {secs:.2f}s; expected {W}x{H}, {LENGTH}s")
