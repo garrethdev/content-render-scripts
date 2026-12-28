@@ -375,13 +375,13 @@ def draw_scan(screens=None, weight=START_LB):
     bmi = weight * 703 / (HEIGHT_IN * HEIGHT_IN)
     chip(img, 44, 500, "Age", "40 to 49")
     chip(img, 44, 782, "Weight", f"{weight} lb")
-    chip(img, 44, 1380, "Prefers", "Weekly shot")
+    chip(img, 44, 1450, "Prefers", "Weekly shot")
     chip(img, W - 44, 622, "Height", "5 ft 5 in", right=True)
-    chip(img, W - 44, 904, "BMI", f"{bmi:.1f}", right=True)
+    chip(img, W - 44, 872, "BMI", f"{bmi:.1f}", right=True)
     return img
 
 
-def tilted(img, text, cid, y=1150):
+def tilted(img, text, cid, y=1225):
     """Her line across the screen at a slant, like text she typed over a screenshot."""
     rnd = seeded(cid + "tilt")
     angle = rnd.choice((-9, -8, -7, -6, 6, 7, 8))
