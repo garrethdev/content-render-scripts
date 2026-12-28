@@ -14,6 +14,12 @@ then the answer lands. A piece gets the video when its screen is "onboarding", w
   full.mp4       the remark photo held, then the app video, as one clip (TikTok picture
                  posts cannot hold a video, so TikTok gets this one)
 
+THE SCAN SHOT (screen "scan", the main one now). Slide 2 is the app's scan screen: the outline
+figure with her starting answers pinned around it (age, weight, height, BMI, weekly shot), and
+her line typed across it at a slant, for example "60lbs lighter and freeee!". The figure is
+assets/scan_figure.jpg, taken from the app design; fonts/ holds Jost and Playfair, which the
+design uses.
+
 SWAPPING IN REAL SCREENS. The app screens are drawn here in the app's own colours so the
 numbers can change per post. They are stand-ins. To use real exports, pass --screens with a
 JSON file: {"welcome": "url or path", "word": "...", "options": "...", "my_doses": "..."}.
@@ -51,7 +57,7 @@ import random
 import sys
 
 import requests
-from PIL import Image, ImageDraw, ImageOps
+from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", ".."))
@@ -62,9 +68,14 @@ BUCKET = "rich-life-images"
 UPLOAD_PREFIX = "app-answer/renders"
 CACHE = os.path.expanduser("~/.cache/app_answer")
 
-# the app's colours (PM Application redesign, Dec 2026)
-PURPLE, PERI, SKY, INK = (92, 36, 165), (207, 211, 247), (236, 244, 254), (47, 38, 62)
-MUTED, WHITE, LINE = (122, 114, 140), (255, 255, 255), (228, 232, 246)
+# the app's colours (PM Application canvas as of 2026-12-28: blue, Playfair headings, Jost text).
+# PURPLE and PERI keep their old names; they are the app's main blue and its light blue now.
+PURPLE, PERI, SKY, INK = (15, 86, 166), (201, 223, 246), (236, 244, 254), (31, 45, 61)
+MUTED, WHITE, LINE = (125, 146, 170), (255, 255, 255), (220, 229, 239)
+BLUE_TOP, BLUE_END = (42, 114, 194), (13, 78, 152)
+FONTS = os.path.join(HERE, "fonts")
+SCAN_FIGURE = os.path.join(HERE, "assets", "scan_figure.jpg")
+START_LB, HEIGHT_IN = 200, 65          # where she started, and 5 ft 5 in
 
 NOT_ALONE = ("friend", "two women", "two-person", "another", "a man", "man's", "family", "group",
              "husband", "bridal", "kids", "daughter", "son ")
@@ -309,6 +320,88 @@ def draw_options():
     return img
 
 
+def app_font(family, size, weight):
+    """Jost (text) or Playfair (headings), the fonts the app design uses."""
+    f = ImageFont.truetype(os.path.join(FONTS, family + ".ttf"), size)
+    try:
+        f.set_variation_by_axes([weight] if family == "Jost" else [120, 100, weight])
+    except Exception:
+        pass
+    return f
+
+
+def chip(img, x, y, label, value, right=False):
+    """One of the scan screen's blue tags. x is its left edge, or its right edge when right=True."""
+    d = ImageDraw.Draw(img)
+    fl, fv = app_font("Jost", 30, 400), app_font("Jost", 52, 500)
+    w = int(max(d.textlength(label.upper(), font=fl) + 8, d.textlength(value, font=fv)) + 72)
+    h = 134
+    if right:
+        x -= w
+    grad = Image.new("RGB", (w, h))
+    gd = ImageDraw.Draw(grad)
+    for i in range(h):
+        t = i / (h - 1)
+        a, b2, u = (BLUE_TOP, PURPLE, t / 0.62) if t < 0.62 else (PURPLE, BLUE_END, (t - 0.62) / 0.38)
+        gd.line((0, i, w, i), fill=tuple(round(a[k] + (b2[k] - a[k]) * u) for k in range(3)))
+    mask = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, w - 1, h - 1), radius=9, fill=255)
+    img.paste(grad, (int(x), int(y)), mask)
+    d.text((x + 36, y + 20), label.upper(), font=fl, fill=(226, 238, 251))
+    d.text((x + 36, y + 58), value, font=fv, fill=WHITE)
+
+
+def draw_scan(screens=None, weight=START_LB):
+    """The app's scan screen ("Reading your answers"): the outline figure with her answers pinned around it."""
+    real = real_screen(screens, "scan")
+    if real is not None:
+        return real
+    img = Image.new("RGB", (W, H), SKY)
+    src = (screens or {}).get("scan_figure") or SCAN_FIGURE
+    fig = load(src) if str(src).startswith("http") else Image.open(src).convert("RGB")
+    fw = 980
+    fh = round(fig.height * fw / fig.width)
+    fig = fig.resize((fw, fh), Image.LANCZOS)
+    edge = Image.new("L", (fw, fh), 255)                      # soften the picture's edges into the screen colour
+    ed = ImageDraw.Draw(edge)
+    for i in range(70):
+        v = round(255 * i / 70)
+        ed.rectangle((i, i, fw - 1 - i, fh - 1 - i), outline=v)
+    img.paste(fig, ((W - fw) // 2, 200), edge)
+    d = ImageDraw.Draw(img)
+    fh1 = app_font("Playfair", 92, 500)
+    for i, line in enumerate(("READING YOUR", "ANSWERS")):
+        d.text((W / 2 - d.textlength(line, font=fh1) / 2, 92 + i * 98), line, font=fh1, fill=INK)
+    bmi = weight * 703 / (HEIGHT_IN * HEIGHT_IN)
+    chip(img, 44, 500, "Age", "40 to 49")
+    chip(img, 44, 782, "Weight", f"{weight} lb")
+    chip(img, 44, 1380, "Prefers", "Weekly shot")
+    chip(img, W - 44, 622, "Height", "5 ft 5 in", right=True)
+    chip(img, W - 44, 904, "BMI", f"{bmi:.1f}", right=True)
+    return img
+
+
+def tilted(img, text, cid, y=1150):
+    """Her line across the screen at a slant, like text she typed over a screenshot."""
+    rnd = seeded(cid + "tilt")
+    angle = rnd.choice((-9, -8, -7, -6, 6, 7, 8))
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    size = 104
+    while True:
+        f = ST.font("Bold", size)
+        lines = ST.wrap(d, text, f, 900)
+        if len(lines) <= 2 or size <= 72:
+            break
+        size -= 6
+    step = round(size * 1.16)
+    ST.draw_lines(layer, lines, f, H // 2 - step * len(lines) // 2, step)
+    layer = layer.rotate(angle, resample=Image.BICUBIC, center=(W // 2, H // 2))
+    out = img.convert("RGBA")
+    out.alpha_composite(layer, (0, y - H // 2))
+    return out.convert("RGB")
+
+
 def real_screen(screens, name):
     """A real export for this screen when --screens names one, else None."""
     src = (screens or {}).get(name)
@@ -331,6 +424,9 @@ def put_answer(img, text, y):
 def app_frames(piece, today, screens=None):
     """(the doses screen without the answer, the same with it, the onboarding screens before it)."""
     cid, screen = piece["content_id"], piece.get("screen")
+    if screen == "scan":
+        base = draw_scan(screens)
+        return base, tilted(base, piece["answer"].strip(), cid), []
     zone = "doses" if screen == "onboarding" else screen
     real = real_screen(screens, "my_doses")
     if real is not None:
