@@ -23,6 +23,8 @@ python3 render_story_wall.py --story 18847 --clip 12 --out out/test   # try a st
   430 px from the bottom in a 920 px column, never below 52 px. Garreth approved 53 px for a
   124-word story and turned down 46 px for 164 words, so a story is about 125 words at most;
   a longer one is refused and has to be cut first.
+- **Paragraphs:** put blank lines in `story_text` and the story is drawn as spaced paragraphs,
+  left aligned, same font and sizes. No blank lines means the usual single centred block.
 - **Shade:** a soft dark rounded patch just bigger than the text, 22 to 38% (each video its own
   strength, seeded by the content id, kept in `shade_pct`), gone with the text.
 - **Story text:** `story_paragraph` collapses whitespace, joins the post title to the body with a

@@ -9,6 +9,9 @@ to finish reading.
 A row with top_label set (Week Diary: "Month 5 after the divorce") gets that as one smaller
 line above the story, so the story itself can open on the remark.
 
+A story_text with blank lines in it is drawn as spaced paragraphs, left aligned, with a gap
+between them (Garreth, 2026-12-29). A story_text without blank lines is one centred block, as before.
+
 A light dark shade sits behind the text (22 to 38%, a different strength per video, seeded by
 the content id) and goes with the text.
 
@@ -97,6 +100,41 @@ def story_paragraph(row):
 LABEL_SCALE, LABEL_GAP = 0.72, 0.9   # top label: this much of the story's size, this many label heights above it
 
 
+PARA_GAP = 0.85   # space between paragraphs, in line heights
+
+
+def paragraphs(text):
+    """The story split at its blank lines; one item when it has none."""
+    return [" ".join(p.split()) for p in re.split(r"\n\s*\n", text.strip()) if p.strip()]
+
+
+def fit_paragraphs(paras, label=None):
+    """Like fit(), for spaced paragraphs: (font, [(line, y offset)], step, height)."""
+    d = ImageDraw.Draw(Image.new("RGB", (W, H)))
+    band = H - TOP - BOTTOM
+    if label:
+        band -= round(SIZES[0] * LABEL_SCALE * (1 + LABEL_GAP))
+    for size in SIZES:
+        f = ST.font(WEIGHT, size)
+        asc, desc = f.getmetrics()
+        step = round(size * LINE)
+        placed, y = [], 0
+        for i, p in enumerate(paras):
+            if i:
+                y += round(step * PARA_GAP)
+            wrapped = ST.wrap(d, p, f, COL)
+            if len(wrapped) > 1 and " " not in wrapped[-1]:   # no single word left alone on the last line
+                wrapped = ST.balanced(d, p, f, COL)
+            for ln in wrapped:
+                placed.append((ln, y))
+                y += step
+        height = placed[-1][1] + asc + desc
+        if height <= band:
+            return f, placed, step, height
+    words = sum(len(p.split()) for p in paras)
+    raise ValueError(f"story too long for one screen as paragraphs even at {SIZES[-1]} px ({words} words)")
+
+
 def fit(text, label=None):
     d = ImageDraw.Draw(Image.new("RGB", (W, H)))
     band = H - TOP - BOTTOM
@@ -127,7 +165,13 @@ def overlay(text, path, key, label=None):
     """Shade, then the text. The shade is a soft dark shape just bigger than the text block,
     gone together with the text in the last second. A label (top_label on the row, e.g.
     "Month 5 after the divorce") is one smaller line above the story, inside the same shade."""
-    f, lines, step, height = fit(text, label)
+    paras = paragraphs(text)
+    if len(paras) > 1:
+        f, placed, step, height = fit_paragraphs(paras, label)
+        lines = [ln for ln, _ in placed]
+    else:
+        placed = None
+        f, lines, step, height = fit(text, label)
     lf = ST.font(WEIGHT, round(f.size * LABEL_SCALE)) if label else None
     lab_h = round(lf.size * (1 + LABEL_GAP)) if label else 0
     top = TOP + (H - TOP - BOTTOM - height - lab_h) / 2 + lab_h
@@ -145,7 +189,12 @@ def overlay(text, path, key, label=None):
     img.putalpha(mask)
     if label:
         ST.draw_lines(img, [label], lf, top - lab_h, round(lf.size * LINE))
-    ST.draw_lines(img, lines, f, top, step)
+    if placed:
+        left = (W - width) / 2
+        for ln, y in placed:
+            ST.draw_lines(img, [ln], f, top + y, step, cx=left + ST.measure(d, ln, f) / 2)
+    else:
+        ST.draw_lines(img, lines, f, top, step)
     img.save(path)
     return dict(size=f.size, lines=len(lines), words=len(text.split()), shade=strength)
 
