@@ -25,6 +25,8 @@ python3 render_story_wall.py --story 18847 --clip 12 --out out/test   # try a st
   a longer one is refused and has to be cut first.
 - **Paragraphs:** put blank lines in `story_text` and the story is drawn as spaced paragraphs,
   left aligned, same font and sizes. No blank lines means the usual single centred block.
+  Test (2026-12-29, batch sw-v53-1228): 10 rows have rendition `paragraphs`, the other 10 are the
+  usual block for comparison. Old videos are kept at renders/2026-12-28/<content_id>.mp4.
 - **Shade:** a soft dark rounded patch just bigger than the text, 22 to 38% (each video its own
   strength, seeded by the content id, kept in `shade_pct`), gone with the text.
 - **Story text:** `story_paragraph` collapses whitespace, joins the post title to the body with a
